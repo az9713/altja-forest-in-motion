@@ -29,6 +29,7 @@ const files = [
   "scripts/capture-middleware.mjs",
   "scripts/encode-wildlife.ps1",
   "scripts/check-wildlife.mjs",
+  "scripts/probe-wildlife-stance.js",
   "artifacts/wildlife/m05/source/placement-audit.js",
   "scripts/experiments/wildlife-body-support.js",
 ];
@@ -40,6 +41,14 @@ for (const file of files) {
 // Use a callback: replacement strings interpret dollar sequences in source.
 html = html.replace("{{SOURCE_APPENDIX}}", () => appendix);
 const galleryItems = [
+  [
+    "artifacts/wildlife/m08/doe-before.jpg",
+    "Frozen M07: the doe at time10 s, field of view35°, before bounded shoulder participation.",
+  ],
+  [
+    "artifacts/wildlife/m08/doe-after.jpg",
+    "M08 at the same camera, field of view and time: bounded corrections, still visibly synthetic anatomy and coating.",
+  ],
   [
     "artifacts/wildlife/m07/water-before.jpg",
     "M06 water, summer at five seconds: long parallel foam filaments.",

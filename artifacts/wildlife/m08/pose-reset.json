@@ -1,0 +1,29 @@
+{
+  "samples": [
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 0
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 5
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 12
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 35
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 40
+    }
+  ]
+}

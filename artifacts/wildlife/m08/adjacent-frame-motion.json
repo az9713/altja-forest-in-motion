@@ -1,0 +1,15 @@
+{
+  "maxima": {
+    "red-fox": {
+      "bone": "front_cannon_L",
+      "degrees": 1.2822951563606726,
+      "frame": 660
+    },
+    "roe-doe": {
+      "bone": "forearm_L",
+      "degrees": 3.256287828308997,
+      "frame": 306
+    }
+  },
+  "method": "Adjacent normalized local corrected-joint quaternions across all960seasonal frames; scalar maxima are not a smoothness/perceptual certificate"
+}

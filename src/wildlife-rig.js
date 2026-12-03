@@ -71,7 +71,7 @@ export function makeRoeDoe(actor, mesh) {
 // Small bounded CCD corrections follow the authored pose. Fixed world-space
 // targets support a stationary browsing/sniffing animal; this is kinematic IK,
 // not a simulated muscle/force system.
-export function createStance(actor, mesh) {
+export function createStance(actor, mesh, species) {
   actor.updateMatrixWorld(true);
   mesh.skeleton.update();
   const names = ["front_hoof_L", "front_hoof_R", "hind_hoof_L", "hind_hoof_R"];
@@ -151,7 +151,12 @@ export function createStance(actor, mesh) {
       links = [];
     target.y -= restSoleClearance;
     let parent = bone.parent;
-    for (let j = 0; j < 3 && parent?.isBone; j++, parent = parent.parent)
+    const linkCount = species === "deer" && name.startsWith("front") ? 4 : 3;
+    for (
+      let j = 0;
+      j < linkCount && parent?.isBone;
+      j++, parent = parent.parent
+    )
       links.push(parent);
     return {
       name,
@@ -162,14 +167,25 @@ export function createStance(actor, mesh) {
       soleIndices,
       restRotation,
       terrainNormal,
+      // Authored-pose trust regions, not measured anatomical joint ranges.
+      limits: (species === "deer" ? [20, 65, 55, 50] : [15, 50, 35]).map(
+        (degrees) => THREE.MathUtils.degToRad(degrees),
+      ),
     };
   });
+  const uncorrected = new Map(
+    feet.flatMap((f) => f.links.map((bone) => [bone, new THREE.Quaternion()])),
+  );
   function solve() {
+    for (const [bone, quaternion] of uncorrected)
+      quaternion.copy(bone.quaternion).normalize();
     for (const f of feet) {
-      for (let iteration = 0; iteration < 24; iteration++) {
+      const passes = species === "deer" ? 160 : 80;
+      for (let iteration = 0; iteration < passes; iteration++) {
         f.bone.getWorldPosition(end);
-        if (end.distanceToSquared(f.target) < 1e-9) break;
-        for (const link of f.links) {
+        if (end.distanceToSquared(f.target) < 1e-10) break;
+        for (let j = 0; j < f.links.length; j++) {
+          const link = f.links[j];
           link.getWorldPosition(origin);
           f.bone.getWorldPosition(end);
           a.copy(end).sub(origin).normalize();
@@ -183,7 +199,13 @@ export function createStance(actor, mesh) {
           link.parent.getWorldQuaternion(qParent).invert();
           axis.normalize().applyQuaternion(qParent);
           delta.setFromAxisAngle(axis, angle);
-          link.quaternion.premultiply(delta);
+          link.quaternion.premultiply(delta).normalize();
+          const native = uncorrected.get(link),
+            distance = native.angleTo(link.quaternion);
+          if (distance > f.limits[j])
+            link.quaternion.copy(
+              delta.copy(native).slerp(link.quaternion, f.limits[j] / distance),
+            );
           link.updateMatrixWorld(true);
         }
       }
@@ -207,6 +229,8 @@ export function createStance(actor, mesh) {
         targetError: position.distanceTo(f.target),
         soleOffset: f.offset,
         terrainNormal: f.terrainNormal.toArray(),
+        correctionLimitsDegrees: f.limits.map(THREE.MathUtils.radToDeg),
+        correctedLinks: f.links.map((bone) => bone.name),
         soleSamples: distances.length,
         minSoleHeight: Math.min(...distances),
         maxSoleHeight: Math.max(...distances),

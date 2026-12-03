@@ -1,0 +1,30 @@
+{
+  "actors": {
+    "red-fox": {
+      "commonThreeCount": 4812,
+      "commonThreeRmsDegrees": 19.50813744053081,
+      "commonThreeSumSquaredDegrees": 1831290.4558302544,
+      "joint": 0.000009998490289739207,
+      "maxDegrees": 32.907176373943564,
+      "maxSole": 0.00722025647242952,
+      "minSole": 0.00009698238106969904
+    },
+    "roe-doe": {
+      "commonThreeCount": 4812,
+      "commonThreeRmsDegrees": 16.437238938169216,
+      "commonThreeSumSquaredDegrees": 1300119.7486571637,
+      "joint": 0.000009998573007717513,
+      "maxDegrees": 46.380093889469414,
+      "maxSole": 0.006018348116712868,
+      "minSole": -0.00003122343010919515
+    }
+  },
+  "cpuMilliseconds": {
+    "max": 50.80000000074506,
+    "median": 6.100000001490116,
+    "p95": 15.5
+  },
+  "limits": "Sampled kinematic support and authored-pose deviation; no force, balance, collision, anatomical-range or perceptual certificate. CPU timings are a short uncontrolled desktop sample, not a frame-rate benchmark.",
+  "method": "401 times,0..40s at0.1s; authored quaternion normalization; RMS over common three distal links per foot, including baseline; maximum spans every corrected link",
+  "samples": 401
+}

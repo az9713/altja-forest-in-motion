@@ -97,7 +97,7 @@ export async function createWildlife(scene, renderer) {
       bone,
       quaternion: bone.quaternion.clone(),
     }));
-    const stance = createStance(object, mesh),
+    const stance = createStance(object, mesh, s.species),
       head = object.getObjectByName("head"),
       fuzz = createFuzz(mesh, winter, s.species);
     return {

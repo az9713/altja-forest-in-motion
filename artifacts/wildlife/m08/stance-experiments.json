@@ -1,0 +1,148 @@
+{
+  "scope": "Exploratory kinematic trials, not production certification. RMS denominators differ when a fourth shoulder link is included; compare canonical common-three-link probe instead. Prototype quaternion comparisons are not normalized; production probe normalizes them.",
+  "adoptedConfiguration": "Deer front4 links/hind3, limits20/65/55/50,160pass; fox3links15/50/35,80pass. Exact production metrics: contact-sweep.json.",
+  "trials": {
+    "baseline": {
+      "red-fox": {
+        "count": 4812,
+        "joint": 0.00003158995657819984,
+        "maxDegrees": 62.64478123444453,
+        "maxSole": 0.009728249896065575,
+        "minSole": 0.0001530953669439672,
+        "rmsDegrees": 27.344224756585643,
+        "sum2": 3597964.291716086
+      },
+      "roe-doe": {
+        "count": 4812,
+        "joint": 0.00011422107533906564,
+        "maxDegrees": 83.54632331382484,
+        "maxSole": 0.006380798548284217,
+        "minSole": -0.00011292445505062254,
+        "rmsDegrees": 28.70901291429903,
+        "sum2": 3966086.1171344263
+      }
+    },
+    "eightyPasses": {
+      "red-fox": {
+        "count": 5614,
+        "joint": 0.00001253695994894636,
+        "maxDegrees": 38.00470428228214,
+        "maxSole": 0.007265544599708518,
+        "minSole": -0.0005979812339376167,
+        "rmsDegrees": 18.769163092047215,
+        "sum2": 1977708.2465493197
+      },
+      "roe-doe": {
+        "count": 5614,
+        "joint": 0.0002500123564195711,
+        "maxDegrees": 46.380093830547025,
+        "maxSole": 0.0060184321929732665,
+        "minSole": -0.00026191719041124273,
+        "rmsDegrees": 17.387314196944875,
+        "sum2": 1697217.1536361382
+      }
+    },
+    "farFirst": {
+      "red-fox": {
+        "count": 4812,
+        "joint": 0.000009999859692266657,
+        "maxDegrees": 75.93336874384342,
+        "maxSole": 0.007211740274462031,
+        "minSole": -0.0009569696795936888,
+        "rmsDegrees": 31.52069017620183,
+        "sum2": 4780981.41099392
+      },
+      "roe-doe": {
+        "count": 4812,
+        "joint": 0.000009998638787230271,
+        "maxDegrees": 83.30207562883525,
+        "maxSole": 0.005971624383660945,
+        "minSole": -0.000013306927652001477,
+        "rmsDegrees": 29.287404353758113,
+        "sum2": 4127502.8827919094
+      }
+    },
+    "fourLink": {
+      "red-fox": {
+        "count": 5614,
+        "joint": 0.00000999973179471525,
+        "maxDegrees": 38.233546051917926,
+        "maxSole": 0.006982733067953051,
+        "minSole": -0.000481052306336327,
+        "rmsDegrees": 18.20304668994744,
+        "sum2": 1860204.001983025
+      },
+      "roe-doe": {
+        "count": 5614,
+        "joint": 0.017070776913764317,
+        "maxDegrees": 40.0000000000001,
+        "maxSole": 0.006021976777370375,
+        "minSole": -0.014469855176844291,
+        "rmsDegrees": 17.05693704184749,
+        "sum2": 1633332.114414968
+      }
+    },
+    "limited": {
+      "red-fox": {
+        "count": 4812,
+        "joint": 0.00000999849125339332,
+        "maxDegrees": 32.907176060493896,
+        "maxSole": 0.007220256386124335,
+        "minSole": 0.0000969823805234693,
+        "rmsDegrees": 19.50815416956187,
+        "sum2": 1831293.5966455324
+      },
+      "roe-doe": {
+        "count": 4812,
+        "joint": 0.2584923668875539,
+        "maxDegrees": 50.000725876414904,
+        "maxSole": 0.006073056051147718,
+        "minSole": -0.09253327754505893,
+        "rmsDegrees": 22.106485087337553,
+        "sum2": 2351608.438195053
+      }
+    },
+    "moreShoulder": {
+      "15,80,65,65": {
+        "red-fox": {
+          "count": 5614,
+          "joint": 0.00000999973179471525,
+          "maxDegrees": 38.233546051917926,
+          "maxSole": 0.006982733067953051,
+          "minSole": -0.000481052306336327,
+          "rmsDegrees": 18.20304668994744,
+          "sum2": 1860204.001983025
+        },
+        "roe-doe": {
+          "count": 5614,
+          "joint": 0.000009998907786074355,
+          "maxDegrees": 49.63415177549882,
+          "maxSole": 0.006021976777370375,
+          "minSole": -0.00003576944102468005,
+          "rmsDegrees": 17.324114951930117,
+          "sum2": 1684901.5190832035
+        }
+      },
+      "20,65,55,50": {
+        "red-fox": {
+          "count": 5614,
+          "joint": 0.000009996982969336868,
+          "maxDegrees": 38.00470428228214,
+          "maxSole": 0.007265544599708518,
+          "minSole": -0.0005979812339376167,
+          "rmsDegrees": 18.769170384304587,
+          "sum2": 1977709.7833211264
+        },
+        "roe-doe": {
+          "count": 5614,
+          "joint": 0.000009998574984031058,
+          "maxDegrees": 46.380093830547025,
+          "maxSole": 0.0060184321929732665,
+          "minSole": -0.00003125473369958165,
+          "rmsDegrees": 17.395396207933366,
+          "sum2": 1698795.3290227358
+        }
+      }
+    }
+  }
+}
