@@ -1,0 +1,15 @@
+{
+  "reviewer": "/root/review_m11",
+  "date": "2026-12-03",
+  "sourceCommit": "97e7ff05f8f9e4a79c3b90e692baa099eed61cd3",
+  "pagesCommit": "1b3b095e489fbe61180f6421c7372c69dc50fd6f",
+  "method": "CUA browser inventory first; current Chrome provider 1; native Play, Winter, Pause and drag actions; read-only video DOM properties; rendered screenshots inspected in tool results. This record transcribes observations, not an event-instrumentation trace.",
+  "films": {
+    "summer": {"url": "https://az9713.github.io/altja-forest-in-motion/preview.html", "nativePlayClicked": true, "final": {"currentTime": 12, "duration": 12, "ended": true, "muted": false, "error": null, "readyState": 4}, "visualSamples": ["Initial playing summer frame", "Ended summer frame at 12 seconds"]},
+    "seasons": {"url": "https://az9713.github.io/altja-forest-in-motion/seasons.html", "nativePlayClicked": true, "intermediate": {"currentTime": 19.94264, "duration": 40, "ended": false, "muted": false, "error": null, "readyState": 4}, "final": {"currentTime": 40, "duration": 40, "ended": true, "muted": false, "error": null, "readyState": 4}, "visualSamples": ["Winter poster before playback", "Ended winter frame at 40 seconds"]}
+  },
+  "live": {"url": "https://az9713.github.io/altja-forest-in-motion/?v=wildlife-8", "renderedSummerObserved": true, "nativeWinterClicked": true, "panelDismissedAfterSelection": true, "renderedWinterObserved": true, "currentSeasonAccessibleName": "Seasons, currently Winter", "nativePauseClicked": true, "pausedAccessibleState": "Resume, checked", "cameraDrag": {"from": [810,420], "to": [945,450], "changedViewpointObserved": true}, "offPathWinterScreenshotInspected": true},
+  "independentTerminalChecks": {"previewCameraNodeCheck": "passed", "bothCompleteMp4FfmpegDecodes": "passed with no decode-error output", "sourceCI": {"run": 47162949768, "headSha": "97e7ff05f8f9e4a79c3b90e692baa099eed61cd3", "conclusion": "success"}, "pagesCI": {"run": 47163032244, "headSha": "1b3b095e489fbe61180f6421c7372c69dc50fd6f", "conclusion": "success"}},
+  "limitations": ["Unmuted playback is not listening; no perceptual audio assessment.", "Start/intermediate/end state observations do not establish zero stalls, drop counts, every transition frame or a full uninterrupted attentive visual viewing.", "The read-only video bridge did not expose getVideoPlaybackQuality; no quality counters claimed.", "Live Pause checked state is not a new multi-frame bone-matrix hold test; no controlled device/performance or full navigation/LOD sweep.", "The initial live tab was closed while loading, then a fresh owned tab rendered normally; loading snapshot is not treated as a regression."],
+  "cleanup": "All four owned review tabs closed; no user tabs closed."
+}

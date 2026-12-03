@@ -23,7 +23,7 @@
     3,
     3
   ],
-  "plateauCount": 4,
+  "plateauCount": 5,
   "milestones": [
     {
       "id": "M00",
@@ -174,6 +174,20 @@
       ],
       "completeCandidate": true,
       "kind": "refinement"
+    },
+    {
+      "id": "M11",
+      "review": "docs/wildlife/reviews/m11-refined.json",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "completeCandidate": true,
+      "kind": "refinement"
     }
   ],
   "completeIterations": [
@@ -309,6 +323,26 @@
       "pagesCommit": "e42bd42ee6d3ae11c49fafca414d901dc4542aa5",
       "attempt": "Published rock-conforming snow and winter moss burial refinement",
       "review": "docs/wildlife/reviews/m10-refined.json"
+    },
+    {
+      "id": "M11",
+      "kind": "refinement",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "improvedDimensions": [],
+      "improvedFacets": [],
+      "improvedArtifactAxes": [],
+      "plateauCount": 5,
+      "sourceCommit": "97e7ff05f8f9e4a79c3b90e692baa099eed61cd3",
+      "pagesCommit": "1b3b095e489fbe61180f6421c7372c69dc50fd6f",
+      "attempt": "Published camera-aware offline wildlife sound refinement",
+      "review": "docs/wildlife/reviews/m11-refined.json"
     }
   ],
   "bestFacetScores": {
@@ -360,5 +394,24 @@
       "operationalFitness": 3,
       "explanatoryIntegrity": 3
     }
+  },
+  "termination": {
+    "reason": "five-iteration-plateau",
+    "milestone": "M11",
+    "currentScores": [
+      "U",
+      2,
+      "U",
+      2,
+      3,
+      3
+    ],
+    "allDimensionsFour": false,
+    "plateauCount": 5,
+    "review": "docs/wildlife/reviews/m11-refined.json",
+    "reviewedSourceCommit": "97e7ff05f8f9e4a79c3b90e692baa099eed61cd3",
+    "reviewedPagesCommit": "1b3b095e489fbe61180f6421c7372c69dc50fd6f",
+    "exceptionalQualityEstablished": false,
+    "modelReviewLimit": "Separate model executions, not blinded human or field-expert validation"
   }
 }

@@ -16,6 +16,8 @@ Click this seasonal thumbnail to open the **playable four-season video**, then c
 
 The thumbnail is a still image linked to the video player. Opening the JPG file itself shows only that screenshot.
 
+**Quality-loop result:** The loop stopped at M11 under the five-iteration plateau rule. M07, M08, M09, M10, M11 were complete, substantive refinements with fresh reviews and no new best assessed axis or per-artifact/facet grade. Current scores are U, 2, U, 2, 3, 3; U means unassessed. This does not establish exceptional quality. [Final review](docs/wildlife/reviews/m11-refined.json) · [Results and remaining limits](docs/wildlife/RESULTS.md).
+
 ## Wildlife: how it works
 
 Both films and the explorable world share two skinned GLB animals at native metre scale: an antler-free roe-deer adaptation on the left bank and a red fox on the right. They blend idle and lowered-head clips on independent clocks, keep fixed foot supports through inverse kinematics, and change fur appearance continuously with the season. Nearby cameras reveal additional short skinned fur shells. The animals remain stationary; there is no locomotion, hunting, swimming or ecological simulation. Permanent understory openings improve visibility without moving trees, stones or timber between seasons.

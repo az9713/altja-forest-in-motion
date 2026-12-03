@@ -31,8 +31,8 @@
       "sha256": "bc510608253712a61cff80f3a27e4066e7cd7201706d6b54a56724482f79d798"
     },
     "README.md": {
-      "bytes": 15350,
-      "sha256": "05fe32aee8798a30bd872c64a150853d0579a8088f928682e446197dc1148e7c"
+      "bytes": 15798,
+      "sha256": "ca43d9c5229eb64bf674e89fb93ff9b7d5acc85793cca489edfeed2ab8ebd446"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 1695,
@@ -119,8 +119,8 @@
       "sha256": "414bb916f5585852c0e77f45816baf1505269e4fe6ad256a4cb4b9c75d8fb988"
     },
     "artifacts/wildlife-quality-ledger.json": {
-      "bytes": 8274,
-      "sha256": "f38b2cacc8040b781d3cdd2dabbdefa88d8d19d916fec8e853ccc8a69795e337"
+      "bytes": 9631,
+      "sha256": "fdc2853d70a0a3792ff4106795325e266ad82c3f01ea4003e98d56bdb069bbfb"
     },
     "artifacts/wildlife/m01/clearing-probe.jpg": {
       "bytes": 417175,
@@ -730,6 +730,30 @@
       "bytes": 1159,
       "sha256": "7cb12b7ad71c9ef45b4ea95a7fc4606ec4d2482800909568dcd6a783ebb3a5bb"
     },
+    "artifacts/wildlife/m11/publication.json": {
+      "bytes": 1698,
+      "sha256": "722c9fa64a3e35608f95457d0595f9f5fd6f85d734eedf3f39b60a27db02908a"
+    },
+    "artifacts/wildlife/m11/review-audio-check.mjs": {
+      "bytes": 3021,
+      "sha256": "f26da23fad223092d18ff6903dd52162f25c40339a645896f230b4776925d979"
+    },
+    "artifacts/wildlife/m11/review-audio-replacement.json": {
+      "bytes": 1601,
+      "sha256": "7f7e400e59be9fc1b1b15098001bdc8da09a058733b9ee5a5b22a3d5f1b37947"
+    },
+    "artifacts/wildlife/m11/review-check.mjs": {
+      "bytes": 2165,
+      "sha256": "7365a606badc5b9bd657e4ffa6ec5d8c8994df1e2f797b6a0c829e8e6ad5db79"
+    },
+    "artifacts/wildlife/m11/review-integrity.json": {
+      "bytes": 4464,
+      "sha256": "676d633f311df8d40787d604d4e8afc5b588a945e8f5b9e6479a9c5fb380fcb0"
+    },
+    "artifacts/wildlife/m11/review-native.json": {
+      "bytes": 2758,
+      "sha256": "4357968bc552e616d653490bff10ddd451ed1dd87d49267066a000009382d971"
+    },
     "artifacts/wildlife/m11/source/preview-camera.js": {
       "bytes": 930,
       "sha256": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0"
@@ -741,6 +765,10 @@
     "artifacts/wildlife/m11/source/seasons.js": {
       "bytes": 16667,
       "sha256": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f"
+    },
+    "artifacts/wildlife/m11/termination-check.json": {
+      "bytes": 467,
+      "sha256": "d9969f65d555124a6995e52e1c16f09f36cd61c7c15281eefb2e9fc8c11de349"
     },
     "docs/FOUR-SEASONS.md": {
       "bytes": 6783,
@@ -766,13 +794,17 @@
       "bytes": 3442,
       "sha256": "bee28532337424d53d9c7ee1fda168a0580d18e820bdea17fac34acbeb242cb4"
     },
+    "docs/wildlife/RESULTS.md": {
+      "bytes": 2788,
+      "sha256": "26e4d303a5b7bab8d4e6e1c845895842aeb16bd23fb89935ae1165d1728845a1"
+    },
     "docs/wildlife/SOURCES.md": {
       "bytes": 5295,
       "sha256": "54a103fe774c1d2239f628f9dbde64482170b61a4fdf313a8cf161aafbc638bf"
     },
     "docs/wildlife/journey.html": {
-      "bytes": 44531,
-      "sha256": "2ca663eb298af75a92aa550ef440b7125ff05e384dffc2e820ee40bba57a52f7"
+      "bytes": 44681,
+      "sha256": "59d55b210c84bfe1627fd6a09a2f7907cdc22f67f478e10ab9281f0e3ed1971f"
     },
     "docs/wildlife/reviews/m00-baseline.json": {
       "bytes": 8999,
@@ -862,6 +894,14 @@
       "bytes": 3396,
       "sha256": "f75bfc56875ff3c6f40e851404193bbe838ecd09b521d772c62188d71076fa6f"
     },
+    "docs/wildlife/reviews/m11-refined.json": {
+      "bytes": 12752,
+      "sha256": "0af6ae38b44ac1ce95939ca7af4e22ec5410cdefcb9439695ca4f3d712ced500"
+    },
+    "docs/wildlife/reviews/m11-refined.md": {
+      "bytes": 4148,
+      "sha256": "8348d3fc9f12f4da4a26a25746b18b5d835760be261a8854a5da2cbbc48175d7"
+    },
     "docs/wildlife/sources/red-fox-v1.json": {
       "bytes": 2606,
       "sha256": "c25ae7b95c1c815fe9dddb66a812141e65af12f3307a36698ee359db9850d0df"
@@ -891,8 +931,8 @@
       "sha256": "2d57aff4f324bb591bf4b7915b0cae2f30d786308cc5eba37742eb441fbfea7d"
     },
     "public/DEVELOPMENT-JOURNEY-3.html": {
-      "bytes": 3690163,
-      "sha256": "594a73752ed04ab8f17da9666eb0186da7064d1778d562f9992bfcfdeb9d67e1"
+      "bytes": 3690394,
+      "sha256": "4ebe6cc25acb250c17ba2e51aac7340f4b19c1d3e2abbc614f115b21e2410c15"
     },
     "public/assets/bark.webp": {
       "bytes": 1585682,

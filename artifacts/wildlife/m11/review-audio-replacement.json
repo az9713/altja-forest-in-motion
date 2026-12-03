@@ -1,0 +1,42 @@
+{
+  "auditoryPerceptionAssessed": false,
+  "scope": "Video packet identity and PCM signal difference, not timbre/balance or perceptual continuity certification",
+  "films": {
+    "summer": {
+      "seconds": 12,
+      "baselineMp4Sha256": "856a3cb63951d11a1612b7b6ff1bb23530a2c7e8317b407362345fc701731007",
+      "videoPacketsSha256": "SHA256=1af2022ada48a99e4e2ea19a15f3f2def30a31ed7a36f5aab3657cac75b349da",
+      "videoPacketsIdentical": true,
+      "oldWavSha256": "6e003d420381153d76891bbed1d0bb3296e2a2e62e4bef5671935b580e36f578",
+      "newWavSha256": "740dbfc96beec3f5e93bcaa756c86f3e458ac78832ea8caa9ebb5bc0f706128c",
+      "changedSamples": 883314,
+      "totalSamples": 1152000,
+      "rmsDifference": [
+        0.00007365360650102637,
+        0.00009019199856967441
+      ],
+      "peakAbsoluteDifference": [
+        0.00048828125,
+        0.00054931640625
+      ]
+    },
+    "seasons": {
+      "seconds": 40,
+      "baselineMp4Sha256": "2744335dbdc93eb8eb4db39b0dc09265d45597370f604ccf7f43d759f5d06c81",
+      "videoPacketsSha256": "SHA256=cf1484f3c43b3ed210ee4ec928136536a7c2b2e63821e30db84a3ea509b739ba",
+      "videoPacketsIdentical": true,
+      "oldWavSha256": "f8d7e97bc6a3a05ac0f31b5c1104902c8e10735f8845ee9950320f6e58385255",
+      "newWavSha256": "786f2eb34d477c017013969f17c0cf6653422175136dc35cc09db2234732d90e",
+      "changedSamples": 2107831,
+      "totalSamples": 3840000,
+      "rmsDifference": [
+        0.00006687656449035793,
+        0.00006583542350245904
+      ],
+      "peakAbsoluteDifference": [
+        0.000732421875,
+        0.00067138671875
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "reviewedSourceCommit": "97e7ff05f8f9e4a79c3b90e692baa099eed61cd3",
+  "metadataOnlyChangedPaths": [
+    "README.md",
+    "artifacts/wildlife-quality-ledger.json",
+    "docs/wildlife/journey.html",
+    "public/DEVELOPMENT-JOURNEY-3.html"
+  ],
+  "runtimeAndMediaUnchanged": true,
+  "embeddedSourceHashesUnchanged": true,
+  "embeddedSourceCount": 22,
+  "plateau": 5,
+  "currentScores": [
+    "U",
+    2,
+    "U",
+    2,
+    3,
+    3
+  ],
+  "handoffTracked": false
+}
