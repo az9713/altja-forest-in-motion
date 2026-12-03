@@ -1,0 +1,781 @@
+{
+  "milestone": "M05",
+  "name": "Published bank-placement and terrain-foot refinement",
+  "reviewDate": "2026-12-03",
+  "reviewer": "Independent Codex reviewer agent /root/review_m05",
+  "notAHumanExpertReview": true,
+  "sourceCommit": "6cfb1a6e952f56f12bdb5c18931f9103ae55641b",
+  "pagesCommit": "b78b4e65ed7a7b822a12b1c303738fa9f1f93b7b",
+  "scope": "Frozen M05 source and full encoded films, independent Chrome public playback, published source integrity, native stills, repeated-time developer-API test, and clean-checkout one-second capture. Future M06 changes are excluded.",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "axes": [
+    "sensoryFidelity",
+    "physicalEcologicalCredibility",
+    "continuityIdentity",
+    "artisticFitness",
+    "operationalFitness",
+    "explanatoryIntegrity"
+  ],
+  "aggregateScores": [
+    "U",
+    2,
+    "U",
+    2,
+    3,
+    3
+  ],
+  "aggregation": "Minimum applicable assessment across films/live/docs. Required unknown auditory components remain U; scores are not averaged.",
+  "provisionalVisualOnlyScore": 2,
+  "provisionalFilmVisualContinuityScore": 3,
+  "provisionalLiveVisualContinuityScore": 1,
+  "maximumSupportedLiveContinuityScore": 1,
+  "audioPerceptuallyAuditioned": false,
+  "allDimensionsFour": false,
+  "qualityAcceptancePassed": false,
+  "releaseReadyUnderRubric": false,
+  "artifactDeliveryComplete": true,
+  "eligibleForCompletedCandidatePlateauCount": true,
+  "substantiveRefinementAttemptVerified": true,
+  "isCompleteCandidateBaseline": false,
+  "isNonImprovingRefinementIteration": true,
+  "recommendedPlateauCountAfterThisReview": 1,
+  "plateauEligibilityReason": "M05 changes placement and terrain-aware foot orientation, rerenders both complete films, adds annotated comparisons/equations, and is committed, pushed and publicly served. These are substantive changes rather than another opinion on M04. No aggregate ordinal axis score increases over M04; quantitative support/visibility improvements remain within existing grade2. U is not converted to zero or treated as assessed.",
+  "comparisonWithM04": {
+    "previousScores": [
+      "U",
+      2,
+      "U",
+      2,
+      3,
+      3
+    ],
+    "currentScores": [
+      "U",
+      2,
+      "U",
+      2,
+      3,
+      3
+    ],
+    "improvedOrdinalAxes": [],
+    "regressedAggregateAxes": [],
+    "quantitativeAndExpositoryImprovements": [
+      "Revised upper-bank anchors and conservative clearance/sight-line evidence.",
+      "Lower supplied joint/sole errors with terrain-oriented feet.",
+      "Four annotated comparisons and explicit placement/normal/contact-objective equations.",
+      "Independent clean-checkout24-frame export now exercised."
+    ],
+    "newlyDiscoveredExistingDefect": "Repeated-time pose drift is confirmed in M05 but the additive/cached-binding mechanism also exists in frozen M04. This is new evidence, not proof that M05 introduced the defect. Live visual-continuity confidence is revised downward; the combined continuity axis remains U because perceptual audio continuity is unassessed."
+  },
+  "perArtifact": {
+    "summerFilm": {
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "visualFidelity": 2,
+      "visualContinuity": 3,
+      "auditoryFidelity": "U",
+      "audioContinuity": "U"
+    },
+    "seasonalFilm": {
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "visualFidelity": 2,
+      "visualContinuity": 3,
+      "auditoryFidelity": "U",
+      "audioContinuity": "U"
+    },
+    "liveWorld": {
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "visualFidelity": 2,
+      "visualContinuity": 1,
+      "evidenceLimit": "Frozen public capture page loaded native M05 actors and directly reproduced repeated-time drift. Default free-navigation controls were not all re-tested; current delivery assessment also uses prior independent M04 UI checks, unchanged control source and M05 capture/publication evidence. No new portable frame-rate claim."
+    },
+    "documentation": {
+      "applicableScores": {
+        "operationalFitness": 3,
+        "explanatoryIntegrity": 3
+      },
+      "evidence": "Published bytes equal frozen file;13equations,12matching source excerpts,4figures,1footer. Clean-checkout npmci/verify and short capture succeed. Full fresh12/40-second rendering, external-reader learning and perceptual audio were not assessed."
+    }
+  },
+  "observations": {
+    "sensoryFidelity": "Decoded native summer/winter frames and M05 off-path images were inspected. Wildlife is clearer, but the doe forelimb remains awkward and the fox has smooth simplified/toy-like form and fur. Flat foliage cards, highly streaked water and constructed snow remain visible. Visual2. Audio streams and unmuted playback are verified, but timbre/balance were not perceptually auditioned; combined U.",
+    "physicalEcologicalCredibility": "The changed anchors and finite-difference terrain-normal foot orientation are real. Anatomical sole selection occurs before tilt, avoiding a selection bias that would hide an elevated toe. Supplied401-time errors and conservative clearance improve, and fresh1-second capture exposes small actual sole distances. However rest-pose capsules ignore rocks/alpha foliage, no whole-motion collision/force/balance/anatomical-limit certificate exists, and the close doe visibly retains excessive bend/splay. Score2. No new ecological survey or independently calibrated sex-specific anatomy is claimed.",
+    "continuityIdentity": "Both public films ran to ended;288/960 total browser frames,0/2 dropped,0waiting/stalled events. Fixed landmarks/identity and smooth seasonal construction remain supported. Film visual continuity provisionally3. Independently repeated update(12,12) rotates heads again, and100identical calls produce large changes. Main animate holds t during pause but still calls wildlife.update, so live pause is not a fixed pose. This caps live visual continuity at1. Auditory continuity remains unassessed; combined U.",
+    "artisticFitness": "Clearer bank openings and improved support visibility are meaningful. In the wide summer shot the deer and especially fox remain small peripheral details; the close doe pose and synthetic fox form still distract when inspected. Winter silhouettes are easier to read. The experience remains functional with noticeable compromises:2; no blinded discoverability study.",
+    "operationalFitness": "Independent public playback completed both movies without media errors/waiting/stalls;2seasonal dropped frames under uncontrolled desktop load do not establish an encoded defect or performance regression. Range requests206 and fresh-checkout24-frame1080p capture/audio prove usable delivery/export. UI/source largely retained from M04; no broad device claim. Score3 for delivery; the pause/pose failure is classified primarily under continuity to avoid double-counting.",
+    "explanatoryIntegrity": "The added comparisons and equations honestly distinguish contact proxies from anatomy. Published document equals frozen source and all12embedded SHA256 values match their commit files. Clean npmci/verify and1-second export now work independently. The new repeated-time finding must be documented: passing absolute time to AnimationMixer does not make externally mutated postprocessing idempotent. Full fresh film export, human learning and acoustic perception remain unverified;3 rather than4."
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "primaryDimension": "continuityIdentity",
+      "title": "Identical-time updates accumulate procedural head rotation; pause is not pose-stable",
+      "frozenLocations": [
+        "src/wildlife-actors.js:125",
+        "src/main.js:288",
+        "node_modules/three/src/animation/PropertyMixer.js:233"
+      ],
+      "evidence": {
+        "after100SameTime": [
+          {
+            "name": "roe-doe",
+            "radians": 0.8730435893087543
+          },
+          {
+            "name": "red-fox",
+            "radians": 2.2510318043541853
+          }
+        ],
+        "afterOneAdditionalSameTime": [
+          {
+            "from": [
+              0.007322484196047249,
+              0.9090521398913916,
+              0.4165841993853752,
+              0.005309708704535831
+            ],
+            "name": "roe-doe",
+            "radians": 0.008730435892758119,
+            "to": [
+              0.009140889478900675,
+              0.9090203008907116,
+              0.41654826622120267,
+              0.009277856228977106
+            ]
+          },
+          {
+            "from": [
+              0.1286663271197792,
+              0.8469381395921942,
+              0.5156626146318062,
+              -0.015258828287522407
+            ],
+            "name": "red-fox",
+            "radians": 0.04032153502827473,
+            "to": [
+              0.1390356292094377,
+              0.8470736324967314,
+              0.5129639847725573,
+              0.0018180388850739216
+            ]
+          }
+        ],
+        "season": 12,
+        "seconds": 12
+      },
+      "cause": "The head quaternion is multiplied after mixer evaluation. PropertyMixer compares cached accumulator buffers and can skip binding.setValue when native clip output is unchanged; it does not check the externally mutated scene quaternion. Repeating a time therefore applies the additive rotation again. CCD also mutates bound bones, so all procedural bone state needs an authored-pose restoration strategy.",
+      "recommendation": "Restore a cached pre-procedural authored pose on every controlled bone before mixer sampling, capture the newly sampled authored pose, then apply analytic head offset and IK from that base. An isolated sampling rig is another option. Add repeated-time, A-B-A seek, and paused-UI invariance tests for full bone matrices, not only foot positions.",
+      "introducedByM05": false,
+      "independentlyReproducedOnFrozenPublicM05": true
+    },
+    {
+      "severity": "medium",
+      "primaryDimension": "physicalEcologicalCredibility",
+      "title": "Small support errors coexist with an implausible forelimb configuration",
+      "evidence": "M05 doe-close.jpg: front limb bends/splays despite small target error. The current CCD rotates three ancestors without anatomical joint bounds or source-pose regularization.",
+      "recommendation": "After fixing authored-pose restoration, compare native joint deviation and rendered stance. Test body support-plane fitting and constrained limb bending; retain contact and visibility checks."
+    },
+    {
+      "severity": "medium",
+      "primaryDimension": "sensoryFidelity",
+      "title": "Fur and anatomy remain visibly synthetic at inspection scale",
+      "evidence": "M05 fox-close.jpg and independently decoded1080p frames show smooth simplified silhouette/coating; native map sizes and shell counts do not remove the effect.",
+      "recommendation": "Use controlled close-view A/B tests of silhouette, eye/nose material and resolved fur detail against photographic references; do not enlarge animals or hide them to gain apparent quality."
+    },
+    {
+      "severity": "medium",
+      "primaryDimension": "explanatoryIntegrity",
+      "title": "Absolute clock sampling must be separated from a history-independent complete pose",
+      "evidence": "The short clean export works, but the same time/season developer-API call produces different head quaternions. Source hashes certify byte integrity, not this mathematical invariant.",
+      "recommendation": "Add the cached-binding failure and fix to the journey, explicitly distinguishing deterministic clip sampling, postprocessing idempotence and fixed-sequence export reproducibility."
+    }
+  ],
+  "independentChecks": {
+    "frozenFiles": [
+      {
+        "file": "public/media/forest-preview.mp4",
+        "bytes": 14002562,
+        "sha256": "e2b391dd1bec6c984183173513d00e487d33c59a5e733ca32fb2fc7fb8f97333"
+      },
+      {
+        "file": "public/media/forest-four-seasons.mp4",
+        "bytes": 42163471,
+        "sha256": "4319aa291e50ee08ab05efece7d1a085c10c5694c0961cff7de3dec6e08233ca"
+      }
+    ],
+    "fullMediaDecode": {
+      "forest-preview": {
+        "duration": 12.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "frames": 288,
+        "pix_fmt": "yuv420p",
+        "codec": "h264",
+        "audioCodec": "aac",
+        "audioRate": "48000",
+        "audioChannels": 2,
+        "fullDecode": true,
+        "snapshots": [
+          "artifacts\\qa\\m05-review\\forest-preview-0.jpg",
+          "artifacts\\qa\\m05-review\\forest-preview-6.jpg",
+          "artifacts\\qa\\m05-review\\forest-preview-11.5.jpg"
+        ]
+      },
+      "forest-four-seasons": {
+        "duration": 40.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "frames": 960,
+        "pix_fmt": "yuv420p",
+        "codec": "h264",
+        "audioCodec": "aac",
+        "audioRate": "48000",
+        "audioChannels": 2,
+        "fullDecode": true,
+        "snapshots": [
+          "artifacts\\qa\\m05-review\\forest-four-seasons-3.jpg",
+          "artifacts\\qa\\m05-review\\forest-four-seasons-12.jpg",
+          "artifacts\\qa\\m05-review\\forest-four-seasons-22.jpg",
+          "artifacts\\qa\\m05-review\\forest-four-seasons-35.jpg",
+          "artifacts\\qa\\m05-review\\forest-four-seasons-39.5.jpg"
+        ]
+      }
+    },
+    "publicBrowserPlayback": {
+      "summer": {
+        "droppedFrames": 0,
+        "duration": 12,
+        "ended": true,
+        "error": null,
+        "events": {
+          "playing": 1,
+          "stalled": 0,
+          "waiting": 0
+        },
+        "height": 1080,
+        "muted": false,
+        "src": "https://az9713.github.io/altja-forest-in-motion/media/forest-preview.mp4?v=wildlife-2",
+        "time": 12,
+        "totalFrames": 288,
+        "width": 1920
+      },
+      "seasons": {
+        "droppedFrames": 2,
+        "duration": 40,
+        "ended": true,
+        "error": null,
+        "events": {
+          "playing": 1,
+          "stalled": 0,
+          "waiting": 0
+        },
+        "height": 1080,
+        "muted": false,
+        "src": "https://az9713.github.io/altja-forest-in-motion/media/forest-four-seasons.mp4?v=wildlife-2",
+        "time": 40,
+        "totalFrames": 960,
+        "width": 1920
+      },
+      "perceptualAudioAudition": false
+    },
+    "publishedDocumentAndRangeCI": {
+      "document": {
+        "status": 200,
+        "bytes": 1625469,
+        "sha256": "4fa2c023888b2854cc6988896a343b545c83c9ed7353b99d69ca944b3083a856",
+        "matchesFrozenFile": true
+      },
+      "ranges": [
+        {
+          "film": "forest-preview",
+          "status": 206,
+          "bytes": 1024,
+          "contentRange": "bytes 0-1023/14002562"
+        },
+        {
+          "film": "forest-four-seasons",
+          "status": 206,
+          "bytes": 1024,
+          "contentRange": "bytes 0-1023/42163471"
+        }
+      ],
+      "ci": {
+        "conclusion": "success",
+        "headSha": "6cfb1a6e952f56f12bdb5c18931f9103ae55641b",
+        "status": "completed",
+        "url": "https://github.com/az9713/altja-forest-in-motion/actions/runs/47124309260"
+      }
+    },
+    "embeddedSources": {
+      "equations": 13,
+      "figures": 4,
+      "footers": 1,
+      "unreplacedPlaceholders": [],
+      "sources": [
+        {
+          "file": "src/wildlife-state.js",
+          "declared": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+          "embedded": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+          "frozenSource": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+          "match": true
+        },
+        {
+          "file": "src/wildlife-actors.js",
+          "declared": "b7885cc5bd862614cb30cff995930f48df7b9de8acbfd0227b16084ed67215c2",
+          "embedded": "b7885cc5bd862614cb30cff995930f48df7b9de8acbfd0227b16084ed67215c2",
+          "frozenSource": "b7885cc5bd862614cb30cff995930f48df7b9de8acbfd0227b16084ed67215c2",
+          "match": true
+        },
+        {
+          "file": "src/wildlife-rig.js",
+          "declared": "33da16d8cad29e4d9a8c8e91e5b07f68c63211453e314f57b3fcb4fe1f9afa21",
+          "embedded": "33da16d8cad29e4d9a8c8e91e5b07f68c63211453e314f57b3fcb4fe1f9afa21",
+          "frozenSource": "33da16d8cad29e4d9a8c8e91e5b07f68c63211453e314f57b3fcb4fe1f9afa21",
+          "match": true
+        },
+        {
+          "file": "src/wildlife-audio.js",
+          "declared": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+          "embedded": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+          "frozenSource": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+          "match": true
+        },
+        {
+          "file": "src/math.js",
+          "declared": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+          "embedded": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+          "frozenSource": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+          "match": true
+        },
+        {
+          "file": "src/audio.js",
+          "declared": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+          "embedded": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+          "frozenSource": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+          "match": true
+        },
+        {
+          "file": "src/preview-export.js",
+          "declared": "c069618dc3216a1a638d93050a55c952dd046ba1c799f5f6afec0c1405e89d8b",
+          "embedded": "c069618dc3216a1a638d93050a55c952dd046ba1c799f5f6afec0c1405e89d8b",
+          "frozenSource": "c069618dc3216a1a638d93050a55c952dd046ba1c799f5f6afec0c1405e89d8b",
+          "match": true
+        },
+        {
+          "file": "src/capture-session.js",
+          "declared": "b725b2eecd42e7fb3bfda8d819b6411d6331a1f62ad3212eeec086bb7bde1659",
+          "embedded": "b725b2eecd42e7fb3bfda8d819b6411d6331a1f62ad3212eeec086bb7bde1659",
+          "frozenSource": "b725b2eecd42e7fb3bfda8d819b6411d6331a1f62ad3212eeec086bb7bde1659",
+          "match": true
+        },
+        {
+          "file": "scripts/capture-middleware.mjs",
+          "declared": "020f3fd28d9db0a54e633953435c196ac003e18aa28c1cd061d586bdd5cfa3bf",
+          "embedded": "020f3fd28d9db0a54e633953435c196ac003e18aa28c1cd061d586bdd5cfa3bf",
+          "frozenSource": "020f3fd28d9db0a54e633953435c196ac003e18aa28c1cd061d586bdd5cfa3bf",
+          "match": true
+        },
+        {
+          "file": "scripts/encode-wildlife.ps1",
+          "declared": "ff10e14802f7d9a72ab8622991637f7a37a652257b8d042416d428fefa621e7a",
+          "embedded": "ff10e14802f7d9a72ab8622991637f7a37a652257b8d042416d428fefa621e7a",
+          "frozenSource": "ff10e14802f7d9a72ab8622991637f7a37a652257b8d042416d428fefa621e7a",
+          "match": true
+        },
+        {
+          "file": "scripts/check-wildlife.mjs",
+          "declared": "66d7e88c7b99dc0c8f7733dffb0c37e818b4f888cf0b7c0c0a57edeae84757e6",
+          "embedded": "66d7e88c7b99dc0c8f7733dffb0c37e818b4f888cf0b7c0c0a57edeae84757e6",
+          "frozenSource": "66d7e88c7b99dc0c8f7733dffb0c37e818b4f888cf0b7c0c0a57edeae84757e6",
+          "match": true
+        },
+        {
+          "file": "artifacts/wildlife/m05/source/placement-audit.js",
+          "declared": "aee09fe2b26f705f2b5be3583b43d676644087d6a2302d42895d975aeb2956d1",
+          "embedded": "aee09fe2b26f705f2b5be3583b43d676644087d6a2302d42895d975aeb2956d1",
+          "frozenSource": "aee09fe2b26f705f2b5be3583b43d676644087d6a2302d42895d975aeb2956d1",
+          "match": true
+        }
+      ]
+    },
+    "cleanCheckout": {
+      "commit": "6cfb1a6e952f56f12bdb5c18931f9103ae55641b",
+      "npmCi": "passed;27packages",
+      "npmVerify": "passed",
+      "captureDuration": 1,
+      "captureFrames": 24,
+      "captureResolution": [
+        1920,
+        1080
+      ],
+      "captureState": "complete",
+      "captureSeconds": 4.166400000002235,
+      "fullLengthFreshCapture": false,
+      "serverPort": 5175,
+      "serverStopped": true,
+      "consoleAppErrors": 0,
+      "unrelatedExtensionErrors": 1
+    },
+    "repeatedTime": {
+      "after100SameTime": [
+        {
+          "name": "roe-doe",
+          "radians": 0.8730435893087543
+        },
+        {
+          "name": "red-fox",
+          "radians": 2.2510318043541853
+        }
+      ],
+      "afterOneAdditionalSameTime": [
+        {
+          "from": [
+            0.007322484196047249,
+            0.9090521398913916,
+            0.4165841993853752,
+            0.005309708704535831
+          ],
+          "name": "roe-doe",
+          "radians": 0.008730435892758119,
+          "to": [
+            0.009140889478900675,
+            0.9090203008907116,
+            0.41654826622120267,
+            0.009277856228977106
+          ]
+        },
+        {
+          "from": [
+            0.1286663271197792,
+            0.8469381395921942,
+            0.5156626146318062,
+            -0.015258828287522407
+          ],
+          "name": "red-fox",
+          "radians": 0.04032153502827473,
+          "to": [
+            0.1390356292094377,
+            0.8470736324967314,
+            0.5129639847725573,
+            0.0018180388850739216
+          ]
+        }
+      ],
+      "season": 12,
+      "seconds": 12
+    }
+  },
+  "suppliedEvidenceNotIndependentlyRecomputed": {
+    "contactSweep": {
+      "final": {
+        "actors": [
+          {
+            "anatomy": {
+              "components": 3,
+              "removedTriangles": 1400,
+              "sex": "adult doe adaptation"
+            },
+            "anchor": [
+              -8.65,
+              1.4008108209677228,
+              -0.25
+            ],
+            "browseWeight": 4.44033026468738e-05,
+            "feet": [
+              {
+                "joint": [
+                  -8.364039349127962,
+                  1.5071653388769826,
+                  -0.26779372289457015
+                ],
+                "maxSoleHeight": 0.005618597584719387,
+                "minSoleHeight": 0.0003761223956588733,
+                "name": "front_hoof_L",
+                "soleOffset": 0.0594590264042969,
+                "soleSamples": 47,
+                "target": [
+                  -8.364034757214913,
+                  1.507220696258944,
+                  -0.26779256419939984
+                ],
+                "targetError": 5.5559589429525555e-05,
+                "terrainNormal": [
+                  -0.045091836438931235,
+                  0.9953816716729496,
+                  -0.08474699985326559
+                ]
+              },
+              {
+                "joint": [
+                  -8.399073272997425,
+                  1.5188407535379742,
+                  -0.11169977705107008
+                ],
+                "maxSoleHeight": 0.006280026186074483,
+                "minSoleHeight": 0.0003319642761838715,
+                "name": "front_hoof_R",
+                "soleOffset": 0.05921561965727351,
+                "soleSamples": 49,
+                "target": [
+                  -8.399070974369453,
+                  1.5188694002725018,
+                  -0.1116984471597438
+                ],
+                "targetError": 2.876956205074267e-05,
+                "terrainNormal": [
+                  -0.045091836438934184,
+                  0.9953816716730146,
+                  -0.08474699985249756
+                ]
+              },
+              {
+                "joint": [
+                  -8.9737216240643,
+                  1.4605227050803644,
+                  -0.4046376280294018
+                ],
+                "maxSoleHeight": 0.005231307594181223,
+                "minSoleHeight": -3.068629687308366e-05,
+                "name": "hind_hoof_L",
+                "soleOffset": 0.05796460419749527,
+                "soleSamples": 49,
+                "target": [
+                  -8.973719227067345,
+                  1.4605504765320572,
+                  -0.4046364600311768
+                ],
+                "targetError": 2.789916384727412e-05,
+                "terrainNormal": [
+                  -0.07548727394392193,
+                  0.9926498313184168,
+                  -0.09459378338999824
+                ]
+              },
+              {
+                "joint": [
+                  -9.008762383135291,
+                  1.4726850243373402,
+                  -0.24855077107760476
+                ],
+                "maxSoleHeight": 0.005481631064949477,
+                "minSoleHeight": -8.894169042794609e-05,
+                "name": "hind_hoof_R",
+                "soleOffset": 0.05816267797256214,
+                "soleSamples": 44,
+                "target": [
+                  -9.00875404679479,
+                  1.472774843003129,
+                  -0.24854856883910795
+                ],
+                "targetError": 9.023157513564184e-05,
+                "terrainNormal": [
+                  -0.07548727394469529,
+                  0.992649831318442,
+                  -0.09459378338911896
+                ]
+              }
+            ],
+            "name": "roe-doe",
+            "species": "deer",
+            "triangles": 11000,
+            "yaw": 1.35
+          },
+          {
+            "anatomy": {
+              "removedTriangles": 0,
+              "sex": "unspecified adult"
+            },
+            "anchor": [
+              8.55,
+              1.0646572787734556,
+              -1
+            ],
+            "browseWeight": 0.0004914021305803697,
+            "feet": [
+              {
+                "joint": [
+                  8.414931532289213,
+                  1.1296998189136866,
+                  -0.8803892064784864
+                ],
+                "maxSoleHeight": 0.00952412550498738,
+                "minSoleHeight": 0.0034358282592281686,
+                "name": "front_hoof_L",
+                "soleOffset": 0.02218607074742729,
+                "soleSamples": 25,
+                "target": [
+                  8.414930036346203,
+                  1.129712226200084,
+                  -0.8803886785421969
+                ],
+                "targetError": 1.2508289969576738e-05,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ]
+              },
+              {
+                "joint": [
+                  8.3708144754481,
+                  1.1220449327346045,
+                  -0.9789723154692764
+                ],
+                "maxSoleHeight": 0.00848756247020055,
+                "minSoleHeight": 0.002419294186359666,
+                "name": "front_hoof_R",
+                "soleOffset": 0.0217537061786357,
+                "soleSamples": 21,
+                "target": [
+                  8.37081242093355,
+                  1.122060533883512,
+                  -0.9789721716874638
+                ],
+                "targetError": 1.5736503756633257e-05,
+                "terrainNormal": [
+                  -0.02358633829652304,
+                  0.9976525067392668,
+                  -0.06428966046433207
+                ]
+              },
+              {
+                "joint": [
+                  8.802060366083865,
+                  1.1299563770078558,
+                  -1.053641765862401
+                ],
+                "maxSoleHeight": 0.006177822974983815,
+                "minSoleHeight": 0.00023498519249076644,
+                "name": "hind_hoof_L",
+                "soleOffset": 0.02225270218533071,
+                "soleSamples": 25,
+                "target": [
+                  8.802057892655014,
+                  1.1299761352185955,
+                  -1.0536416783567422
+                ],
+                "targetError": 1.9912619093479293e-05,
+                "terrainNormal": [
+                  -0.03460115839579995,
+                  0.9965445139996426,
+                  -0.07551020762046023
+                ]
+              },
+              {
+                "joint": [
+                  8.757942804735874,
+                  1.1207709857164547,
+                  -1.1522214582797303
+                ],
+                "maxSoleHeight": 0.005995641790548678,
+                "minSoleHeight": 0.00018277249023257447,
+                "name": "hind_hoof_R",
+                "soleOffset": 0.0219250254402239,
+                "soleSamples": 30,
+                "target": [
+                  8.757941008990889,
+                  1.1207881887985998,
+                  -1.1522207202928216
+                ],
+                "targetError": 1.731228927725924e-05,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ]
+              }
+            ],
+            "name": "red-fox",
+            "species": "fox",
+            "triangles": 11000,
+            "yaw": -1.15
+          }
+        ],
+        "seasonWinter": 1,
+        "thinnedInstances": 203
+      },
+      "perActor": {
+        "red-fox": {
+          "joint": 3.158995657819984e-05,
+          "max": 0.009728249896065575,
+          "min": 0.0001530953669439672
+        },
+        "roe-doe": {
+          "joint": 0.00011422107533906564,
+          "max": 0.006380798548284217,
+          "min": -0.00011292445505062254
+        }
+      },
+      "samples": 401
+    },
+    "restPoseClearanceAndVisibility": {
+      "capsules": 104,
+      "method": "Conservative cylinder capsules, 18 skinned points per region, 3 canonical cameras; ignores alpha foliage and rocks; not perceptual visibility certification",
+      "actors": [
+        {
+          "name": "roe-doe",
+          "baseline": {
+            "baseY": 1.4008108209677228,
+            "clearance": 0.3652455557249869,
+            "heightRange": 0.06405255087960882,
+            "score": 5.547058560231502,
+            "visibility": {
+              "feet": 0.6111111111111112,
+              "head": 1,
+              "torso": 1
+            },
+            "x": -8.65,
+            "z": -0.25
+          }
+        },
+        {
+          "name": "red-fox",
+          "baseline": {
+            "baseY": 1.0646572787734556,
+            "clearance": 0.4392134498638078,
+            "heightRange": 0.010985533397195546,
+            "score": 5.9890144666028045,
+            "visibility": {
+              "feet": 1,
+              "head": 1,
+              "torso": 1
+            },
+            "x": 8.55,
+            "z": -1
+          }
+        }
+      ]
+    },
+    "completePublicMediaHashes": "Parent publication.json; reviewer independently matched frozen local film hashes and performed public full playback/range checks, not a second complete remote-file hash download."
+  },
+  "limitations": [
+    "No perceptual audio audition.",
+    "No controlled foreground or physical-phone performance study.",
+    "No whole-motion collision/anatomical force study.",
+    "Only1second independently exported from a fresh checkout; full films independently decoded and publicly played, not freshly re-rendered by reviewer.",
+    "Future M06 local fixes excluded. Live Pages URLs may advance; frozen commits remain the authority."
+  ],
+  "evidenceDirectory": "artifacts/qa/m05-review (local ignored QA evidence; essential findings reproduced in this report)"
+}
