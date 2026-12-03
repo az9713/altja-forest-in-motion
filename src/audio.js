@@ -29,7 +29,7 @@ export function createRiverSource(ctx, random = Math.random) {
   const gain = ctx.createGain();
   gain.gain.value = 0;
   source.connect(low).connect(high).connect(gain);
-  return { source, gain };
+  return { source, gain, low };
 }
 export class RiverAudio {
   async toggle() {
@@ -37,16 +37,34 @@ export class RiverAudio {
       this.ctx = new AudioContext();
       const graph = createRiverSource(this.ctx);
       this.gain = graph.gain;
+      this.low = graph.low;
       this.gain.connect(this.ctx.destination);
       graph.source.start();
     }
     await this.ctx.resume();
     this.on = !this.on;
+    this.setSeason(this.weights || [0, 1, 0, 0], true);
+    return this.on;
+  }
+  setSeason(weights, force = false) {
+    this.weights = weights;
+    if (!this.ctx) return;
+    const level =
+      0.69 * weights[0] +
+      0.55 * weights[1] +
+      0.48 * weights[2] +
+      0.3 * weights[3];
+    if (!force && Math.abs(level - (this.level ?? -1)) < 0.001) return;
+    this.level = level;
     this.gain.gain.setTargetAtTime(
-      this.on ? 0.55 : 0,
+      this.on ? level : 0,
       this.ctx.currentTime,
       0.25,
     );
-    return this.on;
+    this.low.frequency.setTargetAtTime(
+      4100 - 2300 * weights[3],
+      this.ctx.currentTime,
+      0.25,
+    );
   }
 }

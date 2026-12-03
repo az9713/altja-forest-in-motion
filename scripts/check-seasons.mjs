@@ -1,5 +1,9 @@
 import assert from "node:assert/strict";
-import { seasonWeights, SEASON_DURATION } from "../src/seasons.js";
+import {
+  seasonWeights,
+  SEASON_DURATION,
+  advanceSeason,
+} from "../src/seasons.js";
 assert.equal(SEASON_DURATION, 40);
 for (let i = 0; i <= 4000; i++) {
   const t = i / 100,
@@ -30,6 +34,23 @@ for (const t of [6, 10, 16, 20, 26, 31]) {
 }
 assert.deepEqual(seasonWeights(0), [1, 0, 0, 0]);
 assert.deepEqual(seasonWeights(40), [0, 0, 0, 1]);
+let value = 12,
+  velocity = 0;
+for (let i = 0; i < 1200; i++) {
+  const target = i < 180 ? 36 : i < 400 ? 3 : 22;
+  const next = advanceSeason(value, velocity, target, 1 / 60);
+  assert(next.value >= 0 && next.value <= 40);
+  assert(
+    Math.abs(next.value - value) < 0.5,
+    "No value jump during interrupted live transition",
+  );
+  value = next.value;
+  velocity = next.velocity;
+}
+assert(
+  Math.abs(value - 22) < 1e-6,
+  "Live control converges to the selected season",
+);
 console.log(
   "Season weights stay normalized, bounded, continuous and C1 across the 40-second timeline.",
 );

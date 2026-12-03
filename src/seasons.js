@@ -15,6 +15,20 @@ export function seasonWeights(seconds) {
   return [1 - summer, summer - autumn, autumn - winter, winter];
 }
 
+// Exact critically damped response. Retain velocity when a person changes
+// direction mid-transition, so neither the displayed season nor its rate snaps.
+export function advanceSeason(value, velocity, target, dt) {
+  const omega = 1.8,
+    displacement = value - target,
+    c = velocity + omega * displacement;
+  const decay = Math.exp(-omega * dt);
+  const next = target + (displacement + c * dt) * decay;
+  return {
+    value: Math.max(0, Math.min(40, next)),
+    velocity: next < 0 || next > 40 ? 0 : (velocity - omega * c * dt) * decay,
+  };
+}
+
 // All seasonal effects alter the existing 3D materials and geometry. No backplate.
 export function createSeasons({
   scene,
@@ -107,33 +121,33 @@ export function createSeasons({
     transparent: true,
     opacity: 0,
   });
-  const caps = new THREE.Group();
-  for (const r of world.rocks.filter((r) => r.sy > 0.28 && r.y + r.sy > 0.08)) {
-    const geo = new THREE.SphereGeometry(
-      1,
-      28,
-      14,
-      0,
-      Math.PI * 2,
-      0,
-      Math.PI * 0.46,
-    );
-    const p = geo.attributes.position;
-    for (let i = 0; i < p.count; i++) {
-      const x = p.getX(i),
-        y = p.getY(i),
-        z = p.getZ(i);
-      const n = 1 + 0.045 * Math.sin(x * 9 + z * 6) * Math.cos(z * 8 - y * 4);
-      p.setXYZ(i, x * n, y * n, z * n);
-    }
-    geo.computeVertexNormals();
-    const cap = new THREE.Mesh(geo, snowMaterial);
-    cap.position.set(r.x, r.y + 0.045, r.z);
-    cap.scale.set(r.sx * 1.025, r.sy * 1.04, r.sz * 1.025);
-    cap.receiveShadow = true;
-    caps.add(cap);
+  const capGeo = new THREE.SphereGeometry(
+    1,
+    28,
+    14,
+    0,
+    Math.PI * 2,
+    0,
+    Math.PI * 0.46,
+  );
+  const p = capGeo.attributes.position;
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i),
+      y = p.getY(i),
+      z = p.getZ(i);
+    const n = 1 + 0.045 * Math.sin(x * 9 + z * 6) * Math.cos(z * 8 - y * 4);
+    p.setXYZ(i, x * n, y * n, z * n);
   }
-  scene.add(caps);
+  capGeo.computeVertexNormals();
+  const capItems = world.rocks
+    .filter((r) => r.sy > 0.28 && r.y + r.sy > 0.08)
+    .map((r) => ({
+      p: [r.x, r.y + 0.045, r.z],
+      s: [r.sx * 1.025, r.sy * 1.04, r.sz * 1.025],
+    }));
+  const caps = instances(scene, capGeo, snowMaterial, capItems, {
+    shadow: false,
+  });
 
   // Leaf litter follows the same riverbank height function; never placed in midair.
   const random = rng(4012),
@@ -249,7 +263,7 @@ export function createSeasons({
       new THREE.Color(0),
     );
   const scalar = (key, w) => palette.reduce((v, p, i) => v + p[key] * w[i], 0);
-  function update(seconds) {
+  function update(seconds, motionTime = seconds) {
     const w = seasonWeights(seconds);
     uniforms.spring.value = w[0];
     uniforms.autumn.value = w[2];
@@ -273,25 +287,25 @@ export function createSeasons({
     litterMesh.visible = w[2] > 0.001;
     fallingMat.opacity = w[2] * 0.95;
     falling.visible = w[2] > 0.001;
-    for (let i = 0; i < seeds.length; i++) {
+    for (let i = 0; falling.visible && i < seeds.length; i++) {
       const s = seeds[i],
-        y = (((s.y - seconds * s.speed) % 18) + 18) % 18;
+        y = (((s.y - motionTime * s.speed) % 18) + 18) % 18;
       dummy.position.set(
-        s.x + Math.sin(seconds * 0.55 + s.phase) * 1.1,
+        s.x + Math.sin(motionTime * 0.55 + s.phase) * 1.1,
         y,
-        s.z + Math.cos(seconds * 0.34 + s.phase) * 0.5,
+        s.z + Math.cos(motionTime * 0.34 + s.phase) * 0.5,
       );
       dummy.rotation.set(
-        seconds * 0.9 + s.phase,
-        seconds * 0.45 + s.phase,
-        Math.sin(seconds + s.phase),
+        motionTime * 0.9 + s.phase,
+        motionTime * 0.45 + s.phase,
+        Math.sin(motionTime + s.phase),
       );
       dummy.scale.setScalar(s.size * smooth(y / 0.6) * smooth((18 - y) / 0.6));
       dummy.updateMatrix();
       falling.setMatrixAt(i, dummy.matrix);
     }
     falling.instanceMatrix.needsUpdate = true;
-    snowTime.value = seconds;
+    snowTime.value = motionTime;
     flakes.visible = w[3] > 0.001;
     water.material.uniforms.waterColor.value
       .set(0x182d25)

@@ -133,6 +133,60 @@ kbd {
   border-radius: 4px;
   box-shadow: 0 12px 50px #0005;
 }
+.season-panel {
+  position: fixed;
+  right: 38px;
+  top: 105px;
+  width: min(350px, calc(100vw - 44px));
+  padding: 17px 18px 19px;
+  background: #101b15d9;
+  border: 1px solid #e4efdb35;
+  border-radius: 4px;
+  backdrop-filter: blur(16px);
+}
+.season-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #e5e9d9ad;
+}
+.season-heading output {
+  margin-left: auto;
+  font:
+    17px Georgia,
+    serif;
+  color: #eef2e6;
+  letter-spacing: 0;
+}
+.season-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  margin-bottom: 18px;
+}
+#close-seasons {
+  border: 0;
+  background: none;
+  backdrop-filter: none;
+  font-size: 20px;
+  line-height: 1;
+  padding: 0 3px;
+  margin-left: 14px;
+}
+.season-buttons button {
+  padding: 12px 3px;
+  font-size: 11px;
+  min-height: 44px;
+}
+#season {
+  height: 18px;
+  margin: 0;
+  display: block;
+  touch-action: pan-y;
+}
 .panel-heading {
   font-size: 18px;
   font-family: Georgia, serif;
@@ -261,6 +315,8 @@ select {
   }
   nav {
     gap: 5px;
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
   }
   nav button {
     font-size: 10px;
@@ -283,6 +339,11 @@ select {
     right: 22px;
     top: 100px;
     width: 260px;
+  }
+  .season-panel {
+    right: 22px;
+    top: 112px;
+    padding: 14px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

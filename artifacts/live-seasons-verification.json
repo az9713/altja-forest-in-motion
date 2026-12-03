@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "scope": "Live four-season exploration, December 2 2026 Pacific",
+  "modelChecks": {
+    "normalizedContinuousSeasonWeights": true,
+    "continuousFirstDerivativesAtFilmBoundaries": true,
+    "interruptedLiveTransitionsBoundedAndConvergent": true,
+    "dampingOmegaPerSecond": 1.8
+  },
+  "browserChecks": {
+    "winterSelectionTarget": 36,
+    "cameraBeforeWinter": [
+      0.3998352333618048, 3.5608167094131784, 14.388713485283631
+    ],
+    "cameraAfterWinter": [
+      0.3998352333618048, 3.5608167094131784, 14.388713485283631
+    ],
+    "keyboardMovementObserved": true,
+    "intermediateSliderTarget": 18,
+    "autumnButtonTarget": 22,
+    "springButtonTarget": 3,
+    "soundToggleEnabled": true,
+    "browserErrors": [],
+    "unrunnableShaderPrograms": 0
+  },
+  "mobileLayout": {
+    "viewportWidth": 390,
+    "horizontalOverflow": false,
+    "panelLeft": 22,
+    "panelRight": 368.3999938964844,
+    "minimumSeasonButtonHeightCssPixels": 44
+  },
+  "compactControls": {
+    "hiddenByDefault": true,
+    "headerToggleOpensMenu": true,
+    "presetSelectionClosesMenu": true,
+    "escapeClosesMenu": true,
+    "focusReturnsToHeaderToggle": true,
+    "mobileHeaderRightAt390Pixels": 368.40000915527344,
+    "mobileHorizontalOverflow": false
+  },
+  "limitations": [
+    "Browser observations are functional checks, not a cross-device performance benchmark.",
+    "Live ambience uses seasonal river synthesis; the film adds wind and bird-like chirps.",
+    "Seasonal appearances are artistic extrapolations from one photograph."
+  ]
+}

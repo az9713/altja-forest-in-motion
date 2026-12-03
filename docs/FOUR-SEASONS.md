@@ -11,7 +11,36 @@ remains available separately.
 
 `src/seasons.js` supplies material shader hooks, rock snow caps, instanced
 leaf litter, tumbling leaves, snow particles, lighting palettes, and sound.
-`src/main.js` loads it only on `?capture=1&seasons=1` pages.
+`src/main.js` shares it between the live explorer and `?capture=1&seasons=1`
+export pages. The original single-season preview capture remains available.
+
+## Explore the seasons yourself
+
+Open **Seasons** in the header to reveal four season buttons and a continuous
+year slider. The menu starts closed, closes after a button choice or pointer
+release on the slider, and dismisses with Escape, its close button, or a click
+back into the forest. Keyboard slider adjustment keeps the menu open. This
+replaced the first persistent panel after the user reported that it obscured
+the scene. Atmosphere and Seasons menus do not overlap.
+They change a target seasonal coordinate without changing the camera or static
+world transforms. The displayed coordinate follows an exact critically damped
+response with omega = 1.8 per second, solving
+value'' + 2*omega*value' + omega^2*(value − target) = 0 while the target is fixed.
+Position and velocity are retained when
+the target changes, so reversing the slider does not reset a transition.
+
+For displacement x = value − target, c = velocity + omega*x and elapsed time d:
+value' = target + (x + c*d) exp(−omega*d),
+velocity' = (velocity − omega*c*d) exp(−omega*d).
+The parameter is bounded to the slider's [0,40] interval. A separate motion
+clock continues snow and leaf animation while you hold a season. The Pause
+control freezes visual motion; manual seasonal selection still responds.
+
+The live sound toggle retains river synthesis, with seasonally changing gain
+and filtering. The film additionally includes the synthesized wind/chirp track.
+Snow caps now share one instanced geometry for live rendering. The recorded
+film predates this draw-call optimization; it remains a valid fixed-camera
+render of the same seasonal construction.
 
 With S(x) = clamp(x,0,1)^2 [3 − 2 clamp(x,0,1)], define
 a = S((t−6)/4), b = S((t−16)/4), c = S((t−26)/5).

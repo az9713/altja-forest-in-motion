@@ -2,11 +2,17 @@
 
 A navigable Three.js woodland stream inspired by a still photograph: mossy rocks, rough trunks, curved fern rosettes, hanging foliage, fallen timber, reflective flowing water, soft light shafts, drifting particles, and optional synthesized river sound.
 
+**[Explore the 3D world in all four seasons](https://az9713.github.io/altja-forest-in-motion/?v=seasons)** — open **Seasons** in the header, then choose Spring / Summer / Autumn / Winter or use the continuous year slider. Walk and look around freely while the same forest changes smoothly around you; changing seasons preserves your camera position. The menu starts closed and dismisses after selection so it does not cover the forest.
+
 [![Watch the animated forest preview](artifacts/forest-desktop.jpg)](https://az9713.github.io/altja-forest-in-motion/preview.html)
 
 **[Play the 12-second video with sound](https://az9713.github.io/altja-forest-in-motion/preview.html)** · **[Explore the live 3D scene](https://az9713.github.io/altja-forest-in-motion/)**
 
 **[Watch Altja through four seasons — 40 seconds, 1080p](https://az9713.github.io/altja-forest-in-motion/seasons.html)** — one continuous camera move through the same forest, with gradual foliage, lighting, reflection, leaf-fall, and snow transitions. River, wind, and synthesized bird-like sounds blend continuously. There are no cuts or music splices. [Seasonal development journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-2.html) · [Models and reproduction](docs/FOUR-SEASONS.md).
+
+[![Play the four-season film with sound](public/media/forest-four-seasons-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/seasons.html)
+
+Click this autumn thumbnail to open the **playable four-season video**, then choose **Play four seasons with sound**. The same player provides a 1080p MP4 download.
 
 The thumbnail is a still image linked to the video player. Opening the JPG file itself shows only that screenshot.
 
@@ -51,6 +57,7 @@ The production build contains the scene and DEVELOPMENT-JOURNEY.html. Static fil
 - H hides/shows controls; a touch-accessible Show controls button also restores them.
 - Atmosphere changes stream-flow phase speed, shafts/particles, bloom, and quality, or resets the camera.
 - Sound on generates the river locally through Web Audio. It requires a user gesture.
+- The season buttons choose a destination; the year slider explores intermediate states. Changes ease continuously, including when you reverse direction midway. Snow and falling leaves keep moving while you stay in a season. River level and filtering change gently with the season.
 - Reduced-motion preference starts visual animation paused.
 
 There is no character collision system. Touch devices support orbit/pinch; keyboard translation is a desktop control.
@@ -68,6 +75,14 @@ The final render is a detailed procedural 3D interpretation with visible differe
 - **Sound:** independent stereo leaky-noise plus white-noise buffers, low-pass 4100 Hz, high-pass 160 Hz, and an exponential gain ramp. The eight-second buffer has a seven-second steady loop.
 
 The journey derives these constructions and distinguishes implemented approximations from possible physical models.
+
+## How the seasons are animated
+
+One forest is built once. A continuous seasonal coordinate blends four appearance presets using cubic smoothstep weights that sum to one. The live slider follows a critically damped spring with angular rate 1.8 per second, preserving both its current value and velocity when you change direction. The movie advances along the same seasonal coordinate on an explicit 40-second timeline.
+
+The programming separates **seasonal appearance** from **animation time**: stopping the slider holds the season while snow, water, wind, and leaves keep moving. Shaders recolor textured foliage, dissolve deciduous leaves gradually, favor snow on upward-facing surfaces, and blend light/fog/water parameters. Instanced geometry supplies leaf litter and rock snow caps. Existing geometry and the live camera are not regenerated or reset.
+
+The [seasonal journey with equations](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-2.html) explains the blending functions, exact damping solution, snow coverage masks, particle trajectories, audio envelopes, failures and verification. [The reproduction guide](docs/FOUR-SEASONS.md) connects those models to the actual source and video exporter.
 
 ## Texture provenance: 2K delivery, smaller native originals
 

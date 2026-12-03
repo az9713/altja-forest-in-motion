@@ -86,6 +86,64 @@ async function init() {
   });
   composer.addPass(finish);
   composer.addPass(new OutputPass());
+  const { createSeasons, advanceSeason, seasonalAudio, SEASON_DURATION } =
+    await import("./seasons.js");
+  const seasons =
+    !captureMode || new URLSearchParams(location.search).has("seasons")
+      ? createSeasons({
+          scene,
+          world,
+          water,
+          air,
+          sun,
+          fill,
+          hemi,
+          renderer,
+          bloom,
+        })
+      : null;
+  let seasonTime = 12,
+    seasonTarget = 12,
+    seasonVelocity = 0,
+    lightScale = 1,
+    bloomScale = 1;
+  seasons?.update(seasonTime, 0);
+  const seasonVisible = (visible, restoreFocus = false) => {
+    $("#season-panel").hidden = !visible;
+    $("#season-toggle").ariaExpanded = String(visible);
+    if (visible) {
+      $("#settings").hidden = true;
+      $("#settings-toggle").ariaExpanded = "false";
+    }
+    if (restoreFocus) $("#season-toggle").focus();
+  };
+  $("#season-toggle").onclick = () => seasonVisible($("#season-panel").hidden);
+  $("#close-seasons").onclick = () => seasonVisible(false, true);
+  document.addEventListener("pointerdown", (event) => {
+    if (
+      !$("#season-panel").hidden &&
+      !$("#season-panel").contains(event.target) &&
+      !$("#season-toggle").contains(event.target)
+    )
+      seasonVisible(false);
+  });
+  const setSeason = (value) => {
+    seasonTarget = THREE.MathUtils.clamp(Number(value), 0, 40);
+    $("#season").value = String(seasonTarget);
+    document.querySelectorAll("[data-season]").forEach((button) => {
+      button.ariaPressed = String(
+        Math.abs(Number(button.dataset.season) - seasonTarget) < 0.2,
+      );
+    });
+  };
+  document.querySelectorAll("[data-season]").forEach((button) => {
+    button.onclick = () => {
+      setSeason(button.dataset.season);
+      seasonVisible(false, true);
+    };
+  });
+  $("#season").oninput = (e) => setSeason(e.target.value);
+  $("#season").onpointerup = () => seasonVisible(false, true);
   const clock = new THREE.Timer();
   clock.connect(document);
   const keys = new Set();
@@ -112,6 +170,7 @@ async function init() {
     }
   };
   const settingsVisible = (v) => {
+    if (v) seasonVisible(false);
     $("#settings").hidden = !v;
     $("#settings-toggle").ariaExpanded = String(v);
   };
@@ -121,9 +180,11 @@ async function init() {
     flow = +e.target.value;
   };
   $("#light").oninput = (e) => {
+    lightScale = Number(e.target.value) / 0.65;
     air.strength.value = +e.target.value;
   };
   $("#bloom").oninput = (e) => {
+    bloomScale = Number(e.target.value) / 0.35;
     bloom.strength = +e.target.value;
   };
   $("#quality").onchange = (e) => {
@@ -141,12 +202,24 @@ async function init() {
     hidden = !hidden;
     document.body.classList.toggle("ui-hidden", hidden);
     $("#restore").hidden = !hidden;
-    if (hidden) settingsVisible(false);
+    if (hidden) {
+      settingsVisible(false);
+      seasonVisible(false);
+    }
   };
   $("#hide-ui").onclick = toggleUI;
   $("#restore").onclick = toggleUI;
   window.addEventListener("keydown", (e) => {
-    if (["INPUT", "SELECT"].includes(e.target.tagName)) return;
+    if (e.code === "Escape") {
+      seasonVisible(false, true);
+      settingsVisible(false);
+      return;
+    }
+    if (
+      ["INPUT", "SELECT"].includes(e.target.tagName) ||
+      (e.code === "Space" && e.target.closest("button"))
+    )
+      return;
     keys.add(e.code);
     if (e.code === "KeyH" && !e.repeat) toggleUI();
     if (e.code === "Space") {
@@ -184,6 +257,29 @@ async function init() {
     if (!paused) {
       t += dt;
       waterTime += dt * flow;
+    }
+    if (!captureMode && seasons) {
+      const next = advanceSeason(
+        seasonTime,
+        seasonVelocity,
+        seasonTarget,
+        Math.min(rawDelta, 1),
+      );
+      seasonTime = next.value;
+      seasonVelocity = next.velocity;
+      const weights = seasons.update(seasonTime, t);
+      air.strength.value *= lightScale;
+      bloom.strength *= bloomScale;
+      audio.setSeason(weights);
+      const names = ["Spring", "Summer", "Autumn", "Winter"];
+      const name = names[weights.indexOf(Math.max(...weights))];
+      if ($("#season-name").textContent !== name)
+        $("#season-name").textContent = name;
+      $("#season").setAttribute("aria-valuetext", name);
+      $("#season-toggle").setAttribute(
+        "aria-label",
+        `Seasons, currently ${name}`,
+      );
     }
     world.windUniform.value = t;
     water.material.uniforms.time.value = waterTime;
@@ -239,6 +335,8 @@ async function init() {
         paused,
         flow,
         fps,
+        season: seasonTime,
+        seasonTarget,
         counts: world.counts,
         triangles: renderer.info.render.triangles,
         calls: renderer.info.render.calls,
@@ -257,19 +355,6 @@ async function init() {
       air,
     });
     if (new URLSearchParams(location.search).has("seasons")) {
-      const { createSeasons, seasonalAudio, SEASON_DURATION } =
-        await import("./seasons.js");
-      const seasons = createSeasons({
-        scene,
-        world,
-        water,
-        air,
-        sun,
-        fill,
-        hemi,
-        renderer,
-        bloom,
-      });
       window.__ALTJA__.seasons = {
         duration: SEASON_DURATION,
         frame(seconds, width = 1920, height = 1080) {
