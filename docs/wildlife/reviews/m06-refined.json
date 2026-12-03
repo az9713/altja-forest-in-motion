@@ -1,0 +1,70 @@
+{
+  "milestone": "M06",
+  "name": "Published deterministic pose and pause correction",
+  "reviewDate": "2026-12-03",
+  "reviewer": "Independent Codex reviewer agent /root/review_m06",
+  "notAHumanExpertReview": true,
+  "sourceCommit": "c43ad75ce637ced9b838b12b338d9cc082f4dd8a",
+  "pagesCommit": "7f0ad5f28f68f510f6e27401d6bc6ee7a03da8da",
+  "scope": "Frozen M06 source and complete public films/world; native stills; independent pause/idempotence/integrity tests. M07 workspace edits excluded.",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "axes": ["sensoryFidelity", "physicalEcologicalCredibility", "continuityIdentity", "artisticFitness", "operationalFitness", "explanatoryIntegrity"],
+  "aggregateScores": ["U", 2, "U", 2, 3, 3],
+  "aggregation": "Minimum applicable assessment across films/live/docs; required unknown auditory components remain U; no average.",
+  "provisionalVisualOnlyScore": 2,
+  "provisionalVisualContinuityScore": 3,
+  "provisionalFilmVisualContinuityScore": 3,
+  "provisionalLiveVisualContinuityScore": 3,
+  "audioPerceptuallyAuditioned": false,
+  "allDimensionsFour": false,
+  "qualityAcceptancePassed": false,
+  "artifactDeliveryComplete": true,
+  "eligibleForCompletedCandidatePlateauCount": true,
+  "substantiveRefinementAttemptVerified": true,
+  "isCompleteCandidateBaseline": false,
+  "isNonImprovingRefinementIteration": false,
+  "recommendedPlateauCountAfterThisReview": 0,
+  "plateauEligibilityReason": "Substantive complete rerendered/published correction. Independently scored live visual continuity improves M05=1 to M06=3. Reset0: auditory U and a historical film3 must not conceal this assessed live gain. M05 demonstrated the same pause defect in M04, superseding any broad prior assumption of correct paused live behavior. Preserve historical reports and annotate the adjudication with per-artifact facets.",
+  "comparisonWithM05": {
+    "previousScores": ["U",2,"U",2,3,3],
+    "currentScores": ["U",2,"U",2,3,3],
+    "improvedAggregateAxes": [],
+    "regressedAggregateAxes": [],
+    "improvedAssessedFacets": [{"facet":"liveVisualContinuity","from":1,"to":3}],
+    "newHistoricalFilmFacetBest": false
+  },
+  "perArtifact": {
+    "summerFilm": {"scores":["U",2,"U",2,3,3],"visualFidelity":2,"visualContinuity":3,"auditoryFidelity":"U","audioContinuity":"U"},
+    "seasonalFilm": {"scores":["U",2,"U",2,3,3],"visualFidelity":2,"visualContinuity":3,"auditoryFidelity":"U","audioContinuity":"U"},
+    "liveWorld": {"scores":["U",2,"U",2,3,3],"visualFidelity":2,"visualContinuity":3,"auditoryFidelity":"U","audioContinuity":"U","evidenceLimit":"Native Pause,5actualRAFframes,5x100same-time evaluations directly checked. No new complete free-navigation/LOD/physical-phone sweep."},
+    "documentation": {"applicableScores":{"operationalFitness":3,"explanatoryIntegrity":3},"evidence":"Published bytes match frozen document:15equations,13source excerpts,1footer. Fresh CI verifies canonical provenance before npmci/verify/build. No reviewer full52sec rerender or unfamiliar-reader study."}
+  },
+  "observations": {
+    "sensoryFidelity": "Bark/moss/atmospheric depth persist, but animals remain small smooth synthetic forms, foliage cards are conspicuous, water has long parallel filaments and winter snow appears constructed/faceted. Visual2. Unmuted playback proves enabled audio, not convincing timbre/balance; combinedU.",
+    "physicalEcologicalCredibility": "Local-Y sole selection improves invariance but roots yaw only, so visible stance does not materially improve overM05. Fixed supports and sourced regional interpretation remain2. No anatomical joint limits, full-motion collision/forces/balance or calibrated sex-specific deer anatomy. Rejected body fit correctly disabled; small support error alone does not establish plausibility.",
+    "continuityIdentity": "Published evaluator100same-time updates at0,5,12,35,40 gave zero bone-matrix deltas. Native Pause held time/matrices across5realRAFframes. This resolves M05 major live defect. Both full films ended288/960frames with0drops/waiting/stalled/mediaerrors. Shared landmarks/season construction persist. Visual3; final IK derivative seams,9mfur threshold and acoustic continuity incomplete; no4, combinedU.",
+    "artisticFitness": "Atmosphere/composition recognizable; wildlife remains peripheral/easy to miss, especially fox. Pause correction improves temporal correctness without changing encounter framing/form. Card edges and artificial winter snow remain distracting. Score2.",
+    "operationalFitness": "Both public1080pplayers completed, ranges206 and native Pause works. RawCDP used when browser property proxies unreliable.100RAF timed out under throttled/uncontrolled Chrome;5RAFcompleted. Neither portable performance failure nor benchmark pass. Device/foreground coverage limited:3.",
+    "explanatoryIntegrity": "PropertyMixer skipped writes and authored-state restoration explained accurately, with quaternion sign ambiguity, invalid oracle and rejected body fit despite lower pose deviation because penetration worsened.13embedded sources match frozen code. CanonicalLF provenance verified before rebuilding removes ambiguity. Still3: independent full rerender/reader transfer absent."
+  },
+  "independentEvidence": {
+    "browser": "Temporary Chrome extension browser1 tab990473596, closed after checks; no remaining page modifications.",
+    "summerPlayback": {"ended":true,"time":12,"totalFrames":288,"droppedFrames":0,"waiting":0,"stalled":0,"errorEvents":0,"mediaError":null,"mutedAtStart":false,"width":1920,"height":1080},
+    "seasonalPlayback": {"ended":true,"time":40,"totalFrames":960,"droppedFrames":0,"waiting":0,"stalled":0,"errorEvents":0,"mediaError":null,"mutedAtStart":false},
+    "sameTimeEvaluation": {"times":[0,5,12,35,40],"season":12,"repeatsEach":100,"maxBoneMatrixDeltaEach":[0,0,0,0,0]},
+    "nativePause": {"paused":true,"timeBefore":1.3678000000007458,"timeAfter":1.3678000000007458,"actualRAFFrames":5,"maxBoneMatrixDelta":0,"hundredRAFProbe":"Timed out60s; no independent100-frame pass claimed."},
+    "completePublicHashesAndSources": "artifacts/wildlife/m06/review-integrity.json: streamed both complete servedMP4s, checked206/1024bytes and13source excerpts against frozencommit.",
+    "freshCheckoutCI": {"run":47133940381,"headSha":"c43ad75ce637ced9b838b12b338d9cc082f4dd8a","conclusion":"success","canonicalProvenanceBeforeBuild":true,"npmCiVerifyBuild":true},
+    "suppliedNotRepeated": ["401-time contact sweep","100realRAF author pause test","Full capture manifests/FFmpegdecode/audioaudit","Rejected support-plane numerical comparison"]
+  },
+  "findings": [
+    {"severity":"high","primaryDimension":"physicalEcologicalCredibility","title":"End-effector contact lacks anatomical and whole-body constraints","recommendation":"Regularize toward authored pose and constrain bend planes/angles; validate final skinned motion/body clearance while preserving contact bounds."},
+    {"severity":"high","primaryDimension":"sensoryFidelity","title":"Smooth animals, foliage cards, water streaks and faceted snow remain synthetic","recommendation":"Refine dominant defects with matched-camera native-resolution and full encoded-motion comparisons; more polygons/smaller contact error alone do not earn scores."},
+    {"severity":"medium","primaryDimension":"artisticFitness","title":"Peripheral wildlife lacks unmistakable encounter","recommendation":"Test if unfamiliar viewers notice both animals after uninterrupted viewing; improve readable silhouettes/pacing while preserving landmarks/scale."},
+    {"severity":"medium","primaryDimension":"continuityIdentity","title":"Acoustics, final IK derivatives and fur LOD incompletely assessed","recommendation":"Retain auditoryU; perceptually audition, inspect seam-adjacent final skinning derivatives and camera passes across9minbothdirections."},
+    {"severity":"low","primaryDimension":"explanatoryIntegrity","title":"Historical live-continuity assumption superseded by defect evidence","recommendation":"Track live/film facets separately; preserve reports and annotate corrected baseline rather than hiding live1to3behindfilm3."}
+  ],
+  "noNewReleaseBlockingFunctionalBugFoundInDocumentedDefaultWorkflow": true,
+  "limitations": ["No perceptual audio audition.","No reviewer full52sec fresh-checkout rerender; full public playback/hashes checked.","No controlled device/foreground benchmark or physical phone.","No new whole-motion anatomical/collision/complete navigation audit.","Documentation browser diagnostic timed out; published bytes/structure/source hashes checked independently outside browser.","URLs may advance; frozen commits define this review."],
+  "nextMilestonePriority": "Retain pause fix and reset0for observed live-continuity gain. Refine dominant perceptual limitation. All4 stopping condition not met."
+}
