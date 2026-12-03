@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#101a14" />
     <title>Altja — Forest in motion</title>
-    <script type="module" crossorigin src="./assets/scene-d-GvhYvK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/scene-C_D5s5Jz.css">
+    <script type="module" crossorigin src="./assets/scene-DfRHQ_r9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/scene-BBqmObKJ.css">
   </head>
   <body>
     <main id="scene" aria-label="Interactive 3D woodland stream"></main>
@@ -22,6 +22,14 @@
         <p>Forest in motion</p>
       </div>
       <nav aria-label="Scene controls">
+        <button
+          id="season-toggle"
+          aria-expanded="false"
+          aria-controls="season-panel"
+          aria-label="Seasons, currently Summer"
+        >
+          Seasons
+        </button>
         <button id="sound" aria-pressed="false">Sound off</button
         ><button id="pause" aria-pressed="false">Pause</button
         ><button
@@ -72,6 +80,34 @@
           <option value="balanced">Balanced</option>
         </select></label
       ><button id="reset">Return to the river</button>
+    </section>
+    <section
+      id="season-panel"
+      class="season-panel chrome"
+      hidden
+      aria-label="Explore four seasons"
+    >
+      <div class="season-heading">
+        <span>Explore the year</span
+        ><output id="season-name" for="season">Summer</output>
+        <button id="close-seasons" aria-label="Close season controls">×</button>
+      </div>
+      <div class="season-buttons" role="group" aria-label="Choose a season">
+        <button data-season="3" aria-pressed="false">Spring</button>
+        <button data-season="12" aria-pressed="true">Summer</button>
+        <button data-season="22" aria-pressed="false">Autumn</button>
+        <button data-season="36" aria-pressed="false">Winter</button>
+      </div>
+      <input
+        id="season"
+        type="range"
+        min="0"
+        max="40"
+        step="0.1"
+        value="12"
+        aria-label="Season through the year"
+        aria-valuetext="Summer"
+      />
     </section>
     <footer class="chrome">
       <span class="place">Inspired by the Altja River, Lahemaa</span

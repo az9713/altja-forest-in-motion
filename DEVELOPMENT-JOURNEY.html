@@ -1002,7 +1002,7 @@ export function atmosphere(scene) {
   scene.add(new THREE.Points(pg, pm));
   return { time, strength };
 }
-</code></pre></details><details class="source"><summary>src/audio.js <span>53 lines</span></summary><p class="hash">SHA-256 ce8a18721336ca7e04448bf5314b8601bfae44057d8732ca80ddac7eedd851de</p><pre><code>// Shared recipe for live playback and offline preview export.
+</code></pre></details><details class="source"><summary>src/audio.js <span>71 lines</span></summary><p class="hash">SHA-256 9596037561855a93e594f5222030a03952ee1d06221ae1f690572397f22ce4d0</p><pre><code>// Shared recipe for live playback and offline preview export.
 export function createRiverSource(ctx, random = Math.random) {
   const length = ctx.sampleRate * 8;
   const buffer = ctx.createBuffer(2, length, ctx.sampleRate);
@@ -1033,7 +1033,7 @@ export function createRiverSource(ctx, random = Math.random) {
   const gain = ctx.createGain();
   gain.gain.value = 0;
   source.connect(low).connect(high).connect(gain);
-  return { source, gain };
+  return { source, gain, low };
 }
 export class RiverAudio {
   async toggle() {
@@ -1041,17 +1041,35 @@ export class RiverAudio {
       this.ctx = new AudioContext();
       const graph = createRiverSource(this.ctx);
       this.gain = graph.gain;
+      this.low = graph.low;
       this.gain.connect(this.ctx.destination);
       graph.source.start();
     }
     await this.ctx.resume();
     this.on = !this.on;
+    this.setSeason(this.weights || [0, 1, 0, 0], true);
+    return this.on;
+  }
+  setSeason(weights, force = false) {
+    this.weights = weights;
+    if (!this.ctx) return;
+    const level =
+      0.69 * weights[0] +
+      0.55 * weights[1] +
+      0.48 * weights[2] +
+      0.3 * weights[3];
+    if (!force &amp;&amp; Math.abs(level - (this.level ?? -1)) &lt; 0.001) return;
+    this.level = level;
     this.gain.gain.setTargetAtTime(
-      this.on ? 0.55 : 0,
+      this.on ? level : 0,
       this.ctx.currentTime,
       0.25,
     );
-    return this.on;
+    this.low.frequency.setTargetAtTime(
+      4100 - 2300 * weights[3],
+      this.ctx.currentTime,
+      0.25,
+    );
   }
 }
 </code></pre></details><details class="source"><summary>src/preview-export.js <span>89 lines</span></summary><p class="hash">SHA-256 1b1485d91291bc906634adbe60173272efc559897f893e8401ca11c9331e9a31</p><pre><code>import { createRiverSource } from &quot;./audio.js&quot;;
@@ -1142,7 +1160,7 @@ export function createPreviewExport({
     },
   };
 }
-</code></pre></details><details class="source"><summary>src/main.js <span>296 lines</span></summary><p class="hash">SHA-256 282df0884b30c9b86db6d7f5eebaf35a234c6a12905c9819eced4a0621f61069</p><pre><code>import * as THREE from &quot;three&quot;;
+</code></pre></details><details class="source"><summary>src/main.js <span>381 lines</span></summary><p class="hash">SHA-256 1a6d4c18c2b08b673fa5f7c0605e63e4e2358b006bfffd41f9942e36f6803058</p><pre><code>import * as THREE from &quot;three&quot;;
 import { OrbitControls } from &quot;three/addons/controls/OrbitControls.js&quot;;
 import { EffectComposer } from &quot;three/addons/postprocessing/EffectComposer.js&quot;;
 import { RenderPass } from &quot;three/addons/postprocessing/RenderPass.js&quot;;
@@ -1230,6 +1248,64 @@ async function init() {
   });
   composer.addPass(finish);
   composer.addPass(new OutputPass());
+  const { createSeasons, advanceSeason, seasonalAudio, SEASON_DURATION } =
+    await import(&quot;./seasons.js&quot;);
+  const seasons =
+    !captureMode || new URLSearchParams(location.search).has(&quot;seasons&quot;)
+      ? createSeasons({
+          scene,
+          world,
+          water,
+          air,
+          sun,
+          fill,
+          hemi,
+          renderer,
+          bloom,
+        })
+      : null;
+  let seasonTime = 12,
+    seasonTarget = 12,
+    seasonVelocity = 0,
+    lightScale = 1,
+    bloomScale = 1;
+  seasons?.update(seasonTime, 0);
+  const seasonVisible = (visible, restoreFocus = false) =&gt; {
+    $(&quot;#season-panel&quot;).hidden = !visible;
+    $(&quot;#season-toggle&quot;).ariaExpanded = String(visible);
+    if (visible) {
+      $(&quot;#settings&quot;).hidden = true;
+      $(&quot;#settings-toggle&quot;).ariaExpanded = &quot;false&quot;;
+    }
+    if (restoreFocus) $(&quot;#season-toggle&quot;).focus();
+  };
+  $(&quot;#season-toggle&quot;).onclick = () =&gt; seasonVisible($(&quot;#season-panel&quot;).hidden);
+  $(&quot;#close-seasons&quot;).onclick = () =&gt; seasonVisible(false, true);
+  document.addEventListener(&quot;pointerdown&quot;, (event) =&gt; {
+    if (
+      !$(&quot;#season-panel&quot;).hidden &amp;&amp;
+      !$(&quot;#season-panel&quot;).contains(event.target) &amp;&amp;
+      !$(&quot;#season-toggle&quot;).contains(event.target)
+    )
+      seasonVisible(false);
+  });
+  const setSeason = (value) =&gt; {
+    seasonTarget = THREE.MathUtils.clamp(Number(value), 0, 40);
+    $(&quot;#season&quot;).value = String(seasonTarget);
+    document.querySelectorAll(&quot;[data-season]&quot;).forEach((button) =&gt; {
+      button.ariaPressed = String(
+        Math.abs(Number(button.dataset.season) - seasonTarget) &lt; 0.2,
+      );
+    });
+  };
+  document.querySelectorAll(&quot;[data-season]&quot;).forEach((button) =&gt; {
+    button.onclick = () =&gt; {
+      setSeason(button.dataset.season);
+      seasonVisible(false, true);
+    };
+  });
+  $(&quot;#season&quot;).oninput = (e) =&gt; setSeason(e.target.value);
+  $(&quot;#season&quot;).onpointerup = () =&gt; seasonVisible(false, true);
   const clock = new THREE.Timer();
   clock.connect(document);
   const keys = new Set();
@@ -1256,6 +1332,7 @@ async function init() {
     }
   };
   const settingsVisible = (v) =&gt; {
+    if (v) seasonVisible(false);
     $(&quot;#settings&quot;).hidden = !v;
     $(&quot;#settings-toggle&quot;).ariaExpanded = String(v);
   };
@@ -1265,9 +1342,11 @@ async function init() {
     flow = +e.target.value;
   };
   $(&quot;#light&quot;).oninput = (e) =&gt; {
+    lightScale = Number(e.target.value) / 0.65;
     air.strength.value = +e.target.value;
   };
   $(&quot;#bloom&quot;).oninput = (e) =&gt; {
+    bloomScale = Number(e.target.value) / 0.35;
     bloom.strength = +e.target.value;
   };
   $(&quot;#quality&quot;).onchange = (e) =&gt; {
@@ -1285,12 +1364,24 @@ async function init() {
     hidden = !hidden;
     document.body.classList.toggle(&quot;ui-hidden&quot;, hidden);
     $(&quot;#restore&quot;).hidden = !hidden;
-    if (hidden) settingsVisible(false);
+    if (hidden) {
+      settingsVisible(false);
+      seasonVisible(false);
+    }
   };
   $(&quot;#hide-ui&quot;).onclick = toggleUI;
   $(&quot;#restore&quot;).onclick = toggleUI;
   window.addEventListener(&quot;keydown&quot;, (e) =&gt; {
-    if ([&quot;INPUT&quot;, &quot;SELECT&quot;].includes(e.target.tagName)) return;
+    if (e.code === &quot;Escape&quot;) {
+      seasonVisible(false, true);
+      settingsVisible(false);
+      return;
+    }
+    if (
+      [&quot;INPUT&quot;, &quot;SELECT&quot;].includes(e.target.tagName) ||
+      (e.code === &quot;Space&quot; &amp;&amp; e.target.closest(&quot;button&quot;))
+    )
+      return;
     keys.add(e.code);
     if (e.code === &quot;KeyH&quot; &amp;&amp; !e.repeat) toggleUI();
     if (e.code === &quot;Space&quot;) {
@@ -1328,6 +1419,29 @@ async function init() {
     if (!paused) {
       t += dt;
       waterTime += dt * flow;
+    }
+    if (!captureMode &amp;&amp; seasons) {
+      const next = advanceSeason(
+        seasonTime,
+        seasonVelocity,
+        seasonTarget,
+        Math.min(rawDelta, 1),
+      );
+      seasonTime = next.value;
+      seasonVelocity = next.velocity;
+      const weights = seasons.update(seasonTime, t);
+      air.strength.value *= lightScale;
+      bloom.strength *= bloomScale;
+      audio.setSeason(weights);
+      const names = [&quot;Spring&quot;, &quot;Summer&quot;, &quot;Autumn&quot;, &quot;Winter&quot;];
+      const name = names[weights.indexOf(Math.max(...weights))];
+      if ($(&quot;#season-name&quot;).textContent !== name)
+        $(&quot;#season-name&quot;).textContent = name;
+      $(&quot;#season&quot;).setAttribute(&quot;aria-valuetext&quot;, name);
+      $(&quot;#season-toggle&quot;).setAttribute(
+        &quot;aria-label&quot;,
+        `Seasons, currently ${name}`,
+      );
     }
     world.windUniform.value = t;
     water.material.uniforms.time.value = waterTime;
@@ -1383,6 +1497,8 @@ async function init() {
         paused,
         flow,
         fps,
+        season: seasonTime,
+        seasonTarget,
         counts: world.counts,
         triangles: renderer.info.render.triangles,
         calls: renderer.info.render.calls,
@@ -1401,19 +1517,6 @@ async function init() {
       air,
     });
     if (new URLSearchParams(location.search).has(&quot;seasons&quot;)) {
-      const { createSeasons, seasonalAudio, SEASON_DURATION } =
-        await import(&quot;./seasons.js&quot;);
-      const seasons = createSeasons({
-        scene,
-        world,
-        water,
-        air,
-        sun,
-        fill,
-        hemi,
-        renderer,
-        bloom,
-      });
       window.__ALTJA__.seasons = {
         duration: SEASON_DURATION,
         frame(seconds, width = 1920, height = 1080) {
@@ -1437,7 +1540,7 @@ init().catch((err) =&gt; {
     &quot;The forest could not load. This scene requires WebGL 2 and a browser with hardware acceleration. &quot; +
     err.message;
 });
-</code></pre></details><details class="source"><summary>src/style.css <span>296 lines</span></summary><p class="hash">SHA-256 b15f068d349c100920cf221b1cd8b4f1a6f72a81d56b173360e64e8ca0c4a96a</p><pre><code>@import url(&quot;https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&amp;family=Italiana&amp;display=swap&quot;);
+</code></pre></details><details class="source"><summary>src/style.css <span>357 lines</span></summary><p class="hash">SHA-256 d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62</p><pre><code>@import url(&quot;https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&amp;family=Italiana&amp;display=swap&quot;);
 [hidden] {
   display: none !important;
 }
@@ -1572,6 +1675,60 @@ kbd {
   border-radius: 4px;
   box-shadow: 0 12px 50px #0005;
 }
+.season-panel {
+  position: fixed;
+  right: 38px;
+  top: 105px;
+  width: min(350px, calc(100vw - 44px));
+  padding: 17px 18px 19px;
+  background: #101b15d9;
+  border: 1px solid #e4efdb35;
+  border-radius: 4px;
+  backdrop-filter: blur(16px);
+}
+.season-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #e5e9d9ad;
+}
+.season-heading output {
+  margin-left: auto;
+  font:
+    17px Georgia,
+    serif;
+  color: #eef2e6;
+  letter-spacing: 0;
+}
+.season-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  margin-bottom: 18px;
+}
+#close-seasons {
+  border: 0;
+  background: none;
+  backdrop-filter: none;
+  font-size: 20px;
+  line-height: 1;
+  padding: 0 3px;
+  margin-left: 14px;
+}
+.season-buttons button {
+  padding: 12px 3px;
+  font-size: 11px;
+  min-height: 44px;
+}
+#season {
+  height: 18px;
+  margin: 0;
+  display: block;
+  touch-action: pan-y;
+}
 .panel-heading {
   font-size: 18px;
   font-family: Georgia, serif;
@@ -1700,6 +1857,8 @@ select {
   }
   nav {
     gap: 5px;
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
   }
   nav button {
     font-size: 10px;
@@ -1723,6 +1882,11 @@ select {
     top: 100px;
     width: 260px;
   }
+  .season-panel {
+    right: 22px;
+    top: 112px;
+    padding: 14px;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   * {
@@ -1732,7 +1896,7 @@ select {
     animation: none;
   }
 }
-</code></pre></details><details class="source"><summary>index.html <span>86 lines</span></summary><p class="hash">SHA-256 cae33c6b64b8afdce447ceb0e5047311acbb4f3e56dd74746571ab773d6162db</p><pre><code>&lt;!doctype html&gt;
+</code></pre></details><details class="source"><summary>index.html <span>122 lines</span></summary><p class="hash">SHA-256 06020c6a0d80afa081a34f1d7ff988694fac815677b7fffea69f056392af6eee</p><pre><code>&lt;!doctype html&gt;
 &lt;html lang=&quot;en&quot;&gt;
   &lt;head&gt;
     &lt;meta charset=&quot;UTF-8&quot; /&gt;
@@ -1754,6 +1918,14 @@ select {
         &lt;p&gt;Forest in motion&lt;/p&gt;
       &lt;/div&gt;
       &lt;nav aria-label=&quot;Scene controls&quot;&gt;
+        &lt;button
+          id=&quot;season-toggle&quot;
+          aria-expanded=&quot;false&quot;
+          aria-controls=&quot;season-panel&quot;
+          aria-label=&quot;Seasons, currently Summer&quot;
+        &gt;
+          Seasons
+        &lt;/button&gt;
         &lt;button id=&quot;sound&quot; aria-pressed=&quot;false&quot;&gt;Sound off&lt;/button
         &gt;&lt;button id=&quot;pause&quot; aria-pressed=&quot;false&quot;&gt;Pause&lt;/button
         &gt;&lt;button
@@ -1804,6 +1976,34 @@ select {
           &lt;option value=&quot;balanced&quot;&gt;Balanced&lt;/option&gt;
         &lt;/select&gt;&lt;/label
       &gt;&lt;button id=&quot;reset&quot;&gt;Return to the river&lt;/button&gt;
+    &lt;/section&gt;
+    &lt;section
+      id=&quot;season-panel&quot;
+      class=&quot;season-panel chrome&quot;
+      hidden
+      aria-label=&quot;Explore four seasons&quot;
+    &gt;
+      &lt;div class=&quot;season-heading&quot;&gt;
+        &lt;span&gt;Explore the year&lt;/span
+        &gt;&lt;output id=&quot;season-name&quot; for=&quot;season&quot;&gt;Summer&lt;/output&gt;
+        &lt;button id=&quot;close-seasons&quot; aria-label=&quot;Close season controls&quot;&gt;×&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;season-buttons&quot; role=&quot;group&quot; aria-label=&quot;Choose a season&quot;&gt;
+        &lt;button data-season=&quot;3&quot; aria-pressed=&quot;false&quot;&gt;Spring&lt;/button&gt;
+        &lt;button data-season=&quot;12&quot; aria-pressed=&quot;true&quot;&gt;Summer&lt;/button&gt;
+        &lt;button data-season=&quot;22&quot; aria-pressed=&quot;false&quot;&gt;Autumn&lt;/button&gt;
+        &lt;button data-season=&quot;36&quot; aria-pressed=&quot;false&quot;&gt;Winter&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;input
+        id=&quot;season&quot;
+        type=&quot;range&quot;
+        min=&quot;0&quot;
+        max=&quot;40&quot;
+        step=&quot;0.1&quot;
+        value=&quot;12&quot;
+        aria-label=&quot;Season through the year&quot;
+        aria-valuetext=&quot;Summer&quot;
+      /&gt;
     &lt;/section&gt;
     &lt;footer class=&quot;chrome&quot;&gt;
       &lt;span class=&quot;place&quot;&gt;Inspired by the Altja River, Lahemaa&lt;/span

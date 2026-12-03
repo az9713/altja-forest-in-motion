@@ -464,6 +464,81 @@ surfaceColor = mix(originalColor, snowColor, 0.97 coverage)</pre>
       playback is verified separately after encoding.
     </p>
     <h2>8. Where things stand — limits and useful next experiments</h2>
+    <h3>Live exploration follow-up</h3>
+    <p>
+      The user later reported, “the season control modal is obsuring the scene”.
+      The initial persistent 350-pixel panel covered the riverbank. It is now
+      hidden behind a small Seasons button in the header. A preset selection or
+      pointer release on the slider closes it; Escape, the close button, and a
+      click outside also dismiss it. Keyboard users can keep adjusting the
+      slider until they dismiss it. Focus returns to the Seasons button after a
+      selection. Seasons and Atmosphere panels are mutually exclusive. A
+      390-pixel viewport check confirmed that the compact header fits without
+      horizontal overflow.
+    </p>
+    <p>
+      The user asked, “ok we have a video for the seasons. do we have a 3D world
+      to explore”, then clarified, “yes but in 4 seasons”. The first published
+      explorer showed summer; the film's seasonal API alone did not satisfy that
+      request. The live scene now exposes four season buttons and a continuous
+      year slider. This follow-up changes the starting-state descriptions above:
+      the module is now shared by live exploration and capture.
+    </p>
+    <p>
+      Season changes never invoke the preview camera path. Live camera movement
+      remains under orbit/WASD control. A critically damped response retains the
+      current value and velocity when a new season is selected:
+    </p>
+    <pre>
+ω = 1.8 s⁻¹; x = value − target; c = velocity + ωx
+value_next = target + (x + cΔt) exp(−ωΔt)
+velocity_next = (velocity − ωcΔt) exp(−ωΔt)</pre>
+    <p>
+      The seasonal coordinate drives appearance; a separate animation clock
+      drives leaves and snow. Without that separation, snowfall would freeze
+      whenever the slider stopped moving. River gain and filtering follow the
+      live season with smooth audio ramps. The wind/chirp composition remains
+      specific to the recorded film. Existing atmosphere sliders still scale the
+      seasonal light and bloom settings.
+    </p>
+    <p>
+      Winter initially used many separate snow-cap meshes. Identical cap
+      geometry is now shared by one instanced mesh, preserving their positions
+      and shapes while reducing draw submissions. The live control initially
+      failed the deliberately conservative check
+      <code
+        >AssertionError [ERR_ASSERTION]: No value jump during interrupted live
+        transition</code
+      >
+      with ω=2.6; reducing ω to 1.8 made the large cross-year transition
+      gentler. Model checks cover interrupted transitions and convergence.
+      Seasonal interpolation uses elapsed time rather than the movement clock's
+      0.05-second clamp, so background throttling does not turn a short control
+      response into a prolonged one.
+    </p>
+    <p>
+      Browser checks exercised winter, the intermediate slider, autumn and
+      spring, river sound, and keyboard movement. Camera coordinates matched
+      before/after the first winter switch; movement was checked separately. The
+      panel remained within a 390-pixel mobile viewport without horizontal
+      overflow. No browser errors were reported. These observations do not
+      certify performance across GPUs. Patch attempts failed with
+      <code>Failed to find expected lines</code> after source formatting changed
+      the expected context; the formatted lines were inspected and the corrected
+      patches applied.
+    </p>
+    <p>
+      <a href="./index.html?v=seasons">Enter the explorable four-season world</a
+      >. Source:
+      <a
+        href="https://github.com/az9713/altja-forest-in-motion/blob/main/src/seasons.js"
+        >seasonal construction and damping</a
+      >,
+      <a
+        href="https://github.com/az9713/altja-forest-in-motion/blob/main/src/main.js"
+        >live controls and rendering</a
+      >. Verification: <code>artifacts/live-seasons-verification.json</code>.
+    </p>
     <p>
       The film, player, source, reproduction notes, and this journey are
       published alongside the original scene. The original photograph remains
