@@ -1,0 +1,33 @@
+{
+  "scope": "Independent native browser Play clicks and complete-film playback; unmuted does not mean perceptual audio audition",
+  "summer": {
+    "droppedFrames": 0,
+    "duration": 12,
+    "ended": true,
+    "error": null,
+    "events": {
+      "errors": 0,
+      "stalled": 0,
+      "startedAt": 0,
+      "waiting": 0
+    },
+    "muted": false,
+    "time": 12,
+    "totalFrames": 288
+  },
+  "seasons": {
+    "droppedFrames": 1,
+    "duration": 40,
+    "ended": true,
+    "error": null,
+    "events": {
+      "errors": 0,
+      "stalled": 0,
+      "startedAt": 0,
+      "waiting": 0
+    },
+    "muted": false,
+    "time": 40,
+    "totalFrames": 960
+  }
+}

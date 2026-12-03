@@ -1,0 +1,17 @@
+{
+  "scope": "Browser viewport layout, not physical-phone performance or reader learning assessment",
+  "desktop": {
+    "width": 1280,
+    "scrollWidth": 1265,
+    "footers": 1,
+    "sources": 22,
+    "equations": 24
+  },
+  "mobile": {
+    "equations": 24,
+    "footers": 1,
+    "scrollWidth": 375,
+    "sources": 22,
+    "width": 390
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "milestone": "M10",
+  "name": "Published rock-conforming snow and winter moss burial refinement",
+  "reviewDate": "2026-12-03",
+  "reviewer": "Independent Codex reviewer agent /root/review_m10",
+  "notAHumanExpertReview": true,
+  "sourceCommit": "aa606913827b2d4f803a9dbaab9f4b9c713b0ef9",
+  "pagesCommit": "e42bd42ee6d3ae11c49fafca414d901dc4542aa5",
+  "scope": "Frozen M10 source, matched native winter images, both complete public film playbacks, sampled encoded transition frame29, public live Winter/Pause controls, documentation/public integrity and fresh CI. Future M11 camera/audio workspace edits excluded.",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "axes": ["sensoryFidelity", "physicalEcologicalCredibility", "continuityIdentity", "artisticFitness", "operationalFitness", "explanatoryIntegrity"],
+  "aggregateScores": ["U", 2, "U", 2, 3, 3],
+  "aggregation": "Minimum applicable assessment across films/live/docs. Required auditory components remain U; no average.",
+  "provisionalVisualOnlyScore": 2,
+  "provisionalVisualContinuityScore": 3,
+  "provisionalFilmVisualContinuityScore": 3,
+  "provisionalLiveVisualContinuityScore": 3,
+  "audioPerceptuallyAuditioned": false,
+  "allDimensionsFour": false,
+  "qualityAcceptancePassed": false,
+  "releaseReadyUnderRubric": false,
+  "artifactDeliveryComplete": true,
+  "eligibleForCompletedCandidatePlateauCount": true,
+  "substantiveRefinementAttemptVerified": true,
+  "isCompleteCandidateBaseline": false,
+  "isNonImprovingRefinementIteration": true,
+  "recommendedPlateauCountAfterThisReview": 4,
+  "plateauEligibilityReason": "M10 replaces generic rock snow domes with copies of real rock geometry/transforms, animates cover growth/normals/coverage, buries moss strands, rerenders and publishes both complete films, and explains the approximations with matching views and source. This is a substantive complete refinement. Conformity and removal of exposed moss improve within grade2; the remaining natural-form and snow/foliage compromises are still noticeable. No aggregate axis, per-artifact axis or assessed visual/auditory facet improves over M09. Counter advances from 3 to 4, without certifying exceptional quality.",
+  "comparisonWithM09": {
+    "previousScores": ["U", 2, "U", 2, 3, 3],
+    "currentScores": ["U", 2, "U", 2, 3, 3],
+    "improvedAggregateAxes": [],
+    "improvedArtifactAxes": [],
+    "improvedAssessedFacets": [],
+    "regressedAggregateAxes": [],
+    "qualitativeWithinGradeImprovements": ["Snow cover follows the existing irregular rock shapes and rotations rather than unrelated unrotated spheres.", "Winter moss strands no longer protrude as conspicuous green speckles through the cover.", "The explanation distinguishes local-unit thickness, interpolated normals, hashed coverage and wet-edge masks from snowpack physics."],
+    "historicalAdjudicationRetained": "M06 live continuity recovery/reset0 remains valid; M07/M08/M09 advanced the plateau to1/2/3."
+  },
+  "perArtifact": {
+    "summerFilm": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U"},
+    "seasonalFilm": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U"},
+    "liveWorld": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U", "evidenceLimit": "Independently observed ready public scene, native Winter selection, season12 then eventual36 with full cover, five families/159instances and native Pause state. No complete navigation/LOD, multi-frame pose-hold or controlled performance sweep."},
+    "documentation": {"applicableScores": {"operationalFitness": 3, "explanatoryIntegrity": 3}, "evidence": "Served22-equation document equals frozen bytes; all19embedded sources match hashes;1footer. Source CI independently verified canonical provenance before npmci/verify/build. Full independent export and unfamiliar-reader transfer unchecked."}
+  },
+  "observations": {
+    "sensoryFidelity": "Native winter before/after images confirm closer snow/rock conformity and removal of green moss speckles. However the cover retains hard cut edges and a smooth manufactured look, ground snow is visibly faceted, bare branches are graphic, and animals retain simplified anatomy/coating. The encoded29-second frame also shows conspicuous transition grain in foliage and cover. Summer retains the previous foliage/water/animal compromises. These remain noticeable rather than minor, so visual2 for each film/live artifact. Enabled playback is not perceptual audio audition; combinedU.",
+    "physicalEcologicalCredibility": "Frozen code copies the actual five rock geometry families and instance matrices, applies a bounded local-Y winter offset, interpolates normals, clips lower/rest-height regions and dissolves tagged moss strands. Independent live state confirms five groups/159instances and full winter cover. These improve object-to-cover coherence. Thickness still inherits rock scale/tilt, face/wet masks and moss burial are artistic, and no accumulation, gravity, forces, melting or field calibration is supplied. Bounded animal IK and water remain approximate. Credibility2 rather than3.",
+    "continuityIdentity": "Both full public films reached ended12/40s with288/960browserframes,0/1drops,0waiting/stalled/error events. The one browser drop under uncontrolled desktop load does not establish an encoded defect. Landmarks and camera remain stable; the new cover grows from the same seasonal weight. Native live Winter selection set target36, dismissed the panel, and eventually reached36/full cover. Visual3retained. This endpoint observation does not independently validate the whole live response curve, every hashed pixel transition or furLOD. Auditory continuity remainsU.",
+    "artisticFitness": "The recognizable Altja framing, diagonal timber, reflective stream and restrained wildlife remain coherent. Snow no longer reads as an unrelated generic dome in several rock locations, but hard sheets/edges and simplified winter forms still attract attention, while the small peripheral animals are easy to overlook. Noticeable compromises keep artistic2; no unfamiliar-viewer discovery study.",
+    "operationalFitness": "Native player clicks started both unmuted films and both completed without media errors/stalls. Public full-file SHA256/byte counts match frozen media and both support206/1024-byte ranges. Live Winter/Pause controls work and the scene reaches readiness with the actual5/159cover structure. One live winter observation counted4,801,343triangles/174calls across passes; this is not a portable frame-rate benchmark. Usable documented desktop delivery3; broad physical-device claims remain unverified.",
+    "explanatoryIntegrity": "The22-equation journey and19source excerpts match the frozen implementation. Local-Y growth, normal interpolation, alpha hashing, original-height cutoff and moss disappearance are explicitly called authored approximations. The older seasonal chapter's hemisphere description is marked historical. Supplied support/offset metrics are not misrepresented as perceptual grades. Independent full rerender, acoustic audition and external-reader transfer are absent, so 3 rather than 4."
+  },
+  "independentChecks": {
+    "integrity": "artifacts/wildlife/m10/review-integrity.json and review-check.mjs: independently streamed both complete public movies; hashes/bytes/206range match frozen audit; all19source excerpts and served document match frozencommit.",
+    "playback": "artifacts/wildlife/m10/review-playback.json: listeners installed at time0; native Play buttons; both complete. Summer288frames0drops, seasons960frames1drop;0waiting/stalled/errors,unmuted. No listening claim.",
+    "liveScene": "artifacts/wildlife/m10/review-live.json: ready, native Winter selected, eventual season/target36, fullcover, fivefamilies159instances, alphaHash true, tagged moss present, GLerror0; nativePause paused=true observed once. No multi-frame hold claim.",
+    "nativeImagesInspected": ["artifacts/wildlife/m10/snow-before.jpg", "artifacts/wildlife/m10/snow-after.jpg"],
+    "encodedVisualSamples": ["Public seasonal film at approximately13s,40s and a completed-playback seek to29s"],
+    "freshCheckoutCI": {"run": 47151381957, "headSha": "aa606913827b2d4f803a9dbaab9f4b9c713b0ef9", "conclusion": "success", "canonicalProvenanceBeforeBuild": true, "npmCiVerifyBuild": true},
+    "suppliedNotRepeated": ["Full explicit-time capture and FFmpeg decode/audio audits", "Detailed native base-vertex/matrix/offset/opacity sweep", "M08 contact/pose/adjacent-frame numerical checks and earlier broad UI checks"]
+  },
+  "findings": [
+    {"severity": "high", "primaryDimension": "sensoryFidelity", "title": "Winter natural forms still show conspicuous synthetic structure", "recommendation": "Compare encoded motion and native off-path views against field reference, focusing on hard snow boundaries, ground facets, foliage structure and animal surface/anatomy. Geometric conformity alone does not establish photographic appearance."},
+    {"severity": "medium", "primaryDimension": "continuityIdentity", "title": "Hashed transition grain remains visible and incompletely characterized", "recommendation": "Retain stable geometry identity, but evaluate temporal aliasing at the actual delivery cadence and multiple camera distances before claiming negligible seasonal transition defects. A single29s frame establishes visible grain, not a measured flicker rate."},
+    {"severity": "medium", "primaryDimension": "physicalEcologicalCredibility", "title": "Conforming cover retains artistic accumulation and burial rules", "recommendation": "Preserve exact underlying transforms while validating slope, scale-dependent thickness, wet margins and plant exposure against a declared physical or photographic reference if stronger realism is required."},
+    {"severity": "medium", "primaryDimension": "operationalFitness", "title": "Winter rendering cost lacks a controlled device comparison", "recommendation": "Keep the disclosed4.80Mtriangle/174call sample separate from a performance guarantee and profile declared target devices before expanding compatibility claims."}
+  ],
+  "noNewReleaseBlockingFunctionalBugFoundInDocumentedDefaultWorkflow": true,
+  "limitations": ["No perceptual audio audition, blinded human or unfamiliar-reader study.", "No independent fresh-checkout full52-second rendering, complete navigation/LOD, multi-frame pose stability or controlled device benchmark.", "Full playback counters do not prove every visual seam; visual observations sampled public motion, one29s transition frame and native winter comparisons.", "Live Winter target/end state observed, without an independently sampled full critically damped trajectory.", "Initial browser creation timed out and left one owned blank tab; exact tab recovered and all 3 owned review tabs ultimately closed.", "Public URLs may advance; frozen commits define this review."],
+  "nextMilestonePriority": "Retain improved rock/snow coherence while addressing another supported perceptual or audiovisual coupling limitation. Plateau 4 of 5; neither stopping condition is met."
+}

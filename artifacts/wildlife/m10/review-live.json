@@ -1,0 +1,15 @@
+{
+  "scope": "Independent public live readiness, native Winter selection, eventual winter state and one native Pause state observation. No multi-frame pose hold or controlled performance claim.",
+  "alphaHash": true,
+  "calls": 174,
+  "glError": 0,
+  "hasMossTag": true,
+  "opacity": 1,
+  "paused": true,
+  "ready": true,
+  "season": 36,
+  "snowFamilies": 5,
+  "snowInstances": 159,
+  "target": 36,
+  "triangles": 4801343
+}

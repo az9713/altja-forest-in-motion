@@ -23,16 +23,16 @@
       "sha256": "bc054816952b69de834457c88a80c5c23e909544a4533c9b2a783d84affda71c"
     },
     "DEVELOPMENT-JOURNEY.html": {
-      "bytes": 946475,
-      "sha256": "1dd8eca29608bb5c27d51edc002fcb1ee69a6557ce58e2f70c3659f38448d108"
+      "bytes": 946619,
+      "sha256": "dd07cf1404ccc46768fe49213c28349bcaa028cbb898ca5bb589eeb401f1f6dd"
     },
     "LICENSE": {
       "bytes": 1090,
       "sha256": "bc510608253712a61cff80f3a27e4066e7cd7201706d6b54a56724482f79d798"
     },
     "README.md": {
-      "bytes": 15927,
-      "sha256": "69d361d9dd8b079faea58778e01a895972ee8395588c8e982ff9057bfff03201"
+      "bytes": 15350,
+      "sha256": "05fe32aee8798a30bd872c64a150853d0579a8088f928682e446197dc1148e7c"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 1695,
@@ -119,8 +119,8 @@
       "sha256": "414bb916f5585852c0e77f45816baf1505269e4fe6ad256a4cb4b9c75d8fb988"
     },
     "artifacts/wildlife-quality-ledger.json": {
-      "bytes": 7480,
-      "sha256": "be579d9cc36c8d4aa107f03345cd3da90d2f404d67f59b8f36cba459012ab3b4"
+      "bytes": 8274,
+      "sha256": "f38b2cacc8040b781d3cdd2dabbdefa88d8d19d916fec8e853ccc8a69795e337"
     },
     "artifacts/wildlife/m01/clearing-probe.jpg": {
       "bytes": 417175,
@@ -654,6 +654,26 @@
       "bytes": 1159,
       "sha256": "e506c36c5dccf43c3d5dad5646c89745972f3d7584d1a30bbd01c09885504cb6"
     },
+    "artifacts/wildlife/m10/publication.json": {
+      "bytes": 1698,
+      "sha256": "2c1d30d0128a769bf99a1cb88b1099bad5aa853e446e3b16e0320e95dce39ca4"
+    },
+    "artifacts/wildlife/m10/review-check.mjs": {
+      "bytes": 2165,
+      "sha256": "e2999f1ff36b8768a9f723d30e477c990999dee203f4452a40bc36017f0af95d"
+    },
+    "artifacts/wildlife/m10/review-integrity.json": {
+      "bytes": 3968,
+      "sha256": "7b5cf15a6fe1894608e68a261eb421402e217e7971b868c3e762b4dabbd59d7f"
+    },
+    "artifacts/wildlife/m10/review-live.json": {
+      "bytes": 424,
+      "sha256": "3a990108f4f0ba957e3154dbf175ec8d26c1ef38e0cf9ed92b1a9a23dfa52dd1"
+    },
+    "artifacts/wildlife/m10/review-playback.json": {
+      "bytes": 659,
+      "sha256": "c9e9d37111684e4edf0660b3313bbb48bf7270d67a273ecfa2228305a05cea56"
+    },
     "artifacts/wildlife/m10/snow-after.jpg": {
       "bytes": 627469,
       "sha256": "a757166a41ab624aa64692bbaafc9e12bc5b371191fe08bfa615c2283fb90c65"
@@ -690,6 +710,38 @@
       "bytes": 627469,
       "sha256": "a757166a41ab624aa64692bbaafc9e12bc5b371191fe08bfa615c2283fb90c65"
     },
+    "artifacts/wildlife/m11/README.md": {
+      "bytes": 2013,
+      "sha256": "c89e1923a5c10150e7fbea8cffb5987e0c92b3f4bc1e9954b10e8990ffd0bce3"
+    },
+    "artifacts/wildlife/m11/audio-replacement.json": {
+      "bytes": 1601,
+      "sha256": "7f7e400e59be9fc1b1b15098001bdc8da09a058733b9ee5a5b22a3d5f1b37947"
+    },
+    "artifacts/wildlife/m11/camera-path-check.json": {
+      "bytes": 6169,
+      "sha256": "ac3bafb2244bd0ecdbd733ec6edfb66b1aad1f307dbff2d9691140c280c98421"
+    },
+    "artifacts/wildlife/m11/document-layout.json": {
+      "bytes": 342,
+      "sha256": "7cb5eb3109115c0c62fe278042e7ad6d1327b700056e123437ae4b9e8308b54c"
+    },
+    "artifacts/wildlife/m11/media-audit.json": {
+      "bytes": 1159,
+      "sha256": "7cb12b7ad71c9ef45b4ea95a7fc4606ec4d2482800909568dcd6a783ebb3a5bb"
+    },
+    "artifacts/wildlife/m11/source/preview-camera.js": {
+      "bytes": 930,
+      "sha256": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0"
+    },
+    "artifacts/wildlife/m11/source/preview-export.js": {
+      "bytes": 3684,
+      "sha256": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827"
+    },
+    "artifacts/wildlife/m11/source/seasons.js": {
+      "bytes": 16667,
+      "sha256": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f"
+    },
     "docs/FOUR-SEASONS.md": {
       "bytes": 6783,
       "sha256": "4b8bf54361cd6e5a066f0754bdcec3df5fb1393854e793f441f67cad684dd0d7"
@@ -719,8 +771,8 @@
       "sha256": "54a103fe774c1d2239f628f9dbde64482170b61a4fdf313a8cf161aafbc638bf"
     },
     "docs/wildlife/journey.html": {
-      "bytes": 41675,
-      "sha256": "efbdc3c1a99bf7f91dac1c0719a83438c26146ae699912a85b53f7134ad34eec"
+      "bytes": 44531,
+      "sha256": "2ca663eb298af75a92aa550ef440b7125ff05e384dffc2e820ee40bba57a52f7"
     },
     "docs/wildlife/reviews/m00-baseline.json": {
       "bytes": 8999,
@@ -802,6 +854,14 @@
       "bytes": 2955,
       "sha256": "59a856cc49d12a0f3419c7908710a04a29f65efa5bf063de762627e4dd59c3bf"
     },
+    "docs/wildlife/reviews/m10-refined.json": {
+      "bytes": 11302,
+      "sha256": "981b0f73a72acfbc154f0622a191added330e423560bad06ee2e2eac0dc7ec19"
+    },
+    "docs/wildlife/reviews/m10-refined.md": {
+      "bytes": 3396,
+      "sha256": "f75bfc56875ff3c6f40e851404193bbe838ecd09b521d772c62188d71076fa6f"
+    },
     "docs/wildlife/sources/red-fox-v1.json": {
       "bytes": 2606,
       "sha256": "c25ae7b95c1c815fe9dddb66a812141e65af12f3307a36698ee359db9850d0df"
@@ -819,8 +879,8 @@
       "sha256": "ffc9aa6421abf6b8eac31bdb982d13669d7001ad96bb797a70a93a13932410cf"
     },
     "package.json": {
-      "bytes": 1233,
-      "sha256": "0aaa34be8dc087c2b668cb774ed7b02526171ebeb5c71fab7d81fc115b88daf3"
+      "bytes": 1274,
+      "sha256": "d405dd06b42a5957bf186a9c815ca571c965d9e1d0c0915fc7452c95b2cfcfab"
     },
     "public/.nojekyll": {
       "bytes": 0,
@@ -831,8 +891,8 @@
       "sha256": "2d57aff4f324bb591bf4b7915b0cae2f30d786308cc5eba37742eb441fbfea7d"
     },
     "public/DEVELOPMENT-JOURNEY-3.html": {
-      "bytes": 3666643,
-      "sha256": "ad55415aa3a95f64a0afc35e0660d1865e4e2da574ff2871511a0727ea261391"
+      "bytes": 3690163,
+      "sha256": "594a73752ed04ab8f17da9666eb0186da7064d1778d562f9992bfcfdeb9d67e1"
     },
     "public/assets/bark.webp": {
       "bytes": 1585682,
@@ -1135,24 +1195,24 @@
       "sha256": "a757166a41ab624aa64692bbaafc9e12bc5b371191fe08bfa615c2283fb90c65"
     },
     "public/media/forest-four-seasons.mp4": {
-      "bytes": 42258432,
-      "sha256": "2744335dbdc93eb8eb4db39b0dc09265d45597370f604ccf7f43d759f5d06c81"
+      "bytes": 42257775,
+      "sha256": "ab7d1f1e55124823947d4c3926a11d79e92446c3dc1acb944dbddc19ef2883a2"
     },
     "public/media/forest-preview-poster.jpg": {
       "bytes": 875016,
       "sha256": "765b30696cab9bdb3347ae22ef2a6f2cff72cff336a2fecfd24d7b3e269a5a31"
     },
     "public/media/forest-preview.mp4": {
-      "bytes": 14002463,
-      "sha256": "856a3cb63951d11a1612b7b6ff1bb23530a2c7e8317b407362345fc701731007"
+      "bytes": 14002035,
+      "sha256": "a6956a2a87b2745585212b1a9a315bcf89c4b9932e1143d891575c46987c4214"
     },
     "public/preview.html": {
       "bytes": 4051,
-      "sha256": "cbb625c168ff6cc00a0092252cf42b3eff1604b483f9fe0c2adc0b75a01e0706"
+      "sha256": "351283a6997451331b188fdbffd1e75ea1d2bf74563406e2f9df772cada94a24"
     },
     "public/seasons.html": {
       "bytes": 5010,
-      "sha256": "fb4730563b92c1a5328d8a41fa099cb35d859c1aa54750e6027e1355b6a75633"
+      "sha256": "643751e7da62a9e99da93d5fdb8aac4edf79d43b7d4ab6caab5988219c023beb"
     },
     "public/wildlife-brief-and-rubric.html": {
       "bytes": 47024,
@@ -1171,8 +1231,8 @@
       "sha256": "ad62eb760997868517ed7907ca50dca000f5e44b58ece8d3b31f3e54ecb3e59e"
     },
     "scripts/build-wildlife-journey.mjs": {
-      "bytes": 8144,
-      "sha256": "fa4e48b9475940f74320b68997000f98d0c57fd586fff4bf51c269daaeb7e070"
+      "bytes": 8244,
+      "sha256": "275d87fc84e59a13ef7103d2d919dc513e1926f3175ab6a05a7907047f168ceb"
     },
     "scripts/capture-middleware.mjs": {
       "bytes": 2920,
@@ -1185,6 +1245,14 @@
     "scripts/check-docs.mjs": {
       "bytes": 3081,
       "sha256": "3a42e547aa8ba1a29dbece82a19382096b929916329c3416e763cb5f909b5759"
+    },
+    "scripts/check-movie-audio.mjs": {
+      "bytes": 3014,
+      "sha256": "f092663881947c9b23777c3ce265f063f5f1065a523c8c3dc626835b89cf5a28"
+    },
+    "scripts/check-preview-camera.mjs": {
+      "bytes": 2105,
+      "sha256": "931af4d9fc3b80e3673d716a52442c19be986304e2154e4c17065baeeed32277"
     },
     "scripts/check-seasons.mjs": {
       "bytes": 1589,
@@ -1246,13 +1314,17 @@
       "bytes": 2546,
       "sha256": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30"
     },
+    "src/preview-camera.js": {
+      "bytes": 930,
+      "sha256": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0"
+    },
     "src/preview-export.js": {
-      "bytes": 3560,
-      "sha256": "c069618dc3216a1a638d93050a55c952dd046ba1c799f5f6afec0c1405e89d8b"
+      "bytes": 3684,
+      "sha256": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827"
     },
     "src/seasons.js": {
-      "bytes": 16476,
-      "sha256": "0fb5de10db1be04158016ec270538fd306e6740d154758cf05f14033a814d700"
+      "bytes": 16667,
+      "sha256": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f"
     },
     "src/snow-geometry.js": {
       "bytes": 2993,

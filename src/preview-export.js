@@ -1,6 +1,11 @@
 import { createRiverSource } from "./audio.js";
 import { createWildlifeAudio } from "./wildlife-audio.js";
 import { rng } from "./math.js";
+import * as THREE from "three";
+import {
+  previewCameraPose,
+  positionPreviewListener,
+} from "./preview-camera.js";
 
 // Available only on a temporary ?capture=1 page. Times are explicit so browser
 // background requestAnimationFrame throttling cannot slow the exported movie.
@@ -27,14 +32,9 @@ export function createPreviewExport({
       camera.aspect = width / height;
       camera.updateProjectionMatrix();
       controls.enableDamping = false;
-      const u = Math.max(0, Math.min(1, seconds / duration));
-      const eased = u * u * (3 - 2 * u);
-      camera.position.set(
-        0.4 + 0.6 * eased,
-        3.56 - 0.1 * eased,
-        14.4 - 1.8 * eased,
-      );
-      controls.target.set(0, 2.4, -13);
+      const pose = previewCameraPose(seconds, duration);
+      camera.position.set(...pose.position);
+      controls.target.set(...pose.target);
       if (position) camera.position.set(...position);
       if (target) controls.target.set(...target);
       controls.update();
@@ -58,8 +58,10 @@ export function createPreviewExport({
       gain.gain.setTargetAtTime(0, seconds - 0.5, 0.1);
       source.start();
       const wildlifeSound = createWildlifeAudio(ctx, ctx.destination);
+      const listener = new THREE.PerspectiveCamera();
       for (let time = 0; time <= seconds; time += 0.125)
         wildlifeSound.set(time, 0, time, {
+          camera: positionPreviewListener(listener, time, seconds),
           ramp: true,
           fade: Math.min(1, time, seconds - time),
         });

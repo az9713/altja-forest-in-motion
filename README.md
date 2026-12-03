@@ -2,14 +2,6 @@
 
 A navigable Three.js woodland stream inspired by a still photograph: mossy rocks, rough trunks, ferns, fallen timber, reflective flowing water, light shafts and drifting particles. A native 3D roe-deer adaptation and red fox inhabit opposite banks, with continuous pose animation, seasonal coat shading and optional synthesized river/rustle sound.
 
-The latest river refinement replaces long foam stripes with broken patches and widening wakes around the same rocks. [Development Journey 3](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html) explains the obstacle coordinates, noise advection, derivative filtering and limits of this visual approximation.
-
-Wildlife stance corrections now stay within bounds around the native animated pose, and the doe's shoulder helps place its forefeet. The journey shows the quaternion projection, matched pose images, measured contact/deviation changes and extra CPU cost. These bounds are artistic controls, not validated anatomical ranges.
-
-Foliage sprays now have shallow curvature, ferns have a folded cross-section, and nearby leaf shadows follow the same wind and winter disappearance pattern. Existing forest placement is retained; the journey reports the additional geometry cost and remaining card-based approximation.
-
-Winter cover now follows the actual rock shapes and rotations, with gradual growth and sample coverage driven by the same seasonal weight. Moss strands disappear under winter cover. This remains an authored approximation of snow, with equations and limits documented in the journey.
-
 **[Explore the 3D world in all four seasons](https://az9713.github.io/altja-forest-in-motion/?v=seasons)** — open **Seasons** in the header, then choose Spring / Summer / Autumn / Winter or use the continuous year slider. Walk and look around freely while the same forest changes smoothly around you; changing seasons preserves your camera position. The menu starts closed and dismisses after selection so it does not cover the forest.
 
 [![Play the summer forest film with wildlife](public/media/forest-preview-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/preview.html)
@@ -20,7 +12,7 @@ Winter cover now follows the actual rock shapes and rotations, with gradual grow
 
 [![Play the four-season film with sound](public/media/forest-four-seasons-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/seasons.html)
 
-Click this autumn thumbnail to open the **playable four-season video**, then choose **Play four seasons with sound**. The same player provides a 1080p MP4 download.
+Click this seasonal thumbnail to open the **playable four-season video**, then choose **Play four seasons with sound**. The same player provides a 1080p MP4 download.
 
 The thumbnail is a still image linked to the video player. Opening the JPG file itself shows only that screenshot.
 
@@ -30,7 +22,9 @@ Both films and the explorable world share two skinned GLB animals at native metr
 
 **[Wildlife development journey—with equations, an interactive animation lab and embedded source](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html)** · [Prompt and six-axis rubric](https://az9713.github.io/altja-forest-in-motion/wildlife-brief-and-rubric.html) · [Sources and limitations](docs/wildlife/SOURCES.md) · [Quality ledger](artifacts/wildlife-quality-ledger.json).
 
-Quiet synthesized vegetation rustles follow the pose envelopes. Live panning and attenuation follow the camera; offline films use a fixed bank-perspective approximation. No species-specific mammal call or field recording is claimed. The two model files are by [tevy](https://tevy.dev/), CC0; their native maps are 2048² color, 1024² normal and 512² roughness. Original forest textures retain the separately documented imagegen provenance below.
+Quiet synthesized vegetation rustles follow the pose envelopes. Live panning and attenuation follow the interactive camera; offline films now use the recorded camera path, with a horizontal-distance approximation. No species-specific mammal call or field recording is claimed. The two model files are by [tevy](https://tevy.dev/), CC0; their native maps are 2048² color, 1024² normal and 512² roughness. Original forest textures retain the separately documented imagegen provenance below.
+
+Recent refinements add broken obstacle-local foam, bounded stance corrections with shoulder participation, curved foliage and matching seasonal shadows, and snow that follows the actual rock surfaces. The [journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html) gives equations, matched comparisons, extra geometry/CPU costs and explicit limits. Stance bounds are artistic controls, not validated anatomical ranges. The latest sound-only film update preserves every encoded video packet; signal and observer-coordinate checks are separate from perceptual audio assessment.
 
 Pose evaluation restores the authored bone rotations before applying gaze and foot corrections. This fixes a discovered repeated-time/pause bug: the engine can skip unchanged authored values, so applying a procedural rotation without restoring the pose caused head drift. Five 100-repeat matrix tests and a native Pause-button/100-frame check now remain unchanged. A tested body support-plane alternative was rejected because it worsened sampled penetration; its code and failed diagnostics remain documented.
 
