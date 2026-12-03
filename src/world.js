@@ -321,7 +321,8 @@ export async function buildWorld(scene, renderer) {
       s = R(0.18, 1.2);
     rockAnchors.push([x, z, s, R(0.45, 0.85) * s, s * R(0.75, 1.4)]);
   }
-  const rocks = [];
+  const rocks = [],
+    rockMeshes = [];
   for (let k = 0; k < 5; k++) {
     const geo = new THREE.SphereGeometry(1, 36, 26);
     const p = geo.attributes.position;
@@ -348,7 +349,7 @@ export async function buildWorld(scene, renderer) {
           c: new THREE.Color().setHSL(0.16, 0.07, R(0.7, 1)),
         };
       });
-    instances(scene, geo, mossMat, items);
+    rockMeshes.push(instances(scene, geo, mossMat, items));
   }
   // Fallen timber and tangled branches echo the defining diagonal in the reference.
   const logs = [];
@@ -454,7 +455,7 @@ export async function buildWorld(scene, renderer) {
       });
     }
   }
-  instances(
+  const mossSprouts = instances(
     scene,
     sproutGeo,
     new THREE.MeshStandardMaterial({
@@ -465,9 +466,11 @@ export async function buildWorld(scene, renderer) {
     sprouts,
     { shadow: false },
   );
+  mossSprouts.userData.natureRole = "moss-strands";
   return {
     windUniform,
     rocks,
+    rockMeshes,
     textures: [bark, moss, fern, leaves, wood, spruce],
     counts: {
       trees: trunks.length,

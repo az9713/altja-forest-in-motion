@@ -26,6 +26,7 @@ const files = [
   "src/world.js",
   "src/foliage-geometry.js",
   "src/seasons.js",
+  "src/snow-geometry.js",
   "src/audio.js",
   "src/preview-export.js",
   "src/capture-session.js",
@@ -44,6 +45,14 @@ for (const file of files) {
 // Use a callback: replacement strings interpret dollar sequences in source.
 html = html.replace("{{SOURCE_APPENDIX}}", () => appendix);
 const galleryItems = [
+  [
+    "artifacts/wildlife/m10/snow-before.jpg",
+    "M09 at35 seconds: generic snow domes above the rocks and exposed green moss strands.",
+  ],
+  [
+    "artifacts/wildlife/m10/snow-after.jpg",
+    "M10 at the identical viewpoint/time: snow copies the actual rock surfaces and moss strands disappear under winter cover.",
+  ],
   [
     "artifacts/wildlife/m09/foliage-before.jpg",
     "M08, summer at five seconds: planar canopy sprays and the previous fern cross-section.",

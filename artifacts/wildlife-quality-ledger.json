@@ -23,7 +23,7 @@
     3,
     3
   ],
-  "plateauCount": 2,
+  "plateauCount": 3,
   "milestones": [
     {
       "id": "M00",
@@ -146,6 +146,20 @@
       ],
       "completeCandidate": true,
       "kind": "refinement"
+    },
+    {
+      "id": "M09",
+      "review": "docs/wildlife/reviews/m09-refined.json",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "completeCandidate": true,
+      "kind": "refinement"
     }
   ],
   "completeIterations": [
@@ -241,6 +255,26 @@
       "pagesCommit": "4473555e7a89f68bf15fbc401cfe0a9a65bbe832",
       "attempt": "Published bounded wildlife stance refinement",
       "review": "docs/wildlife/reviews/m08-refined.json"
+    },
+    {
+      "id": "M09",
+      "kind": "refinement",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "improvedDimensions": [],
+      "improvedFacets": [],
+      "improvedArtifactAxes": [],
+      "plateauCount": 3,
+      "sourceCommit": "20ceb04cc18ef0de61cddcb187fcd5cb6d60246d",
+      "pagesCommit": "4411e432234330d5d8bdc7bfef8af4a065806933",
+      "attempt": "Published curved foliage and matching seasonal shadow refinement",
+      "review": "docs/wildlife/reviews/m09-refined.json"
     }
   ],
   "bestFacetScores": {
@@ -261,6 +295,36 @@
     "liveWorld": {
       "visualFidelity": 2,
       "visualContinuity": 3
+    }
+  },
+  "bestPerArtifactAxes": {
+    "summerFilm": {
+      "sensoryFidelity": null,
+      "physicalEcologicalCredibility": 2,
+      "continuityIdentity": null,
+      "artisticFitness": 2,
+      "operationalFitness": 3,
+      "explanatoryIntegrity": 3
+    },
+    "seasonalFilm": {
+      "sensoryFidelity": null,
+      "physicalEcologicalCredibility": 2,
+      "continuityIdentity": null,
+      "artisticFitness": 2,
+      "operationalFitness": 3,
+      "explanatoryIntegrity": 3
+    },
+    "liveWorld": {
+      "sensoryFidelity": null,
+      "physicalEcologicalCredibility": 2,
+      "continuityIdentity": null,
+      "artisticFitness": 2,
+      "operationalFitness": 3,
+      "explanatoryIntegrity": 3
+    },
+    "documentation": {
+      "operationalFitness": 3,
+      "explanatoryIntegrity": 3
     }
   }
 }

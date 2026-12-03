@@ -1,0 +1,79 @@
+{
+  "families": [
+    {
+      "instances": 32,
+      "matrixMatch": true,
+      "maxLocalOffset": 0.04486055672168732,
+      "nativeBaseYDelta": 0,
+      "trianglesPerInstance": 876
+    },
+    {
+      "instances": 32,
+      "matrixMatch": true,
+      "maxLocalOffset": 0.04465314745903015,
+      "nativeBaseYDelta": 0,
+      "trianglesPerInstance": 880
+    },
+    {
+      "instances": 32,
+      "matrixMatch": true,
+      "maxLocalOffset": 0.044884126633405685,
+      "nativeBaseYDelta": 0,
+      "trianglesPerInstance": 882
+    },
+    {
+      "instances": 32,
+      "matrixMatch": true,
+      "maxLocalOffset": 0.04499997198581696,
+      "nativeBaseYDelta": 0,
+      "trianglesPerInstance": 884
+    },
+    {
+      "instances": 31,
+      "matrixMatch": true,
+      "maxLocalOffset": 0.044995617121458054,
+      "nativeBaseYDelta": 0,
+      "trianglesPerInstance": 884
+    }
+  ],
+  "glError": 0,
+  "samples": [
+    {
+      "alphaHash": true,
+      "opacity": 0,
+      "time": 12,
+      "visible": false
+    },
+    {
+      "alphaHash": true,
+      "opacity": 0,
+      "time": 26,
+      "visible": false
+    },
+    {
+      "alphaHash": true,
+      "opacity": 0.10400000000000002,
+      "time": 27,
+      "visible": true
+    },
+    {
+      "alphaHash": true,
+      "opacity": 0.648,
+      "time": 29,
+      "visible": true
+    },
+    {
+      "alphaHash": true,
+      "opacity": 1,
+      "time": 31,
+      "visible": true
+    },
+    {
+      "alphaHash": true,
+      "opacity": 1,
+      "time": 35,
+      "visible": true
+    }
+  ],
+  "scope": "Copied native rock geometry/transforms and authored local-Y snow offset; not a dynamics or perceptual certificate"
+}

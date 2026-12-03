@@ -1,0 +1,119 @@
+{
+  "checked": "2026-12-03T16:16:44.109Z",
+  "reviewer": "/root/review_m09",
+  "commit": "20ceb04cc18ef0de61cddcb187fcd5cb6d60246d",
+  "sourceExcerpts": [
+    {
+      "file": "src/wildlife-state.js",
+      "sha256": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+      "matching": true
+    },
+    {
+      "file": "src/wildlife-actors.js",
+      "sha256": "cbc7fc317cfdd82a5270b8ac9b1331ed4c529bdbd2530044215e4b7c70db5a9b",
+      "matching": true
+    },
+    {
+      "file": "src/wildlife-rig.js",
+      "sha256": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+      "matching": true
+    },
+    {
+      "file": "src/wildlife-audio.js",
+      "sha256": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+      "matching": true
+    },
+    {
+      "file": "src/math.js",
+      "sha256": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+      "matching": true
+    },
+    {
+      "file": "src/water.js",
+      "sha256": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+      "matching": true
+    },
+    {
+      "file": "src/world.js",
+      "sha256": "559c2c6394f3b0369caeec4741cf6fa010ac64b8feea3b1a66e72c10226febc3",
+      "matching": true
+    },
+    {
+      "file": "src/foliage-geometry.js",
+      "sha256": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+      "matching": true
+    },
+    {
+      "file": "src/seasons.js",
+      "sha256": "25f12ceb8e4e6669746b692783c7b1ee31de07e7b5b339fd86c1e3f0500653dc",
+      "matching": true
+    },
+    {
+      "file": "src/audio.js",
+      "sha256": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+      "matching": true
+    },
+    {
+      "file": "src/preview-export.js",
+      "sha256": "c069618dc3216a1a638d93050a55c952dd046ba1c799f5f6afec0c1405e89d8b",
+      "matching": true
+    },
+    {
+      "file": "src/capture-session.js",
+      "sha256": "b725b2eecd42e7fb3bfda8d819b6411d6331a1f62ad3212eeec086bb7bde1659",
+      "matching": true
+    },
+    {
+      "file": "scripts/capture-middleware.mjs",
+      "sha256": "020f3fd28d9db0a54e633953435c196ac003e18aa28c1cd061d586bdd5cfa3bf",
+      "matching": true
+    },
+    {
+      "file": "scripts/encode-wildlife.ps1",
+      "sha256": "ff10e14802f7d9a72ab8622991637f7a37a652257b8d042416d428fefa621e7a",
+      "matching": true
+    },
+    {
+      "file": "scripts/check-wildlife.mjs",
+      "sha256": "66d7e88c7b99dc0c8f7733dffb0c37e818b4f888cf0b7c0c0a57edeae84757e6",
+      "matching": true
+    },
+    {
+      "file": "scripts/probe-wildlife-stance.js",
+      "sha256": "7e87f2f646e45b26fb34b46212d0b7f33d4af428ab06b3b0168f35174c4e5b3e",
+      "matching": true
+    },
+    {
+      "file": "artifacts/wildlife/m05/source/placement-audit.js",
+      "sha256": "aee09fe2b26f705f2b5be3583b43d676644087d6a2302d42895d975aeb2956d1",
+      "matching": true
+    },
+    {
+      "file": "scripts/experiments/wildlife-body-support.js",
+      "sha256": "14d4c082127786718aa5a16a493eeddd2a9f04acad23c9a2607c7051519cee44",
+      "matching": true
+    }
+  ],
+  "publishedDocument": {
+    "sha256": "7cd125c19ebc0c37772c7d19e7abdd40089c533a25f1d805a5e49da94ff6c14a",
+    "matchesFrozen": true,
+    "equations": 21,
+    "footers": 1
+  },
+  "films": [
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/media/forest-preview.mp4?v=wildlife-6",
+      "sha256": "cd6fe75eb24d6265164b20f71f8ae5fa48554302e86537da21bb925abf0e86ad",
+      "bytes": 13970172,
+      "rangeStatus": 206,
+      "rangeBytes": 1024
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/media/forest-four-seasons.mp4?v=wildlife-6",
+      "sha256": "73b8885fbb7ad2741ad10398e93dc7f47722bb12e69d6bdd21e9ae3f61013d2e",
+      "bytes": 41933721,
+      "rangeStatus": 206,
+      "rangeBytes": 1024
+    }
+  ]
+}

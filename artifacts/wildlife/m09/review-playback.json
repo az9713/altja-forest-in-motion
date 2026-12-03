@@ -1,0 +1,47 @@
+{
+  "summer": {
+    "droppedFrames": 0,
+    "duration": 12,
+    "ended": true,
+    "events": {
+      "errorEvents": 0,
+      "stalled": 0,
+      "startTime": 0,
+      "waiting": 0
+    },
+    "mediaError": null,
+    "muted": false,
+    "time": 12,
+    "totalFrames": 288
+  },
+  "seasons": {
+    "droppedFrames": 0,
+    "duration": 40,
+    "ended": true,
+    "events": {
+      "errorEvents": 0,
+      "stalled": 0,
+      "startTime": 0,
+      "waiting": 0
+    },
+    "mediaError": null,
+    "muted": false,
+    "time": 40,
+    "totalFrames": 960
+  },
+  "live": {
+    "ready": true,
+    "paused": true,
+    "depthCount": 64,
+    "depthProgramKey": "altja-foliage-depth-wind-season",
+    "triangles": 4521127,
+    "calls": 162,
+    "limits": "Not a controlled performance/device/complete navigation or seasonal-transition test. Season selection selector attempts failed and are not artifact failures.",
+    "pauseObservation": {
+      "nativeButtonToggled": true,
+      "pausedStateObserved": true,
+      "time": 3.1378000000044675
+    },
+    "poseStabilityRetested": false
+  }
+}

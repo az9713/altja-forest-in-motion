@@ -42,6 +42,9 @@ Retain per-artifact facets: a film's continuity grade must not conceal a live
 pause defect or its repair. When later independent evidence disproves an older
 assumption, preserve the historical review and record an explicit adjudication
 in the ledger. Compare progress with the corrected evidenced baseline.
+Track all six axes per artifact as well: a shared minimum can conceal a real
+gain in just one film. Historical coordinate maxima can come from different
+candidates; only the complete current vector can establish all-4 success.
 An unknown auditory assessment must not hide an actual increase in the
 reviewer's visual-fidelity score. Such a facet gain resets the plateau counter
 even if the combined axis remains U. Raw engineering metrics alone

@@ -1,4 +1,10 @@
-# Active wildlife quality loop - M09
+# Active wildlife quality loop - M10
+
+M09 finalreview [U,2,U,2,3,3], plateau3. Frozen source20ceb04cc18ef0de61cddcb187fcd5cb6d60246d / Pages4411e432234330d5d8bdc7bfef8af4a065806933, CI47147188684success, publicfullhash/206verified. Reviewerindependentlycompletedbothfilms288/960frames0drops/0mediaerrors;18sourcehashes/doc21eq1footer match. NativePause toggled/pausedstateobserved once, NOT an independentmulti-framehold or seasontransitiontest. All4QA tabsclosed. Reportsfinal m09-refined.json/md, review-integrity/playback/check files. Ledger now additionallytracks all6axes perartifact (notjustvisual/audiofacets) so a sharedminimumcannot conceal a one-filmgradegain. ExistingM08 baselinesallunchanged; M09nongainvalidatedcounter3.
+
+M10 adopted snow-geometry.js: copies actual5rockfamilies/159instance matrices, retainednativeupperfaces; GPUoffsetwinter*.045*max(normal.y,0)^2localY, normalinterpolationnative/fullcover, alphaHashopacitywinter, restworldheight<.035discard. Groupvisiblewinter>.001. Moss-strands mesh taggedanddissolvesunderwinter. Numericalcheck all5matrixmatch/nativebaseYdelta0/maxoffset<.045; opacity0/.104/.648/1 at26/27/29/31,GLerror0. Fullcaptures m10-summer288/m10-seasons960complete, bothencodes44642/93095terminalsuccess. Versionswildlife-7; journey22equations/19sources/12comparisons; chapter2 genericcapsnowexplicitlyhistorical. Nextfullmediaaudit/finalbuild/provenance/sourcepush/Pages/servedverify then NEWreview_m10. Counter3 untilreview. ParenttemporaryCUAtabsallclosed; kernelreset was recovered via exactIAB2tab39 and freshCDPdocs. No activecapture/encode now; Vite5174live. M11audio-onlycamera-perspective plan below remains NOTimplemented.
+
+## Retained prior context
 
 Goal remains active: fresh reviewer at every milestone; stop at all six CURRENT axes4 or five substantive complete candidates without a best assessed axis/facet/per-artifact gain. No averages, U is unknown. Original two-tab prompt/rubric is public and delivered. Do not mark complete yet.
 

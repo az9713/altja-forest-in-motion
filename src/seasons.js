@@ -2,6 +2,7 @@ import * as THREE from "three";
 import { groundY, riverCenter, riverWidth, instances, rng } from "./math.js";
 import { createRiverSource } from "./audio.js";
 import { createWildlifeAudio } from "./wildlife-audio.js";
+import { createRockSnow } from "./snow-geometry.js";
 
 export const SEASON_DURATION = 40;
 const smooth = (x) => {
@@ -57,6 +58,7 @@ export function createSeasons({
     const deciduous = image.includes("leaves.webp"),
       fern = image.includes("fern.webp");
     const spruce = image.includes("spruce.webp");
+    const mossStrands = mesh.userData.natureRole === "moss-strands";
     const ground =
       mesh.geometry ===
       scene.children.find((o) => o.geometry?.parameters?.width === 150)
@@ -126,7 +128,7 @@ export function createSeasons({
       shader.fragmentShader = shader.fragmentShader.replace(
         "#include <color_fragment>",
         `#include <color_fragment>
-        ${deciduous || fern ? `if(seasonHash(floor(vSeasonPosition.xz*240.+vSeasonPosition.y*57.))<winter)discard;` : ""}
+        ${deciduous || fern || mossStrands ? `if(seasonHash(floor(vSeasonPosition.xz*240.+vSeasonPosition.y*57.))<winter)discard;` : ""}
         float seasonalLuma=dot(diffuseColor.rgb,vec3(.2126,.7152,.0722));
         ${
           deciduous || fern
@@ -148,43 +150,15 @@ export function createSeasons({
       );
     };
     mat.customProgramCacheKey = () =>
-      `altja-season-${deciduous}-${fern}-${spruce}-${ground}`;
+      `altja-season-${deciduous}-${fern}-${spruce}-${ground}-${mossStrands}`;
     mat.needsUpdate = true;
   });
 
-  const snowMaterial = new THREE.MeshStandardMaterial({
-    color: 0xd8e6ef,
-    roughness: 0.97,
-    transparent: true,
-    opacity: 0,
-  });
-  const capGeo = new THREE.SphereGeometry(
-    1,
-    28,
-    14,
-    0,
-    Math.PI * 2,
-    0,
-    Math.PI * 0.46,
+  const { root: caps, material: snowMaterial } = createRockSnow(
+    scene,
+    world.rockMeshes,
+    uniforms.winter,
   );
-  const p = capGeo.attributes.position;
-  for (let i = 0; i < p.count; i++) {
-    const x = p.getX(i),
-      y = p.getY(i),
-      z = p.getZ(i);
-    const n = 1 + 0.045 * Math.sin(x * 9 + z * 6) * Math.cos(z * 8 - y * 4);
-    p.setXYZ(i, x * n, y * n, z * n);
-  }
-  capGeo.computeVertexNormals();
-  const capItems = world.rocks
-    .filter((r) => r.sy > 0.28 && r.y + r.sy > 0.08)
-    .map((r) => ({
-      p: [r.x, r.y + 0.045, r.z],
-      s: [r.sx * 1.025, r.sy * 1.04, r.sz * 1.025],
-    }));
-  const caps = instances(scene, capGeo, snowMaterial, capItems, {
-    shadow: false,
-  });
 
   // Leaf litter follows the same riverbank height function; never placed in midair.
   const random = rng(4012),

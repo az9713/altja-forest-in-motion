@@ -1,0 +1,26 @@
+{
+  "records": [
+    {
+      "instances": 32,
+      "trianglesPerInstance": 876
+    },
+    {
+      "instances": 32,
+      "trianglesPerInstance": 880
+    },
+    {
+      "instances": 32,
+      "trianglesPerInstance": 882
+    },
+    {
+      "instances": 32,
+      "trianglesPerInstance": 884
+    },
+    {
+      "instances": 31,
+      "trianglesPerInstance": 884
+    }
+  ],
+  "rockGroups": 5,
+  "scope": "Prototype snow geometry copies actual rock shapes and transforms; thickness artistic/local-vertical, not a snowpack simulation"
+}
