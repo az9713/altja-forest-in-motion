@@ -1,0 +1,117 @@
+# Altja — Forest in Motion
+
+A navigable Three.js woodland stream inspired by a still photograph: mossy rocks, rough trunks, curved fern rosettes, hanging foliage, fallen timber, reflective flowing water, soft light shafts, drifting particles, and optional synthesized river sound.
+
+![Actual browser render](artifacts/forest-desktop.jpg)
+
+**[Read the development journey](DEVELOPMENT-JOURNEY.html)** — a dark-mode HTML explanation with equations, four interactive labs, exact prompts, source snapshots, failures, and an evidence/limitations audit. After starting the app, open **[the journey locally](http://127.0.0.1:5173/DEVELOPMENT-JOURNEY.html)**. GitHub displays HTML as source; download/open it or serve the project to read the designed page.
+
+## Inspiration and original image
+
+The experiment was inspired by [this YouTube creative-workflow demonstration](https://www.youtube.com/watch?v=NXDwvNO4_HI), supplied by the project author. The local transcript places the forest example around 1:30–2:16. No video footage, soundtrack, or full transcript is redistributed.
+
+The reference photograph is **“Altja jõgi Lahemaal.jpg” by Margus Opp**, dated 27 November 2014, under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**.
+
+- [Original Wikimedia Commons file and licensing record](https://commons.wikimedia.org/wiki/File:Altja_j%C3%B5gi_Lahemaal.jpg)
+- [Wikipedia media-viewer link supplied by the project author](https://en.wikipedia.org/wiki/Nature_photography#/media/File:Altja_j%C3%B5gi_Lahemaal.jpg)
+- [Full attribution and adaptation notice](ATTRIBUTION.md)
+
+The bundled reference is unchanged and matches the Commons SHA-1. Generated materials, the visual target, procedural geometry, animation, and screenshots are interpretations. They are not photographs by Margus Opp and imply no endorsement.
+
+## Run
+
+Use **Node.js 22.12 or newer**.
+
+~~~sh
+npm ci
+npm run dev
+~~~
+
+Open the address printed by Vite, normally [the local scene](http://127.0.0.1:5173/).
+
+~~~sh
+npm run verify
+npm run build
+npm run preview
+~~~
+
+The production build contains the scene and DEVELOPMENT-JOURNEY.html. Static files use a relative base path for hosting under a repository subdirectory. GitHub Pages has not been enabled by this publication; the dist folder can be deployed to a static host.
+
+## Explore
+
+- Drag to orbit; scroll or pinch to approach; right-drag to pan.
+- WASD or arrow keys translate; Q/E descend/ascend; Shift moves faster.
+- Space pauses/resumes visual animation. Sound is controlled separately.
+- H hides/shows controls; a touch-accessible Show controls button also restores them.
+- Atmosphere changes stream-flow phase speed, shafts/particles, bloom, and quality, or resets the camera.
+- Sound on generates the river locally through Web Audio. It requires a user gesture.
+- Reduced-motion preference starts visual animation paused.
+
+There is no character collision system. Touch devices support orbit/pinch; keyboard translation is a desktop control.
+
+## What Codex actually did
+
+Codex interpreted the image, authored procedural geometry and shaders, generated six material images plus one visual target with the built-in imagegen tool, then iterated against browser screenshots. There is **no runtime AI inference**, photo backdrop, recovered mesh, photogrammetry, neural radiance field, Gaussian splatting, fluid solver, or inferred audio track.
+
+The final render is a detailed procedural 3D interpretation with visible differences from the photographic target. The generated visual target is kept separately so it cannot be confused with the delivered browser rendering.
+
+- **Geometry:** tapered/deformed cylinders, perturbed sphere variants, curved fern cards, instanced foliage, roots, moss sprouts, and splintered timber.
+- **Materials:** generated color textures, approximate bump mapping, rough nonmetallic PBR shading, and alpha-tested foliage.
+- **Water:** a planar mirrored-camera reflection, animated normal sampling, domain-warped value noise, and elliptical rock rim/wake masks.
+- **Atmosphere:** exp-squared depth fog, feathered transparent shaft planes, sinusoidally drifting points, global bloom, and ACES display mapping.
+- **Sound:** independent stereo leaky-noise plus white-noise buffers, low-pass 4100 Hz, high-pass 160 Hz, and an exponential gain ramp. The eight-second buffer has a seven-second steady loop.
+
+The journey derives these constructions and distinguishes implemented approximations from possible physical models.
+
+## Texture provenance: 2K delivery, smaller native originals
+
+All six imagegen outputs measured **1254 × 1254**, despite requests for 2048 × 2048. They were resampled with Lanczos3 to **2048 × 2048 WebP delivery maps**, preserving foliage alpha. Upsampling does not create independent native detail.
+
+- [Exact prompts](artifacts/generation-prompts.md)
+- [Native generated PNG originals](artifacts/generated-originals/)
+- [Delivered WebP textures](public/assets/)
+- [Conversion metadata](artifacts/asset-manifest.json)
+- [File hashes](artifacts/provenance.json)
+
+The texture download payload is about 8.13 MiB. A simple six-map RGBA8-plus-mipmap GPU-memory estimate is approximately 128 MiB before render targets and geometry. Exact image-generation costs, provider-side seeds, and backend model identifiers were not exposed and are not invented here.
+
+Rebuild maps from the bundled originals with:
+
+~~~sh
+node scripts/prepare-assets.mjs --force
+npm run provenance
+~~~
+
+The original encoder settings are recorded per map. The converter no longer depends on a local home-directory path. Exact generation cannot be reproduced from prompts alone; retaining originals is essential.
+
+## Repository guide
+
+| Path | Purpose |
+| --- | --- |
+| src/world.js | Terrain, vegetation, rocks, timber, texture loading, instancing |
+| src/math.js | Seeded placement, river/ground functions, segment transforms |
+| src/water.js | Reflected water and procedural foam shader modifications |
+| src/atmosphere.js | Shafts, particles, shared atmospheric strength |
+| src/audio.js | Local stereo noise synthesis, filtering, loop, gain |
+| src/main.js | Camera, lighting, timer, postprocessing, controls, diagnostics |
+| docs/journey-content.html | Editable narrative and equations |
+| docs/journey.js and docs/journey.css | Interactive explanatory labs and styling |
+| scripts/build-journey.mjs | Builds HTML with embedded math fonts, thumbnails, and source |
+| scripts/check-assets.mjs and scripts/check-docs.mjs | Asset and documentation/model checks |
+| scripts/provenance.mjs | SHA-256 publication manifest and verification |
+| artifacts/verification.md | Original scene checks and candid limitations |
+| ATTRIBUTION.md and THIRD_PARTY_NOTICES.md | Media credit, licenses, and dependency notices |
+
+[Publication verification](artifacts/publication-verification.md) records the documentation, model, and subpath-hosting checks.
+
+## Evidence and limits
+
+Desktop and phone-sized browser layouts, camera movement/reset, visual pause, sound initialization, settings, texture loading, and production builds were checked. Final counts were 315 trunks, 9,523 fern fronds, 16,060 canopy sprays, and 159 rocks.
+
+Original diagnostics were roughly 3.61 million triangles / 156 calls across scene, reflection, shadow, and postprocessing passes. This is not unique visible geometry or a portable frame-rate benchmark. Frame scheduling varied dramatically; the journey records the premature shadow-performance diagnosis and its correction.
+
+Physical phones, Safari, Firefox, a complete camera-path realism study, and independently recorded acoustic evaluation were not verified. Water and shafts are visual approximations; foliage cards remain visible at some angles; material maps are not a calibrated PBR scan set. The scene may request Google Fonts; system fonts provide a network-free fallback. The journey embeds its mathematical fonts and scripts.
+
+## Licensing
+
+Source code and original explanatory documentation: **ISC**, matching the package's original license metadata. The original photo is **CC BY-SA 4.0**. As a conservative reference-based media policy, generated visual assets and scene screenshots are distributed under CC BY-SA 4.0 to the extent licensing rights are available. See [ATTRIBUTION.md](ATTRIBUTION.md); dependencies retain their own licenses.

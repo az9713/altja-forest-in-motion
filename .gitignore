@@ -1,0 +1,9 @@
+node_modules/
+dist/
+artifacts/qa/
+# Original local notes and the supplied third-party video transcript are not published.
+/README.txt
+/transcript.txt
+/.env
+/.env.*
+!/.env.example

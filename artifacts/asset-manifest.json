@@ -1,0 +1,108 @@
+{
+  "tool": "Built-in imagegen",
+  "reference": "Altja_jõgi_Lahemaal.jpg",
+  "textures": {
+    "bark": {
+      "source": "exec-8e6abb20-431f-4617-8b8c-d0ef6dbb7165.png",
+      "generatedWidth": 1254,
+      "generatedHeight": 1254,
+      "deliveredWidth": 2048,
+      "deliveredHeight": 2048,
+      "hasAlpha": false,
+      "resampled": true,
+      "originalPath": "artifacts/generated-originals/bark.png",
+      "deliveryPath": "public/assets/bark.webp",
+      "conversion": {
+        "kernel": "lanczos3",
+        "quality": 92,
+        "alphaQuality": 100,
+        "effort": 6
+      }
+    },
+    "moss": {
+      "source": "exec-6561ad56-39c6-4ca4-b0c1-8ad2ace0b62d.png",
+      "generatedWidth": 1254,
+      "generatedHeight": 1254,
+      "deliveredWidth": 2048,
+      "deliveredHeight": 2048,
+      "hasAlpha": false,
+      "resampled": true,
+      "originalPath": "artifacts/generated-originals/moss.png",
+      "deliveryPath": "public/assets/moss.webp",
+      "conversion": {
+        "kernel": "lanczos3",
+        "quality": 92,
+        "alphaQuality": 100,
+        "effort": 6
+      }
+    },
+    "fern": {
+      "source": "exec-110997b5-385f-4231-98c5-7ee909066a26.png",
+      "generatedWidth": 1254,
+      "generatedHeight": 1254,
+      "deliveredWidth": 2048,
+      "deliveredHeight": 2048,
+      "hasAlpha": true,
+      "resampled": true,
+      "originalPath": "artifacts/generated-originals/fern.png",
+      "deliveryPath": "public/assets/fern.webp",
+      "conversion": {
+        "kernel": "lanczos3",
+        "quality": 92,
+        "alphaQuality": 100,
+        "effort": 6
+      }
+    },
+    "leaves": {
+      "source": "exec-f6b0232d-74f3-4d76-9404-2a904c22fe55.png",
+      "generatedWidth": 1254,
+      "generatedHeight": 1254,
+      "deliveredWidth": 2048,
+      "deliveredHeight": 2048,
+      "hasAlpha": true,
+      "resampled": true,
+      "originalPath": "artifacts/generated-originals/leaves.png",
+      "deliveryPath": "public/assets/leaves.webp",
+      "conversion": {
+        "kernel": "lanczos3",
+        "quality": 92,
+        "alphaQuality": 100,
+        "effort": 6
+      }
+    },
+    "wood": {
+      "source": "exec-83806a1b-15c0-4608-bb7f-cbb98f41652d.png",
+      "generatedWidth": 1254,
+      "generatedHeight": 1254,
+      "deliveredWidth": 2048,
+      "deliveredHeight": 2048,
+      "hasAlpha": false,
+      "resampled": true,
+      "originalPath": "artifacts/generated-originals/wood.png",
+      "deliveryPath": "public/assets/wood.webp",
+      "conversion": {
+        "kernel": "lanczos3",
+        "quality": 92,
+        "alphaQuality": 100,
+        "effort": 4
+      }
+    },
+    "spruce": {
+      "source": "exec-1cbdc195-15d7-44e6-8e82-d8d92daa1f17.png",
+      "generatedWidth": 1254,
+      "generatedHeight": 1254,
+      "deliveredWidth": 2048,
+      "deliveredHeight": 2048,
+      "hasAlpha": true,
+      "resampled": true,
+      "originalPath": "artifacts/generated-originals/spruce.png",
+      "deliveryPath": "public/assets/spruce.webp",
+      "conversion": {
+        "kernel": "lanczos3",
+        "quality": 92,
+        "alphaQuality": 100,
+        "effort": 4
+      }
+    }
+  }
+}
