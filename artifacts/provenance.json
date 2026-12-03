@@ -95,8 +95,8 @@
       "sha256": "3d6447d32a0de57d4884de18a351e14f91d1f8e600adb85c2984d887fc85769b"
     },
     "artifacts/seasons-export.json": {
-      "bytes": 2814,
-      "sha256": "42bf3288ced20142455e7958dd60e8e9122cb4f8d690fed8fa1ecd7c8fb44011"
+      "bytes": 2711,
+      "sha256": "ccf8bc48134ee68048836acf58b0f6e94177f13b68f52ee4427d1bee46457a9d"
     },
     "artifacts/verification.md": {
       "bytes": 5854,
