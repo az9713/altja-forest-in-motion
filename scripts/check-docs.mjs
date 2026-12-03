@@ -32,8 +32,13 @@ assert((html.match(/class="katex"/g) || []).length >= 25, "Equations rendered");
 assert(!/C:[\\/]+Users[\\/]/i.test(html), "No home path in public HTML");
 for (const match of html.matchAll(/(?:href|src)="(\.\/[^"#]+)(?:#[^"]*)?"/g)) {
   const rel = decodeURIComponent(match[1].slice(2));
+  // Vite serves public/* at the URL root; production must resolve in dist.
+  const linkedFile =
+    (await fs.stat(path.join(docRoot, rel)).catch(() => null)) ||
+    (docRoot === root &&
+      (await fs.stat(path.join(root, "public", rel)).catch(() => null)));
   assert(
-    await fs.stat(path.join(docRoot, rel)).catch(() => null),
+    linkedFile,
     "Missing document link: " + rel,
   );
 }

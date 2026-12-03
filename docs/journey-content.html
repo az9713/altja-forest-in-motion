@@ -119,6 +119,7 @@ s_{\rm pixels}=(2048/1254)^2\approx2.667.</math-block>
 <p>Initially, the water was too pale everywhere. The corrective edit reduced one inherited diffuse multiplier from 0.3 to 0.025 and tinted the resulting albedo before adding foam. These are appearance adjustments. They should not be mistaken for a physical absorption model with measured turbidity, spectral extinction, or bed depth.</p>
 
 <h3>4.6 / Moving foam: value noise, domain warping, and obstacle masks</h3>
+<p>This section records the original shader. The later M07 refinement replaces its elongated filaments with shorter broken patches and widening, meandering obstacle wakes; <a href="./DEVELOPMENT-JOURNEY-3.html">Development Journey 3, section 7a</a> explains the current equations and embeds the current source.</p>
 <p>The water shader’s function named <code>fb</code> combines four octaves of smooth value noise. Each lattice cell receives pseudorandom corner values. Cubic Hermite interpolation smooths the fractional coordinate:</p>
 <math-block>s(t)=t^2(3-2t),\qquad
 N(\mathbf p)=\operatorname{bilerp}\big(h_{00},h_{10},h_{01},h_{11};s(f_x),s(f_z)\big).</math-block>

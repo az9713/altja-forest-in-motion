@@ -2,6 +2,8 @@
 
 A navigable Three.js woodland stream inspired by a still photograph: mossy rocks, rough trunks, ferns, fallen timber, reflective flowing water, light shafts and drifting particles. A native 3D roe-deer adaptation and red fox inhabit opposite banks, with continuous pose animation, seasonal coat shading and optional synthesized river/rustle sound.
 
+The latest river refinement replaces long foam stripes with broken patches and widening wakes around the same rocks. [Development Journey 3](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html) explains the obstacle coordinates, noise advection, derivative filtering and limits of this visual approximation.
+
 **[Explore the 3D world in all four seasons](https://az9713.github.io/altja-forest-in-motion/?v=seasons)** — open **Seasons** in the header, then choose Spring / Summer / Autumn / Winter or use the continuous year slider. Walk and look around freely while the same forest changes smoothly around you; changing seasons preserves your camera position. The menu starts closed and dismisses after selection so it does not cover the forest.
 
 [![Play the summer forest film with wildlife](public/media/forest-preview-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/preview.html)

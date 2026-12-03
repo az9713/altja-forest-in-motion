@@ -38,6 +38,10 @@ not count as an iteration. A plateau is reported honestly, including the
 remaining gaps; it never implies that every dimension achieved 4.
 
 Track independently scored facets beneath each axis as well as the aggregate.
+Retain per-artifact facets: a film's continuity grade must not conceal a live
+pause defect or its repair. When later independent evidence disproves an older
+assumption, preserve the historical review and record an explicit adjudication
+in the ledger. Compare progress with the corrected evidenced baseline.
 An unknown auditory assessment must not hide an actual increase in the
 reviewer's visual-fidelity score. Such a facet gain resets the plateau counter
 even if the combined axis remains U. Raw engineering metrics alone

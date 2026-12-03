@@ -22,6 +22,7 @@ const files = [
   "src/wildlife-rig.js",
   "src/wildlife-audio.js",
   "src/math.js",
+  "src/water.js",
   "src/audio.js",
   "src/preview-export.js",
   "src/capture-session.js",
@@ -39,6 +40,14 @@ for (const file of files) {
 // Use a callback: replacement strings interpret dollar sequences in source.
 html = html.replace("{{SOURCE_APPENDIX}}", () => appendix);
 const galleryItems = [
+  [
+    "artifacts/wildlife/m07/water-before.jpg",
+    "M06 water, summer at five seconds: long parallel foam filaments.",
+  ],
+  [
+    "artifacts/wildlife/m07/water-after.jpg",
+    "M07, identical camera and time: shorter patches, broader wakes and retained clear reflections.",
+  ],
   [
     "artifacts/wildlife/m03/summer.jpg",
     "M03: the original wide-film staging at five seconds.",

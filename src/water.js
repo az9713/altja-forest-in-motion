@@ -68,23 +68,33 @@ export function buildWater(scene, rocks) {
     "vec3 outgoingLight = albedo;",
     `
  vec2 p=worldPosition.xz;
- vec2 flow=vec2(p.x*2.8+sin(p.y*.4)*.35,p.y*.65-time*1.65);
- float wisps=fb(flow+vec2(fb(flow*.6+time*.07)*2.,0.));
- float filaments=pow(smoothstep(.25,.8,fb(vec2(p.x*12.+fb(flow*.7)*4.,p.y*.8-time*2.))),1.4);
- float fineFoam=fb(vec2(p.x*43.+sin(p.y*2.-time*3.)*.8,p.y*2.1-time*4.));
+ // Obstacle-local turbulence, not a fluid solver. +z is downstream.
  float foam=0.;
+ float diversion=0.;
  for(int i=0;i<${stones.length};i++){
    vec4 s=stones[i];vec2 d=(p-s.xy)/s.zw;
    float dist=length(d);
-   float rim=exp(-pow((dist-1.07)*8.,2.));
-   float wake=exp(-pow(d.x*1.8+sin(d.y*3.-time*2.)*.12,2.))*smoothstep(0.1,.9,d.y)*(1.-smoothstep(1.,5.,d.y));
-   foam=max(foam,rim*.43+wake*.8);
+   float upstream=1.-smoothstep(-.7,.4,d.y);
+   float rim=exp(-pow((dist-1.04)*7.,2.))*(.16+.38*upstream);
+   float downstream=smoothstep(.25,1.2,d.y)*(1.-smoothstep(1.4,4.8,d.y));
+   float spread=.42+.19*max(d.y,0.);
+   float sway=sin(d.y*3.8-time*2.2+float(i)*1.7)*.17*downstream;
+   float wake=exp(-pow((d.x+sway)/spread,2.))*downstream;
+   foam=max(foam,rim+wake*.75);
+   diversion+=d.x*exp(-dot(d,d)*.55)*.6;
  }
- float whitewater=clamp(foam*(.25+wisps*.9)+pow(wisps,6.)*.15,0.,.9);
- whitewater*=.17+filaments*.7+fineFoam*.24;
- vec3 outgoingLight=mix(albedo*vec3(.68,.83,.75)+vec3(.009,.015,.009),vec3(.54,.65,.62),whitewater);
- outgoingLight+=vec3(.1,.14,.13)*filaments*pow(wisps,3.)*.2;
- outgoingLight+=vec3(.5,.58,.54)*pow(whitewater,3.);
+ // Short, broken patches replace the previous 15:1 and 20:1 stripes.
+ vec2 flow=vec2(p.x*3.2+diversion,p.y*2.1-time*2.6);
+ vec2 warp=vec2(nv(flow*.65),nv(flow*.65+17.3))-.5;
+ float patches=fb(flow+warp*1.5);
+ float breakup=smoothstep(.30,.72,patches);
+ float pixelFootprint=max(length(fwidth(flow)),.001);
+ float microFade=1.-smoothstep(.12,.48,pixelFootprint);
+ float bubbles=mix(.5,nv(flow*4.7+warp),microFade);
+ float whitewater=clamp(foam*(.25+.85*breakup)*(.72+.28*bubbles),0.,.88);
+ vec3 outgoingLight=mix(albedo*vec3(.68,.83,.75)+vec3(.009,.015,.009),vec3(.57,.65,.61),whitewater);
+ // Retain restrained bloom on concentrated foam, without flooding reflections.
+ outgoingLight+=vec3(.17,.20,.18)*pow(whitewater,3.);
  `,
   );
   scene.add(water);
