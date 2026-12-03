@@ -1,0 +1,68 @@
+{
+  "milestone": "M09",
+  "name": "Published curved foliage and matching seasonal shadow refinement",
+  "reviewDate": "2026-12-03",
+  "reviewer": "Independent Codex reviewer agent /root/review_m09",
+  "notAHumanExpertReview": true,
+  "sourceCommit": "20ceb04cc18ef0de61cddcb187fcd5cb6d60246d",
+  "pagesCommit": "4411e432234330d5d8bdc7bfef8af4a065806933",
+  "scope": "Frozen M09 source, matched native before/after/winter images, both complete public film playbacks, public live scene readiness and native Pause, documentation/public-file integrity and fresh CI. Future M10 workspace changes excluded.",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "axes": ["sensoryFidelity", "physicalEcologicalCredibility", "continuityIdentity", "artisticFitness", "operationalFitness", "explanatoryIntegrity"],
+  "aggregateScores": ["U", 2, "U", 2, 3, 3],
+  "aggregation": "Minimum applicable assessment across films/live/docs. Required unknown auditory components remain U; no averages.",
+  "provisionalVisualOnlyScore": 2,
+  "provisionalVisualContinuityScore": 3,
+  "provisionalFilmVisualContinuityScore": 3,
+  "provisionalLiveVisualContinuityScore": 3,
+  "audioPerceptuallyAuditioned": false,
+  "allDimensionsFour": false,
+  "qualityAcceptancePassed": false,
+  "artifactDeliveryComplete": true,
+  "eligibleForCompletedCandidatePlateauCount": true,
+  "substantiveRefinementAttemptVerified": true,
+  "isCompleteCandidateBaseline": false,
+  "isNonImprovingRefinementIteration": true,
+  "recommendedPlateauCountAfterThisReview": 3,
+  "plateauEligibilityReason": "M09 changes shared foliage geometry and the previously mismatched leaf-shadow pass, rerenders and publishes both complete films, and documents equations, matching views and geometry cost. This is a substantive complete candidate. Curvature and source-confirmed wind/winter shadow coherence improve the result within existing grades; remaining natural-form, material, winter-cover and encounter compromises remain noticeable. No aggregate axis or agreed per-artifact visual/auditory facet increases over M08. Counter advances from2to3, without implying exceptional quality.",
+  "comparisonWithM08": {
+    "previousScores": ["U", 2, "U", 2, 3, 3],
+    "currentScores": ["U", 2, "U", 2, 3, 3],
+    "improvedAggregateAxes": [],
+    "improvedAssessedFacets": [],
+    "regressedAggregateAxes": [],
+    "qualitativeWithinGradeImprovements": ["Shallow curved sprays and folded fern sections replace the previous planar sections while retaining the same instance layout.", "The custom leaf depth material now inherits the visible wind callback and the same winter/world-position discard, resolving the source-level mismatch identified in M08.", "The explanation distinguishes historical construction, current source, resting normals, shadow rendering and measured geometry cost."],
+    "historicalAdjudicationRetained": "M06 live pause recovery1to3/reset0 remains valid; M07 and M08 advanced the plateau to1and2."
+  },
+  "perArtifact": {
+    "summerFilm": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U"},
+    "seasonalFilm": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U"},
+    "liveWorld": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U", "evidenceLimit": "Directly observed ready public scene, curved forest, counts,64custom-depth casters and nativePause paused=true. No new multi-frame pose-hold, complete navigation, seasonal-transition or controlled performance test; unchanged prior pose/control evidence is retained."},
+    "documentation": {"applicableScores": {"operationalFitness": 3, "explanatoryIntegrity": 3}, "evidence": "Served21-equation document equals frozen bytes;18embedded source excerpts match source hashes;1footer. CI independently verified canonical provenance before npmci/verify/build. Independent full rendering and unfamiliar-reader transfer remain unchecked."}
+  },
+  "observations": {
+    "sensoryFidelity": "Matched native1080p summer images show subtle changed spray shape/shading while retaining the established composition. The live public image still exposes strongly graphic foliage/fern silhouettes, smooth simplified animals and a planar procedural water treatment. The winter image retains conspicuous faceted or detached-looking snow cover and simplified bare branches. These are noticeable rather than negligible/minor compromises, so visual2 remains appropriate for both films and live world. Enabled audio playback is not perceptual audition; combinedU.",
+    "physicalEcologicalCredibility": "Frozen world/seasons source confirms matching geometry, shared wind callback and identical world-space winter hash in the leaf color/depth passes. This addresses M08's source-level shadow mismatch. Supplied actual compiled-program evidence is consistent with the source; the independent live check finds64casters with the expected program key. Remaining bounded animal IK is an artistic correction rather than calibrated anatomy/force balance, collision coverage remains partial and water/snow remain authored approximations. Credibility2; no new ecological or physical certificate.",
+    "continuityIdentity": "Both full public films reached ended at12/40seconds with288/960frames,0browserdrops and0waiting/stalled/error events. Fixed landmarks, quiet camera path and shared seasonal construction remain supported. NativePause toggled to paused=true. The source fixes leaf shadow wind/winter coherence, but complete furLOD, shader-derivative, off-path and perceptual audio seam studies remain unassessed. Visual3retained; combinedU. A role-selector failure while trying the season choice is a review-tool targeting failure and does not establish a UI defect.",
+    "artisticFitness": "The Altja atmosphere, diagonal timber and reflective stream remain recognizable. Curvature is a restrained refinement and does not overwhelm the scene. The doe and fox remain small peripheral encounters, and the winter construction still draws attention to its artificial forms. These noticeable compromises keep artistic fitness2; no unfamiliar-viewer discoverability study was performed.",
+    "operationalFitness": "Independent native player clicks started both unmuted films and full playback completed without observed stalls/errors/drops. Full served file hashes match frozen media and both support206/1024-byte ranges. The public live world reaches readiness and renders the new4,521,127-triangle/162-call configuration; nativePause works. This is usable desktop delivery,3. The larger geometry budget is disclosed. Background scheduling and a short observation do not establish a portable frame-rate or phone/device guarantee.",
+    "explanatoryIntegrity": "The new equations match the frozen curvature/fold functions and explain inverse-transpose normals, the separate shadow pass, world-position construction and remaining wind-normal approximation. Historical narrative is explicitly separated from current embedded source. All18excerpts and served document bytes match frozen commit. Fresh CI checks canonical source before rebuilding. Full independent export and external-reader learning remain unverified;3rather than4."
+  },
+  "independentChecks": {
+    "integrity": "artifacts/wildlife/m09/review-integrity.json and review-check.mjs: streamed both complete public files; SHA256/bytes and206ranges match; served document and18source excerpts match frozencommit.",
+    "playback": "artifacts/wildlife/m09/review-playback.json: native Play clicks, listeners installed at time0, both ended;288/960frames,0drops,0waiting/stalled/error events,unmuted. No listening claim.",
+    "liveScene": {"ready": true, "trianglesAcrossPasses": 4521127, "calls": 162, "customDepthCasters": 64, "customDepthProgramKey": "altja-foliage-depth-wind-season", "nativePauseStateObserved": true, "newPoseHoldTest": false, "controlledPerformanceBenchmark": false},
+    "nativeImagesInspected": ["artifacts/wildlife/m09/foliage-before.jpg", "artifacts/wildlife/m09/foliage-after.jpg", "artifacts/wildlife/m09/winter.jpg"],
+    "freshCheckoutCI": {"run": 47147188684, "headSha": "20ceb04cc18ef0de61cddcb187fcd5cb6d60246d", "conclusion": "success", "canonicalProvenanceBeforeBuild": true, "npmCiVerifyBuild": true},
+    "suppliedNotRepeated": ["14group transform fingerprints and actual compiled winter-depth uniform/GL proof", "Full explicit-time capture manifests/FFmpeg decode and audio audits", "M08 contact/source-pose/adjacent-frame sweeps and repeated-time matrix stability"]
+  },
+  "findings": [
+    {"severity": "high", "primaryDimension": "sensoryFidelity", "title": "Natural forms still show noticeable synthetic compromises", "recommendation": "Use native and encoded views to improve animal surface/anatomy, leaf structure and winter cover. More tessellation and2Kmaps alone do not establish photographic fidelity."},
+    {"severity": "medium", "primaryDimension": "physicalEcologicalCredibility", "title": "Shadow-pass correction is real, while broader physical coupling remains approximate", "recommendation": "Preserve matching color/depth wind and winter masks. Validate support/anatomy, collision coverage and snow/rock relationships separately; source coherence is not full-scene physical validation."},
+    {"severity": "medium", "primaryDimension": "artisticFitness", "title": "Wildlife remains small and peripheral", "recommendation": "Test what an unfamiliar viewer notices after one viewing, retaining native animal scale and restrained forest composition."},
+    {"severity": "medium", "primaryDimension": "operationalFitness", "title": "Geometry increase lacks a controlled device/frame-time comparison", "recommendation": "Keep the disclosed4.52Mtriangle/162call sample separate from a portable performance promise; profile declared devices before claiming broad compatibility."}
+  ],
+  "noNewReleaseBlockingFunctionalBugFoundInDocumentedDefaultWorkflow": true,
+  "limitations": ["No perceptual audio audition, blinded human study or unfamiliar-reader test.", "No independent fresh-checkout full52-second rendering, new full navigation/LOD/pose stability sweep or controlled device benchmark.", "Full playback counters do not certify every visual seam; visual inspection sampled native images and public views.", "Initial browser creation timed out and left an owned blank tab. Recovery succeeded; all4owned QA tabs were closed.", "Season selection attempts used mismatched role selectors and failed to target the control; no seasonal-menu regression is inferred and no new transition check is claimed.", "Public URLs may advance; frozen commits define this review."],
+  "nextMilestonePriority": "Retain the curved foliage and corrected shadows, then address another dominant perceptual/physical limitation with full-scope evidence. Plateau3of5; neither stopping condition is met."
+}

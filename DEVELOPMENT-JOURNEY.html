@@ -414,7 +414,7 @@ export function segment(a, b, r1, r2, items) {
     s: [r1, d.length(), r2],
   });
 }
-</code></pre></details><details class="source"><summary>src/world.js <span>480 lines</span></summary><p class="hash">SHA-256 559c2c6394f3b0369caeec4741cf6fa010ac64b8feea3b1a66e72c10226febc3</p><pre><code>import * as THREE from &quot;three&quot;;
+</code></pre></details><details class="source"><summary>src/world.js <span>483 lines</span></summary><p class="hash">SHA-256 d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406</p><pre><code>import * as THREE from &quot;three&quot;;
 import { curvedSprayGeometry, foldFernGeometry } from &quot;./foliage-geometry.js&quot;;
 import {
   rng,
@@ -737,7 +737,8 @@ export async function buildWorld(scene, renderer) {
       s = R(0.18, 1.2);
     rockAnchors.push([x, z, s, R(0.45, 0.85) * s, s * R(0.75, 1.4)]);
   }
-  const rocks = [];
+  const rocks = [],
+    rockMeshes = [];
   for (let k = 0; k &lt; 5; k++) {
     const geo = new THREE.SphereGeometry(1, 36, 26);
     const p = geo.attributes.position;
@@ -764,7 +765,7 @@ export async function buildWorld(scene, renderer) {
           c: new THREE.Color().setHSL(0.16, 0.07, R(0.7, 1)),
         };
       });
-    instances(scene, geo, mossMat, items);
+    rockMeshes.push(instances(scene, geo, mossMat, items));
   }
   // Fallen timber and tangled branches echo the defining diagonal in the reference.
   const logs = [];
@@ -870,7 +871,7 @@ export async function buildWorld(scene, renderer) {
       });
     }
   }
-  instances(
+  const mossSprouts = instances(
     scene,
     sproutGeo,
     new THREE.MeshStandardMaterial({
@@ -881,9 +882,11 @@ export async function buildWorld(scene, renderer) {
     sprouts,
     { shadow: false },
   );
+  mossSprouts.userData.natureRole = &quot;moss-strands&quot;;
   return {
     windUniform,
     rocks,
+    rockMeshes,
     textures: [bark, moss, fern, leaves, wood, spruce],
     counts: {
       trees: trunks.length,
