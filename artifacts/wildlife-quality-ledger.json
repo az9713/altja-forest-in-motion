@@ -16,7 +16,7 @@
     "requireSubstantiveAttemptPerIteration": true
   },
   "bestScores": [null, 2, null, 2, 3, 3],
-  "plateauCount": 0,
+  "plateauCount": 1,
   "milestones": [
     {
       "id": "M00",
@@ -48,6 +48,13 @@
       "scores": ["U", 2, "U", 2, 3, 3],
       "completeCandidate": true,
       "kind": "baseline"
+    },
+    {
+      "id": "M05",
+      "review": "docs/wildlife/reviews/m05-refined.json",
+      "scores": ["U", 2, "U", 2, 3, 3],
+      "completeCandidate": true,
+      "kind": "refinement"
     }
   ],
   "completeIterations": [
@@ -58,6 +65,23 @@
       "plateauCount": 0,
       "sourceCommit": "6b91f1456819f9194a4b669b90f3bf2644888c98",
       "pagesCommit": "8958d521dfef93a47c7b15d21a4d2f9bea1db8bc"
+    },
+    {
+      "id": "M05",
+      "kind": "refinement",
+      "scores": ["U", 2, "U", 2, 3, 3],
+      "improvedDimensions": [],
+      "plateauCount": 1,
+      "sourceCommit": "6cfb1a6e952f56f12bdb5c18931f9103ae55641b",
+      "pagesCommit": "b78b4e65ed7a7b822a12b1c303738fa9f1f93b7b",
+      "attempt": "Revised staging, terrain-aligned feet, full films and explanatory comparisons",
+      "review": "docs/wildlife/reviews/m05-refined.json"
     }
-  ]
+  ],
+  "bestFacetScores": {
+    "visualFidelity": 2,
+    "visualContinuity": 3,
+    "auditoryFidelity": null,
+    "auditoryContinuity": null
+  }
 }

@@ -1,0 +1,114 @@
+{
+  "after": {
+    "red-fox": {
+      "count": 972,
+      "joint": 0.0002483121890454679,
+      "maxAngle": 0.01431795668264633,
+      "maxDegrees": 0.8203584891667677,
+      "maxSole": 0.007333005374764667,
+      "minSole": 0.000020501942258110972,
+      "rmsDegrees": 0.07600272363092671,
+      "squaredAngle": 0.001710327630905797
+    },
+    "roe-doe": {
+      "count": 972,
+      "joint": 0.004742549842811169,
+      "maxAngle": 0.015060955054412456,
+      "maxDegrees": 0.8629291600540588,
+      "maxSole": 0.005866612097344515,
+      "minSole": -0.0047223317287634625,
+      "rmsDegrees": 0.07118418159066825,
+      "squaredAngle": 0.0015003341433377818
+    }
+  },
+  "before": {
+    "red-fox": {
+      "count": 972,
+      "joint": 0.000031584663259298274,
+      "maxAngle": 0.014320084295005328,
+      "maxDegrees": 0.8204803923753782,
+      "maxSole": 0.009686463474814833,
+      "minSole": 0.000154891372101007,
+      "rmsDegrees": 0.07600559726081334,
+      "squaredAngle": 0.0017104569668368122
+    },
+    "roe-doe": {
+      "count": 972,
+      "joint": 0.00011422107533906564,
+      "maxAngle": 0.015061546633385416,
+      "maxDegrees": 0.8629630550324582,
+      "maxSole": 0.006379965880065841,
+      "minSole": -0.00011292445505062254,
+      "rmsDegrees": 0.07120767500762988,
+      "squaredAngle": 0.0015013246384560032
+    }
+  },
+  "fits": {
+    "red-fox": {
+      "position": [
+        8.55,
+        1.1037247931057697,
+        -1
+      ],
+      "quaternion": [
+        -0.04132208865793109,
+        -0.5432103602489354,
+        0.024157354937213545,
+        0.8382311206997775
+      ],
+      "settle": 0.012,
+      "steps": [
+        {
+          "a": -0.004371376662507786,
+          "b": 0.09619788510489134,
+          "height": 0.05090094070845476
+        },
+        {
+          "a": -0.000043918895911612376,
+          "b": -0.00023843728665855568,
+          "height": 0.0001671242168537706
+        },
+        {
+          "a": 6.887380950485675e-7,
+          "b": 0.0000023902934688572725,
+          "height": -5.505929946347166e-7
+        }
+      ]
+    },
+    "roe-doe": {
+      "position": [
+        -8.65,
+        1.4279666913183229,
+        -0.25
+      ],
+      "quaternion": [
+        -0.06123901993582006,
+        0.6236824845640099,
+        0.0015989556643804315,
+        0.7792736260301305
+      ],
+      "settle": 0.012,
+      "steps": [
+        {
+          "a": 0.08027812734001886,
+          "b": 0.0977763799472222,
+          "height": 0.0383928336891249
+        },
+        {
+          "a": -0.0007792460065239152,
+          "b": -0.003638650522072467,
+          "height": 0.0007839009280566028
+        },
+        {
+          "a": 0.000009447815530485756,
+          "b": 0.000057259157076364626,
+          "height": -0.00002086426658135338
+        }
+      ]
+    }
+  },
+  "method": "Three local leg-link quaternions per foot; RMS/max deviation from the current blended authored pose; contact metrics use anatomical sole samples",
+  "samples": 81,
+  "validPoseDeviation": false,
+  "invalidReason": "Reference pose was measured by reapplying the identical mixer time; cached property comparison can skip writes, so it did not reliably restore externally corrected bone rotations. Use direct clip interpolants instead."
+}

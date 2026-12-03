@@ -98,12 +98,20 @@ export function createStance(actor, mesh) {
       if (w > 0.5) vertices.push(i);
     }
     if (!vertices.length) throw Error(`No sole vertices for ${name}`);
+    const inverseActor = actor.matrixWorld.clone().invert();
     const samples = vertices.map((i) => {
       mesh.getVertexPosition(i, p).applyMatrix4(mesh.matrixWorld);
-      return { i, y: p.y, height: p.y - terrainY(p.x, p.z) };
+      return {
+        i,
+        nativeY: p.clone().applyMatrix4(inverseActor).y,
+        y: p.y,
+        height: p.y - terrainY(p.x, p.z),
+      };
     });
-    const minY = Math.min(...samples.map((v) => v.y)),
-      soleIndices = samples.filter((v) => v.y < minY + 0.006).map((v) => v.i);
+    const minNativeY = Math.min(...samples.map((v) => v.nativeY)),
+      soleIndices = samples
+        .filter((v) => v.nativeY < minNativeY + 0.006)
+        .map((v) => v.i);
     const joint = bone.getWorldPosition(new THREE.Vector3()),
       target = joint.clone();
     // Select the anatomical sole before tilting it; selecting lowest world-Y

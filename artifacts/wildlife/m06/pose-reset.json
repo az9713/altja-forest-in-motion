@@ -1,0 +1,31 @@
+{
+  "method": "Five fixed times,100repeat evaluations each; compareFloat32boneMatrixvalues",
+  "samples": [
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 0
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 5
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 12
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 35
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 40
+    }
+  ],
+  "allIdentical": true
+}

@@ -90,6 +90,13 @@ export async function createWildlife(scene, renderer) {
       s.species === "deer"
         ? makeRoeDoe(object, mesh)
         : { sex: "unspecified adult", removedTriangles: 0 };
+    // PropertyMixer may skip writes when its two authored buffers match.
+    // Restore our last uncorrected pose before mixing, so additive gaze/IK
+    // cannot accumulate when time is repeated (including visual pause).
+    const authoredPose = mesh.skeleton.bones.map((bone) => ({
+      bone,
+      quaternion: bone.quaternion.clone(),
+    }));
     const stance = createStance(object, mesh),
       head = object.getObjectByName("head"),
       fuzz = createFuzz(mesh, winter, s.species);
@@ -104,6 +111,7 @@ export async function createWildlife(scene, renderer) {
       head,
       fuzz,
       anatomy,
+      authoredPose,
       browseWeight: 0,
     };
   });
@@ -115,7 +123,11 @@ export async function createWildlife(scene, renderer) {
       actor.browseWeight = browsingWeight(seconds, winter.value, actor);
       actor.idle.setEffectiveWeight(1 - actor.browseWeight);
       actor.browse.setEffectiveWeight(actor.browseWeight);
+      for (const pose of actor.authoredPose)
+        pose.bone.quaternion.copy(pose.quaternion);
       actor.mixer.setTime(seconds * actor.rate);
+      for (const pose of actor.authoredPose)
+        pose.quaternion.copy(pose.bone.quaternion);
       headRotation.setFromAxisAngle(
         axis,
         0.045 *

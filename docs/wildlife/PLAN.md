@@ -37,5 +37,12 @@ artifact or obtaining another opinion without an attempted improvement does
 not count as an iteration. A plateau is reported honestly, including the
 remaining gaps; it never implies that every dimension achieved 4.
 
+Track independently scored facets beneath each axis as well as the aggregate.
+An unknown auditory assessment must not hide an actual increase in the
+reviewer's visual-fidelity score. Such a facet gain resets the plateau counter
+even if the combined axis remains U. Raw engineering metrics alone
+(millimetres, polygons, bitrate) do not count as quality-score improvement.
+All-4 success still requires every complete current axis to score4.
+
 Reviews by another model agent are independent executions, not independent
 human validation. Their perceptual and ecological limits remain explicit.

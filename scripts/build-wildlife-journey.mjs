@@ -29,6 +29,7 @@ const files = [
   "scripts/encode-wildlife.ps1",
   "scripts/check-wildlife.mjs",
   "artifacts/wildlife/m05/source/placement-audit.js",
+  "scripts/experiments/wildlife-body-support.js",
 ];
 let appendix = "";
 for (const file of files) {

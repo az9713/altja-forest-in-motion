@@ -1,0 +1,143 @@
+{
+  "after": {
+    "red-fox": {
+      "count": 972,
+      "joint": 0.00026562928978760936,
+      "maxAngle": 0.7544105762062653,
+      "maxDegrees": 43.22454203665157,
+      "maxSole": 0.007542478515414119,
+      "minSole": 0.000022758964579150387,
+      "rmsDegrees": 15.449526425585102,
+      "squaredAngle": 70.67264461223141
+    },
+    "roe-doe": {
+      "count": 972,
+      "joint": 0.004679025750804114,
+      "maxAngle": 1.2255634070362529,
+      "maxDegrees": 70.21961074885111,
+      "maxSole": 0.005945131117437441,
+      "minSole": -0.004615753453752758,
+      "rmsDegrees": 19.802937160441104,
+      "squaredAngle": 116.11283230701834
+    }
+  },
+  "before": {
+    "red-fox": {
+      "count": 972,
+      "joint": 0.000031584663259298274,
+      "maxAngle": 1.0931638208709311,
+      "maxDegrees": 62.6336732522995,
+      "maxSole": 0.009686463474814833,
+      "minSole": 0.000154891372101007,
+      "rmsDegrees": 27.345802938791927,
+      "squaredAngle": 221.4126142683859
+    },
+    "roe-doe": {
+      "count": 972,
+      "joint": 0.00011422107533906564,
+      "maxAngle": 1.457894940809832,
+      "maxDegrees": 83.53122708187834,
+      "maxSole": 0.006379965880065841,
+      "minSole": -0.00011292445505062254,
+      "rmsDegrees": 28.669023016217764,
+      "squaredAngle": 243.35864954137244
+    }
+  },
+  "fits": {
+    "red-fox": {
+      "position": [
+        8.55,
+        1.0918398225361257,
+        -1
+      ],
+      "quaternion": [
+        -0.021954600042194763,
+        -0.5434161771597933,
+        0.0328902393915278,
+        0.8385315057234235
+      ],
+      "settle": 0.012,
+      "steps": [
+        {
+          "a": 0.030254056401450517,
+          "b": 0.0711747222022286,
+          "height": 0.03908298572451047
+        },
+        {
+          "a": 0.0011139039518062036,
+          "b": 0.001583824593311539,
+          "height": 0.00009546849602173276
+        },
+        {
+          "a": 0.000023620652325875507,
+          "b": 0.00002368842577009013,
+          "height": 0.000004089542137723221
+        }
+      ]
+    },
+    "roe-doe": {
+      "position": [
+        -8.65,
+        1.422005060386743,
+        -0.25
+      ],
+      "quaternion": [
+        -0.051326814540194936,
+        0.6240557682283667,
+        -0.006138755345613154,
+        0.77966805239978
+      ],
+      "settle": 0.012,
+      "steps": [
+        {
+          "a": 0.05469520779294307,
+          "b": 0.08860086635947599,
+          "height": 0.03178359460971233
+        },
+        {
+          "a": 0.00008392208886773615,
+          "b": -0.0004359512146734586,
+          "height": 0.001413851577279168
+        },
+        {
+          "a": 0.000004656015346395276,
+          "b": 0.000006811505912758744,
+          "height": -0.0000032067679716195986
+        }
+      ]
+    }
+  },
+  "method": "Compare solved local link quaternions with cached pre-correction mixer output at each time; 12 links/actor; repeated-time matrix equality tested separately",
+  "repeated": [
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 0
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 5
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 12
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 35
+    },
+    {
+      "maxBoneMatrixDelta": 0,
+      "repeats": 100,
+      "time": 40
+    }
+  ],
+  "samples": 81,
+  "validPoseDeviation": true,
+  "adopted": false,
+  "rejectionReason": "The body-plane fit reduced source-pose deviation but worsened deer sole penetration to4.62mm versus0.113mm in the existing stance; not integrated into the runtime.",
+  "baselineImplementation": "M06 pose-reset fix without body-plane fitting; not the older M05 evaluator"
+}

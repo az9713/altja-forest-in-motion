@@ -1,0 +1,55 @@
+{
+  "checked": "2026-12-03T14:18:48.261Z",
+  "sourceCommit": "6cfb1a6e952f56f12bdb5c18931f9103ae55641b",
+  "pagesCommit": "b78b4e65ed7a7b822a12b1c303738fa9f1f93b7b",
+  "freshCheckoutCI": {
+    "run": 47124309260,
+    "conclusion": "success"
+  },
+  "films": [
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/media/forest-preview.mp4?v=wildlife-2",
+      "status": 200,
+      "bytes": 14002562,
+      "sha256": "e2b391dd1bec6c984183173513d00e487d33c59a5e733ca32fb2fc7fb8f97333",
+      "matchesLocal": true,
+      "rangeStatus": 206,
+      "contentRange": "bytes 0-1023/14002562"
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/media/forest-four-seasons.mp4?v=wildlife-2",
+      "status": 200,
+      "bytes": 42163471,
+      "sha256": "4319aa291e50ee08ab05efece7d1a085c10c5694c0961cff7de3dec6e08233ca",
+      "matchesLocal": true,
+      "rangeStatus": 206,
+      "contentRange": "bytes 0-1023/42163471"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/preview.html",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/seasons.html",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/wildlife-brief-and-rubric.html",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/assets/wildlife/roe-deer.glb",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/assets/wildlife/red-fox.glb",
+      "status": 200
+    }
+  ]
+}
