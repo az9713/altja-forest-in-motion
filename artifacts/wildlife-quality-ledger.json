@@ -23,7 +23,7 @@
     3,
     3
   ],
-  "plateauCount": 3,
+  "plateauCount": 4,
   "milestones": [
     {
       "id": "M00",
@@ -160,6 +160,20 @@
       ],
       "completeCandidate": true,
       "kind": "refinement"
+    },
+    {
+      "id": "M10",
+      "review": "docs/wildlife/reviews/m10-refined.json",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "completeCandidate": true,
+      "kind": "refinement"
     }
   ],
   "completeIterations": [
@@ -275,6 +289,26 @@
       "pagesCommit": "4411e432234330d5d8bdc7bfef8af4a065806933",
       "attempt": "Published curved foliage and matching seasonal shadow refinement",
       "review": "docs/wildlife/reviews/m09-refined.json"
+    },
+    {
+      "id": "M10",
+      "kind": "refinement",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "improvedDimensions": [],
+      "improvedFacets": [],
+      "improvedArtifactAxes": [],
+      "plateauCount": 4,
+      "sourceCommit": "aa606913827b2d4f803a9dbaab9f4b9c713b0ef9",
+      "pagesCommit": "e42bd42ee6d3ae11c49fafca414d901dc4542aa5",
+      "attempt": "Published rock-conforming snow and winter moss burial refinement",
+      "review": "docs/wildlife/reviews/m10-refined.json"
     }
   ],
   "bestFacetScores": {
