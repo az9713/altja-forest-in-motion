@@ -23,6 +23,9 @@ const files = [
   "src/wildlife-audio.js",
   "src/math.js",
   "src/water.js",
+  "src/world.js",
+  "src/foliage-geometry.js",
+  "src/seasons.js",
   "src/audio.js",
   "src/preview-export.js",
   "src/capture-session.js",
@@ -41,6 +44,14 @@ for (const file of files) {
 // Use a callback: replacement strings interpret dollar sequences in source.
 html = html.replace("{{SOURCE_APPENDIX}}", () => appendix);
 const galleryItems = [
+  [
+    "artifacts/wildlife/m09/foliage-before.jpg",
+    "M08, summer at five seconds: planar canopy sprays and the previous fern cross-section.",
+  ],
+  [
+    "artifacts/wildlife/m09/foliage-after.jpg",
+    "M09, identical viewpoint and time: curved sprays, folded fern section and matching animated shadow geometry.",
+  ],
   [
     "artifacts/wildlife/m08/doe-before.jpg",
     "Frozen M07: the doe at time10 s, field of view35°, before bounded shoulder participation.",

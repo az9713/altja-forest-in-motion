@@ -1,0 +1,43 @@
+{
+  "scope": "Encoded files; not perceptual audio/realism certification",
+  "films": {
+    "forest-preview": {
+      "file": "public/media/forest-preview.mp4",
+      "bytes": 13970172,
+      "sha256": "cd6fe75eb24d6265164b20f71f8ae5fa48554302e86537da21bb925abf0e86ad",
+      "duration": 12,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24/1",
+      "frames": 288,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "colorSpace": "bt709",
+      "audioCodec": "aac",
+      "audioRate": 48000,
+      "channels": 2,
+      "meanDb": -20.8,
+      "peakDb": -6.8,
+      "fullDecode": true
+    },
+    "forest-four-seasons": {
+      "file": "public/media/forest-four-seasons.mp4",
+      "bytes": 41933721,
+      "sha256": "73b8885fbb7ad2741ad10398e93dc7f47722bb12e69d6bdd21e9ae3f61013d2e",
+      "duration": 40,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24/1",
+      "frames": 960,
+      "videoCodec": "h264",
+      "pixelFormat": "yuv420p",
+      "colorSpace": "bt709",
+      "audioCodec": "aac",
+      "audioRate": 48000,
+      "channels": 2,
+      "meanDb": -21.2,
+      "peakDb": -4.1,
+      "fullDecode": true
+    }
+  }
+}

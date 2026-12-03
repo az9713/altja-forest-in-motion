@@ -1,0 +1,41 @@
+{
+  "changes": [
+    {
+      "afterTrianglesPerInstance": 32,
+      "beforeTrianglesPerInstance": 8,
+      "instances": 11858,
+      "path": "leaves.webp"
+    },
+    {
+      "afterTrianglesPerInstance": 36,
+      "beforeTrianglesPerInstance": 18,
+      "instances": 4202,
+      "path": "spruce.webp"
+    },
+    {
+      "afterTrianglesPerInstance": 32,
+      "beforeTrianglesPerInstance": 2,
+      "instances": 64,
+      "path": "leaves.webp"
+    },
+    {
+      "afterTrianglesPerInstance": 32,
+      "beforeTrianglesPerInstance": 8,
+      "instances": 2490,
+      "path": "leaves.webp"
+    },
+    {
+      "afterTrianglesPerInstance": 48,
+      "beforeTrianglesPerInstance": 48,
+      "instances": 9523,
+      "path": "fern.webp"
+    }
+  ],
+  "render": {
+    "calls": 162,
+    "frame": 68,
+    "lines": 0,
+    "points": 900,
+    "triangles": 4521127
+  }
+}

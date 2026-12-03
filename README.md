@@ -6,6 +6,8 @@ The latest river refinement replaces long foam stripes with broken patches and w
 
 Wildlife stance corrections now stay within bounds around the native animated pose, and the doe's shoulder helps place its forefeet. The journey shows the quaternion projection, matched pose images, measured contact/deviation changes and extra CPU cost. These bounds are artistic controls, not validated anatomical ranges.
 
+Foliage sprays now have shallow curvature, ferns have a folded cross-section, and nearby leaf shadows follow the same wind and winter disappearance pattern. Existing forest placement is retained; the journey reports the additional geometry cost and remaining card-based approximation.
+
 **[Explore the 3D world in all four seasons](https://az9713.github.io/altja-forest-in-motion/?v=seasons)** — open **Seasons** in the header, then choose Spring / Summer / Autumn / Winter or use the continuous year slider. Walk and look around freely while the same forest changes smoothly around you; changing seasons preserves your camera position. The menu starts closed and dismisses after selection so it does not cover the forest.
 
 [![Play the summer forest film with wildlife](public/media/forest-preview-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/preview.html)

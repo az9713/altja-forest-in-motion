@@ -23,7 +23,7 @@
     3,
     3
   ],
-  "plateauCount": 1,
+  "plateauCount": 2,
   "milestones": [
     {
       "id": "M00",
@@ -132,6 +132,20 @@
       ],
       "completeCandidate": true,
       "kind": "refinement"
+    },
+    {
+      "id": "M08",
+      "review": "docs/wildlife/reviews/m08-refined.json",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "completeCandidate": true,
+      "kind": "refinement"
     }
   ],
   "completeIterations": [
@@ -208,6 +222,25 @@
       "pagesCommit": "8ddb003f59d1ebbc459e53357dbfdc236faaba7a",
       "attempt": "Published broken-patch river foam refinement",
       "review": "docs/wildlife/reviews/m07-refined.json"
+    },
+    {
+      "id": "M08",
+      "kind": "refinement",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "improvedDimensions": [],
+      "improvedFacets": [],
+      "plateauCount": 2,
+      "sourceCommit": "d63145cb6b48c187e973f7168210c94734b8b7f3",
+      "pagesCommit": "4473555e7a89f68bf15fbc401cfe0a9a65bbe832",
+      "attempt": "Published bounded wildlife stance refinement",
+      "review": "docs/wildlife/reviews/m08-refined.json"
     }
   ],
   "bestFacetScores": {

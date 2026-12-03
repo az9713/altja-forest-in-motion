@@ -1,0 +1,18 @@
+{
+  "depthPrograms": [
+    {
+      "seasonalDiscard": true,
+      "windDisplacement": true,
+      "winterUniform": 1,
+      "worldPosition": true
+    }
+  ],
+  "errors": 0,
+  "renderer": {
+    "calls": 166,
+    "frame": 21335,
+    "lines": 0,
+    "points": 3900,
+    "triangles": 4678375
+  }
+}

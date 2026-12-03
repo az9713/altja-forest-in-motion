@@ -1,0 +1,149 @@
+{
+  "scope": "Instanced textured forest transforms; geometry vertices change, placement matrices do not. Excludes non-instanced models and seasonal untextured particles.",
+  "baselineCommit": "d63145cb6b48c187e973f7168210c94734b8b7f3",
+  "matches": true,
+  "baseline": [
+    {
+      "count": 315,
+      "map": "bark.webp",
+      "sha256": "6e5ed5c350ac679874cdecee143b09339e6275c36ad3eee84f5d25db04a5d7f2"
+    },
+    {
+      "count": 3100,
+      "map": "bark.webp",
+      "sha256": "f44b2509be9e4ef73d6b62788f05654910781fc67506f671b6896d18fe698082"
+    },
+    {
+      "count": 1240,
+      "map": "bark.webp",
+      "sha256": "cc011eebe13893876bdfab3787f0ffeb91ba0e9bf956f527a2120aa4551c8a5c"
+    },
+    {
+      "count": 11858,
+      "map": "leaves.webp",
+      "sha256": "f6bb9502161df0935985614e38e6219561cd901b2a51fad88f91ea7db3e74790"
+    },
+    {
+      "count": 4202,
+      "map": "spruce.webp",
+      "sha256": "b336eb33b0754f68e4ecdd5c2be093e74841e9bba6f8f0d3ec0e09d5940106e8"
+    },
+    {
+      "count": 64,
+      "map": "leaves.webp",
+      "sha256": "6df74f79e84025e18e7c52519ac6371a33c34404b2bee1e51f2c2488f004d6da"
+    },
+    {
+      "count": 2490,
+      "map": "leaves.webp",
+      "sha256": "052c37d7a64e7c46c1161e461375088b3bc4d7f1f523d77818f9d049179a618a"
+    },
+    {
+      "count": 9523,
+      "map": "fern.webp",
+      "sha256": "725a1ea5b71ba6810b83e71e4a847bfd7b3557ca6407031de904533e5dde9df6"
+    },
+    {
+      "count": 32,
+      "map": "moss.webp",
+      "sha256": "5337c7f415fdca5095086b2467a587ee730c5aab09c2423f04fd90d3b54c08a0"
+    },
+    {
+      "count": 32,
+      "map": "moss.webp",
+      "sha256": "168ec658d3cc2c82b8c52a9a8aaf0618eee84634f85a54ed6e6c5a02529d713f"
+    },
+    {
+      "count": 32,
+      "map": "moss.webp",
+      "sha256": "79f880cca086e3b285d7ff1a2b447ce2b6d5dc2e2fadcff66f043270a0b53802"
+    },
+    {
+      "count": 32,
+      "map": "moss.webp",
+      "sha256": "4f12ca35017a4c1aec42737f4efb3ee9f93b0ce017dc4562849ed3ed41113a6e"
+    },
+    {
+      "count": 31,
+      "map": "moss.webp",
+      "sha256": "dbe77021520e5fa1e4707797f3e9612ab7044ca1a9a19b210032683ab98fc807"
+    },
+    {
+      "count": 74,
+      "map": "bark.webp",
+      "sha256": "08abbeb07c5b60b89ba0ec843cd30221c743694a1ade15581123f94f606e0c7c"
+    }
+  ],
+  "candidate": [
+    {
+      "count": 315,
+      "map": "bark.webp",
+      "sha256": "6e5ed5c350ac679874cdecee143b09339e6275c36ad3eee84f5d25db04a5d7f2"
+    },
+    {
+      "count": 3100,
+      "map": "bark.webp",
+      "sha256": "f44b2509be9e4ef73d6b62788f05654910781fc67506f671b6896d18fe698082"
+    },
+    {
+      "count": 1240,
+      "map": "bark.webp",
+      "sha256": "cc011eebe13893876bdfab3787f0ffeb91ba0e9bf956f527a2120aa4551c8a5c"
+    },
+    {
+      "count": 11858,
+      "map": "leaves.webp",
+      "sha256": "f6bb9502161df0935985614e38e6219561cd901b2a51fad88f91ea7db3e74790"
+    },
+    {
+      "count": 4202,
+      "map": "spruce.webp",
+      "sha256": "b336eb33b0754f68e4ecdd5c2be093e74841e9bba6f8f0d3ec0e09d5940106e8"
+    },
+    {
+      "count": 64,
+      "map": "leaves.webp",
+      "sha256": "6df74f79e84025e18e7c52519ac6371a33c34404b2bee1e51f2c2488f004d6da"
+    },
+    {
+      "count": 2490,
+      "map": "leaves.webp",
+      "sha256": "052c37d7a64e7c46c1161e461375088b3bc4d7f1f523d77818f9d049179a618a"
+    },
+    {
+      "count": 9523,
+      "map": "fern.webp",
+      "sha256": "725a1ea5b71ba6810b83e71e4a847bfd7b3557ca6407031de904533e5dde9df6"
+    },
+    {
+      "count": 32,
+      "map": "moss.webp",
+      "sha256": "5337c7f415fdca5095086b2467a587ee730c5aab09c2423f04fd90d3b54c08a0"
+    },
+    {
+      "count": 32,
+      "map": "moss.webp",
+      "sha256": "168ec658d3cc2c82b8c52a9a8aaf0618eee84634f85a54ed6e6c5a02529d713f"
+    },
+    {
+      "count": 32,
+      "map": "moss.webp",
+      "sha256": "79f880cca086e3b285d7ff1a2b447ce2b6d5dc2e2fadcff66f043270a0b53802"
+    },
+    {
+      "count": 32,
+      "map": "moss.webp",
+      "sha256": "4f12ca35017a4c1aec42737f4efb3ee9f93b0ce017dc4562849ed3ed41113a6e"
+    },
+    {
+      "count": 31,
+      "map": "moss.webp",
+      "sha256": "dbe77021520e5fa1e4707797f3e9612ab7044ca1a9a19b210032683ab98fc807"
+    },
+    {
+      "count": 74,
+      "map": "bark.webp",
+      "sha256": "08abbeb07c5b60b89ba0ec843cd30221c743694a1ade15581123f94f606e0c7c"
+    }
+  ]
+}

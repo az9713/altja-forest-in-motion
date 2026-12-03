@@ -62,6 +62,42 @@ export function createSeasons({
       scene.children.find((o) => o.geometry?.parameters?.width === 150)
         ?.geometry;
     const oldCompile = mat.onBeforeCompile;
+    // Visible leaves and their shadow must dissolve at the same world-space
+    // samples. Custom depth also retains the world's shared wind callback.
+    if ((deciduous || fern) && mesh.customDepthMaterial) {
+      const depth = mesh.customDepthMaterial,
+        oldDepthCompile = depth.onBeforeCompile;
+      depth.onBeforeCompile = (shader) => {
+        oldDepthCompile.call(depth, shader);
+        shader.uniforms.winter = uniforms.winter;
+        shader.vertexShader =
+          "varying vec3 vSeasonPosition;\n" + shader.vertexShader;
+        shader.vertexShader = shader.vertexShader.replace(
+          "#include <project_vertex>",
+          `
+          vec4 depthWorld=vec4(transformed,1.);
+          #ifdef USE_INSTANCING
+            depthWorld=instanceMatrix*depthWorld;
+          #endif
+          vSeasonPosition=(modelMatrix*depthWorld).xyz;
+          #include <project_vertex>
+        `,
+        );
+        shader.fragmentShader =
+          `uniform float winter; varying vec3 vSeasonPosition;
+          float seasonHash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+        ` + shader.fragmentShader;
+        shader.fragmentShader = shader.fragmentShader.replace(
+          "#include <alphatest_fragment>",
+          `
+          #include <alphatest_fragment>
+          if(seasonHash(floor(vSeasonPosition.xz*240.+vSeasonPosition.y*57.))<winter)discard;
+        `,
+        );
+      };
+      depth.customProgramCacheKey = () => "altja-foliage-depth-wind-season";
+      depth.needsUpdate = true;
+    }
     mat.onBeforeCompile = (shader) => {
       oldCompile.call(mat, shader);
       Object.assign(shader.uniforms, uniforms);

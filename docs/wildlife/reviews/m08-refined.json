@@ -1,0 +1,70 @@
+{
+  "milestone": "M08",
+  "name": "Published bounded wildlife stance refinement",
+  "reviewDate": "2026-12-03",
+  "reviewer": "Independent Codex reviewer agent /root/review_m08",
+  "notAHumanExpertReview": true,
+  "sourceCommit": "d63145cb6b48c187e973f7168210c94734b8b7f3",
+  "pagesCommit": "4473555e7a89f68bf15fbc401cfe0a9a65bbe832",
+  "scope": "Frozen M08 source, published full-file integrity, native stance/film-camera images, complete summer public playback, supplied contact/motion/decode evidence, documentation and fresh CI. Future M09 workspace changes excluded.",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "axes": ["sensoryFidelity", "physicalEcologicalCredibility", "continuityIdentity", "artisticFitness", "operationalFitness", "explanatoryIntegrity"],
+  "aggregateScores": ["U", 2, "U", 2, 3, 3],
+  "aggregation": "Minimum applicable assessment across films/live/docs. Required unknown auditory components remain U. No averages.",
+  "provisionalVisualOnlyScore": 2,
+  "provisionalVisualContinuityScore": 3,
+  "provisionalFilmVisualContinuityScore": 3,
+  "provisionalLiveVisualContinuityScore": 3,
+  "audioPerceptuallyAuditioned": false,
+  "allDimensionsFour": false,
+  "qualityAcceptancePassed": false,
+  "artifactDeliveryComplete": true,
+  "eligibleForCompletedCandidatePlateauCount": true,
+  "substantiveRefinementAttemptVerified": true,
+  "isCompleteCandidateBaseline": false,
+  "isNonImprovingRefinementIteration": true,
+  "recommendedPlateauCountAfterThisReview": 2,
+  "plateauEligibilityReason": "M08 changes the shared skeletal solve, adds bounded native-pose corrections and shoulder participation, rerenders both complete films, publishes the result and documents equations, comparisons, contact, motion and CPU tradeoffs. This is a substantive complete refinement. Better engineering measurements and less extreme correction improve the result within existing grades; remaining sensory, coupling and encounter compromises do not support a higher ordinal axis or per-artifact facet. Counter advances from M07=1 to2. Browser tooling failures are not artifact regressions.",
+  "comparisonWithM07": {
+    "previousScores": ["U", 2, "U", 2, 3, 3],
+    "currentScores": ["U", 2, "U", 2, 3, 3],
+    "improvedAggregateAxes": [],
+    "improvedAssessedFacets": [],
+    "regressedAggregateAxes": [],
+    "qualitativeWithinGradeImprovements": ["Matched time10s images show revised forelimb alignment; shoulder participation and normalized quaternion projection are present in frozen runtime source.", "Supplied contact and common-three-link deviation metrics improve without changing the RMS denominator.", "Documentation distinguishes authored trust regions from anatomical ranges and discloses CPU cost."],
+    "historicalAdjudicationRetained": "M06 pause recovery/reset0 remains valid; M07 advanced the plateau to1."
+  },
+  "perArtifact": {
+    "summerFilm": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U"},
+    "seasonalFilm": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U"},
+    "liveWorld": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U", "evidenceLimit": "Frozen shared source, native off-path images and supplied production sweeps support the change. No new independent live-control/performance probe after Chrome control failures; unchanged prior controls are carried forward. No portable frame-rate claim."},
+    "documentation": {"applicableScores": {"operationalFitness": 3, "explanatoryIntegrity": 3}, "evidence": "Served18-equation document equals frozen bytes; all15source excerpts match;1footer. Fresh CI verifies canonical hashes before npmci/verify/build. Independent full export and unfamiliar-reader learning remain unchecked."}
+  },
+  "observations": {
+    "sensoryFidelity": "Matched native doe images, summer/winter film-camera images and public summer playback were inspected. Forelimb alignment changes, but smooth simplified torso/ears/head and molded-looking coating remain conspicuous close up. Flat foliage and strongly constructed snow persist. These are noticeable compromises, so visual2 remains appropriate. Audio is not perceptually auditioned: combinedU.",
+    "physicalEcologicalCredibility": "The frozen implementation correctly snapshots normalized native local joint rotations, projects corrections into rotation balls and includes the doe shoulder. Supplied contact evidence is materially stronger; common-three-link RMS avoids a denominator artifact. Bounds do not impose hinge axes, body balance or measured anatomical ranges; absence of dynamics alone is not treated as a defect. Environmental coupling retains an inherited concrete mismatch: leaf shadow casters use a separate standard depth path without visible wind/winter-discard functions. The encounter remains a simplified kinematic approximation with noticeable coupling compromises:2. Species interpretation unchanged.",
+    "continuityIdentity": "Camera, landmarks and seasonal functions are unchanged. Supplied production checks cover100repeats at five times with zero bone-matrix difference and960adjacent seasonal times, corrected-joint angle maxima3.2563degrees doe/1.2823fox. Authored-pose restoration remains in frozen code. Projection can introduce a derivative kink when a boundary activates. These supplied checks, images and completed summer playback support retained provisional visual3. Numerical sweeps were not independently repeated; seasonal full playback was not independently observed. AudioU makes combinedU.",
+    "artisticFitness": "Altja atmosphere and a restrained cast persist, but wide summer/winter views still make the doe and especially fox small peripheral details. Close inspection remains synthetic. The stance helps inspection without establishing easy encounter discovery or removing winter construction distractions. Score2; no unfamiliar-viewer study.",
+    "operationalFitness": "Independently streamed both complete public files, matched frozen SHA256/bytes and verified206/1024byte ranges. Summer reached12s/288browserframes,2drops,0waiting/stalled/mediaerrors,unmuted. Browser provider failures interrupted observation but recovery yielded the instrumented end state; two owned tabs were then closed. Seasonal full playback and live cost were not newly tested. Supplied full decode, unchanged players/controls, prior playback checks and fresh CI support retained3. Added CPU cost is disclosed rather than converted into an FPS guarantee.",
+    "explanatoryIntegrity": "The source implements stated projection, species-specific chain lengths/caps and160/80pass ceilings. The common-link denominator, fixed-time invariance, sampled motion bound, uncontrolled CPU timing and rejected configurations are clearly separated. All15embedded source hashes and served document bytes match frozen files. CI verifies canonical committed bytes before rebuilding. Fresh full52-second export and unfamiliar-reader demonstrated learning remain unverified:3."
+  },
+  "independentEvidence": {
+    "nativeImagesInspected": ["artifacts/wildlife/m08/doe-before.jpg", "artifacts/wildlife/m08/doe-after.jpg", "artifacts/wildlife/m08/summer.jpg", "artifacts/wildlife/m08/winter.jpg"],
+    "imageIdentity": "All four inspected local image files equal their frozen commit bytes.",
+    "integrity": "artifacts/wildlife/m08/review-integrity.json, generated by review-check.mjs: full public MP4 hashes/bytes,206ranges,15source excerpts and served document checked against frozencommit.",
+    "summerPlayback": {"duration": 12, "time": 12, "ended": true, "totalFrames": 288, "droppedFrames": 2, "waiting": 0, "stalled": 0, "errorEvents": 0, "mediaError": null, "muted": false, "instrumentationStartTime": 0},
+    "playbackRecord": "artifacts/wildlife/m08/review-playback.json",
+    "browserLimit": "Chrome control timeouts/reset and temporary provider unavailability prevented a new seasonal/live pass. Recovery at cleanup allowed summer end-state/counter retrieval; both exact owned QA tabs then closed. Provider IDs differ between parent/child sessions; no identity-drift cause is asserted.",
+    "freshCheckoutCI": {"run": 47142879355, "headSha": "d63145cb6b48c187e973f7168210c94734b8b7f3", "conclusion": "success", "canonicalProvenanceBeforeBuild": true, "npmCiVerifyBuild": true},
+    "suppliedNotRepeated": ["Full explicit-time288/960frame capture and FFmpeg decode/audio audit", "401-time production contact/common-link-deviation sweep", "100repeats at five times", "960adjacent-frame corrected-joint rotation bound", "Wildlife-update CPU timing", "Earlier live navigation, responsive UI and seasonal public playback checks"]
+  },
+  "findings": [
+    {"severity": "high", "primaryDimension": "sensoryFidelity", "title": "Natural forms retain substantial visible synthetic compromises", "evidence": "Matched close doe retains smooth simplified form/coating; wide summer foliage and winter snow remain constructed.", "recommendation": "Retain the less extreme solve; improve dominant material/form limitations with matched camera/time images and encoded motion. Map dimensions and joint errors do not certify photographic fidelity."},
+    {"severity": "medium", "primaryDimension": "physicalEcologicalCredibility", "title": "Inherited foliage shadow depth lacks visible wind and winter discard", "evidence": "Frozen world.js creates64shadowLeaves casters without customDepthMaterial; frozen seasons.js modifies visible materials only. Installed Three WebGLShadowMap selects a separate default depth material and copies map/alphaTest rather than visible onBeforeCompile changes. This predates M08; no isolated shadow-render magnitude test was made.", "recommendation": "Match depth-shader wind, alpha silhouette and seasonal discard; inspect oblique-light and winter-endpoint shadows."},
+    {"severity": "medium", "primaryDimension": "artisticFitness", "title": "Wide-film wildlife remains easy to overlook", "evidence": "Summer/winter actual film-camera images retain small peripheral actors.", "recommendation": "Test first-view discovery and readable supports while preserving native scale, continuous camera and forest balance."},
+    {"severity": "medium", "primaryDimension": "operationalFitness", "title": "Larger CCD ceilings need controlled live cost validation", "evidence": "Supplied update-only sample median6.1ms/p9515.5ms/max50.8ms is uncontrolled; ceilings increase from24 to160/80.", "recommendation": "Measure complete frame-time/input response on a declared device and convergence-quality sensitivity. This sample alone does not establish a regression."}
+  ],
+  "noNewReleaseBlockingFunctionalBugFoundInInspectedScope": true,
+  "limitations": ["No perceptual audio, blinded human or anatomical-expert evaluation.", "No new full seasonal browser playback, live-control/performance sweep or physical-device matrix.", "No independent full52-second render or repetition of supplied numerical probes.", "Images/source do not certify every frame seam-free, full collision freedom or natural balance.", "Shadow-depth mismatch is source-confirmed; visual magnitude was not isolated/measured.", "Public URLs may advance; frozen commits define this candidate."],
+  "nextMilestonePriority": "Retain bounded stance, fair denominator and pause correction; refine natural-form fidelity, matching foliage shadows or encounter readability. Plateau2of5; neither stopping condition is met."
+}

@@ -1,4 +1,5 @@
 import * as THREE from "three";
+import { curvedSprayGeometry, foldFernGeometry } from "./foliage-geometry.js";
 import {
   rng,
   riverCenter,
@@ -200,6 +201,7 @@ export async function buildWorld(scene, renderer) {
     });
   }
   const leafMat = foliageMaterial(leaves, 0xc0c9a8);
+  const leafGeometry = curvedSprayGeometry();
   const spruceSprays = canopies.filter((c, i) => c.p[0] > 0 && i % 2 === 0);
   for (let i = 0; i < 110; i++) {
     const x = R(5, 14),
@@ -214,14 +216,14 @@ export async function buildWorld(scene, renderer) {
   }
   instances(
     scene,
-    new THREE.PlaneGeometry(1, 1, 2, 2),
+    leafGeometry,
     leafMat,
     canopies.filter((c, i) => c.p[0] <= 0 || i % 2 !== 0),
     { shadow: false },
   );
   instances(
     scene,
-    new THREE.PlaneGeometry(1, 1, 3, 3),
+    curvedSprayGeometry(true),
     foliageMaterial(spruce, 0xb9c2a4),
     spruceSprays,
     { shadow: false },
@@ -237,13 +239,18 @@ export async function buildWorld(scene, renderer) {
     )
     .filter((_, i) => i % 3 === 0)
     .slice(0, 64);
-  const casters = instances(
-    scene,
-    new THREE.PlaneGeometry(1, 1),
-    shadowLeaves,
-    nearbyCasters,
-  );
+  const casters = instances(scene, leafGeometry, shadowLeaves, nearbyCasters);
   casters.receiveShadow = false;
+  casters.customDepthMaterial = new THREE.MeshDepthMaterial({
+    map: leaves,
+    alphaTest: 0.42,
+    side: THREE.DoubleSide,
+    depthPacking: THREE.RGBADepthPacking,
+  });
+  // The shadow vertices use the same wind function and shared clock.
+  casters.customDepthMaterial.onBeforeCompile = leafMat.onBeforeCompile;
+  casters.customDepthMaterial.customProgramCacheKey = () =>
+    "altja-foliage-depth-wind";
   // Shrub clusters sit low on both banks and form a dense, layered understory.
   for (let i = 0; i < 830; i++) {
     const z = R(-85, 21),
@@ -259,7 +266,7 @@ export async function buildWorld(scene, renderer) {
         c: new THREE.Color().setHSL(0.26, R(0.15, 0.3), R(0.6, 0.95)),
       });
   }
-  instances(scene, new THREE.PlaneGeometry(1, 1, 2, 2), leafMat, shrubs, {
+  instances(scene, leafGeometry, leafMat, shrubs, {
     shadow: false,
   });
   // Each fern is a rosette of bent, textured fronds rather than a single billboard.
@@ -274,7 +281,7 @@ export async function buildWorld(scene, renderer) {
       Math.pow(t, 1.6) * 0.84,
     );
   }
-  fernGeo.computeVertexNormals();
+  foldFernGeometry(fernGeo);
   const fronds = [];
   for (let i = 0; i < 1120; i++) {
     const z = R(-88, 23),
