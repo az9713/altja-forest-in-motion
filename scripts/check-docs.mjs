@@ -25,8 +25,8 @@ assert.equal(
 );
 assert.equal(
   (html.match(/class="source"/g) || []).length,
-  10,
-  "Ten source files",
+  11,
+  "Eleven source files",
 );
 assert((html.match(/class="katex"/g) || []).length >= 25, "Equations rendered");
 assert(!/C:[\\/]+Users[\\/]/i.test(html), "No home path in public HTML");

@@ -15,6 +15,17 @@ export default defineConfig({
           "forest-chrome.jpg",
         ])
           await fs.copyFile(resolve("artifacts", name), resolve(out, name));
+        for (const name of [
+          "ATTRIBUTION.md",
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.md",
+        ])
+          await fs.copyFile(resolve(name), resolve("dist", name));
+        await fs.mkdir(resolve("dist/licenses"), { recursive: true });
+        await fs.copyFile(
+          resolve("node_modules/three/LICENSE"),
+          resolve("dist/licenses/three-LICENSE"),
+        );
       },
     },
   ],

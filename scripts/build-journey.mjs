@@ -70,6 +70,7 @@ const sourceFiles = [
   "src/water.js",
   "src/atmosphere.js",
   "src/audio.js",
+  "src/preview-export.js",
   "src/main.js",
   "src/style.css",
   "index.html",

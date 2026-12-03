@@ -9,9 +9,11 @@ import { buildWorld } from "./world.js";
 import { buildWater } from "./water.js";
 import { atmosphere } from "./atmosphere.js";
 import { RiverAudio } from "./audio.js";
+import { createPreviewExport } from "./preview-export.js";
 import "./style.css";
 
 const $ = (s) => document.querySelector(s);
+const captureMode = new URLSearchParams(location.search).has("capture");
 async function init() {
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0x879680);
@@ -173,7 +175,7 @@ async function init() {
     right = new THREE.Vector3(),
     move = new THREE.Vector3();
   function animate() {
-    requestAnimationFrame(animate);
+    if (!captureMode) requestAnimationFrame(animate);
     clock.update();
     const rawDelta = clock.getDelta(),
       dt = Math.min(rawDelta, 0.05);
@@ -221,7 +223,7 @@ async function init() {
       window.__SCENE_READY__ = true;
     }
   }
-  // Read-only diagnostics make visual/performance checks reproducible without shipping a debug HUD.
+  // Diagnostics make checks reproducible; explicit-time export is enabled only on capture pages.
   window.__ALTJA__ = {
     scene,
     camera,
@@ -243,6 +245,16 @@ async function init() {
       };
     },
   };
+  if (captureMode)
+    window.__ALTJA__.preview = createPreviewExport({
+      renderer,
+      composer,
+      camera,
+      controls,
+      world,
+      water,
+      air,
+    });
   animate();
 }
 init().catch((err) => {

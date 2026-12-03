@@ -2,9 +2,13 @@
 
 A navigable Three.js woodland stream inspired by a still photograph: mossy rocks, rough trunks, curved fern rosettes, hanging foliage, fallen timber, reflective flowing water, soft light shafts, drifting particles, and optional synthesized river sound.
 
-![Actual browser render](artifacts/forest-desktop.jpg)
+[![Watch the animated forest preview](artifacts/forest-desktop.jpg)](https://az9713.github.io/altja-forest-in-motion/preview.html)
 
-**[Read the development journey](DEVELOPMENT-JOURNEY.html)** — a dark-mode HTML explanation with equations, four interactive labs, exact prompts, source snapshots, failures, and an evidence/limitations audit. After starting the app, open **[the journey locally](http://127.0.0.1:5173/DEVELOPMENT-JOURNEY.html)**. GitHub displays HTML as source; download/open it or serve the project to read the designed page.
+**[Play the 12-second video with sound](https://az9713.github.io/altja-forest-in-motion/preview.html)** · **[Explore the live 3D scene](https://az9713.github.io/altja-forest-in-motion/)**
+
+The thumbnail is a still image linked to the video player. Opening the JPG file itself shows only that screenshot.
+
+**[Read the development journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY.html)** ([HTML source](DEVELOPMENT-JOURNEY.html)) — a dark-mode HTML explanation with equations, four interactive labs, eleven embedded source files, exact prompts, source snapshots, failures, and an evidence/limitations audit. After starting the app, open **[the journey locally](http://127.0.0.1:5173/DEVELOPMENT-JOURNEY.html)**. GitHub displays HTML as source; download/open it or serve the project to read the designed page.
 
 ## Inspiration and original image
 
@@ -35,7 +39,7 @@ npm run build
 npm run preview
 ~~~
 
-The production build contains the scene and DEVELOPMENT-JOURNEY.html. Static files use a relative base path for hosting under a repository subdirectory. GitHub Pages has not been enabled by this publication; the dist folder can be deployed to a static host.
+The production build contains the scene and DEVELOPMENT-JOURNEY.html. Static files use a relative base path for hosting under a repository subdirectory. The public site is served through GitHub Pages; the dist folder can also be deployed to another static host.
 
 ## Explore
 
@@ -83,6 +87,8 @@ npm run provenance
 ~~~
 
 The original encoder settings are recorded per map. The converter no longer depends on a local home-directory path. Exact generation cannot be reproduced from prompts alone; retaining originals is essential.
+
+[Video export details](docs/VIDEO-PREVIEW.md) explain the explicit-time WebGL frame capture, shared offline audio synthesis, and FFmpeg encoding. The video is a rendered preview, not a frame-rate benchmark.
 
 ## Repository guide
 

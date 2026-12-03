@@ -15,3 +15,5 @@
 Exact installed versions and dependency integrity hashes are pinned by
 `package-lock.json`. The original photograph and reference-derived media are
 covered separately by `ATTRIBUTION.md`.
+
+Static deployments also retain the Three.js license at licenses/three-LICENSE. FFmpeg is used as a local encoding tool and is not distributed with the application.

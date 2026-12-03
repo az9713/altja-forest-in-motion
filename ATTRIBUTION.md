@@ -18,7 +18,7 @@ Margus Opp. Nothing implies the photographer's endorsement.
 
 As a conservative policy for this reference-based project, the visual media in
 `public/assets/`, `artifacts/generated-originals/`, the visual target, and scene
-screenshots are distributed under CC BY-SA 4.0 to the extent licensing rights
+screenshots and recorded video previews are distributed under CC BY-SA 4.0 to the extent licensing rights
 are available. Retain the original photo credit, identify subsequent changes,
 and retain the applicable share-alike license. This policy does not assert that
 every AI-generated output is independently copyrightable.

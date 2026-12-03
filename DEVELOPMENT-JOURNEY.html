@@ -1026,6 +1026,7 @@ GraphQL: Could not resolve to a Repository with the name 'az9713/altja-forest-in
 
 <section id="standing"><h2><span>08</span>Where things stand — and the unknown unknowns</h2>
 <p>The repository contains the runnable scene, README, this generated HTML, editable documentation source, six native generated material files, six 2K delivery maps, exact prompts, the credited original photograph, visual target, screenshots, conversion metadata, and integrity tools. No durable personal memory was updated; the durable knowledge is in these project files. The GitHub publication requested by the user is the distribution step, not evidence that the original target has been scientifically reconstructed.</p>
+<h3>Preview follow-up — a screenshot was mistaken for a video</h3><p>The original repository thumbnail was linked to a JPEG. After the user reported that it did not play, a real 12-second, 1280 × 720, 24 fps preview was exported from the actual WebGL scene, with synthesized stereo audio. The README now links to an HTML video player, alongside the live application and this rendered document on GitHub Pages. The original JPG remains a still image.</p><p>The capture-only page evaluates 288 explicit simulation times rather than relying on background requestAnimationFrame scheduling. A shared audio factory supplies live and offline sound; FFmpeg encodes H.264/AAC with fast-start metadata. This records appearance at a controlled rate and does not establish native rendering performance. The current source appendix includes the added preview-export module. See the repository’s docs/VIDEO-PREVIEW.md for the exact export recipe.</p><p><a href="https://az9713.github.io/altja-forest-in-motion/preview.html">Play the video</a> · <a href="https://az9713.github.io/altja-forest-in-motion/">Explore the hosted 3D scene</a></p>
 <h3>Reproduce the code, preserve the art</h3>
 <pre><code>npm ci
 npm run verify
@@ -1738,44 +1739,47 @@ export function atmosphere(scene) {
   scene.add(new THREE.Points(pg, pm));
   return { time, strength };
 }
-</code></pre></details><details class="source"><summary>src/audio.js <span>50 lines</span></summary><p class="hash">SHA-256 2af25bb18002aa32c641d73e1cc3b0d42104d7eb2dbab66a9354e7abf71319ea</p><pre><code>export class RiverAudio {
+</code></pre></details><details class="source"><summary>src/audio.js <span>53 lines</span></summary><p class="hash">SHA-256 ce8a18721336ca7e04448bf5314b8601bfae44057d8732ca80ddac7eedd851de</p><pre><code>// Shared recipe for live playback and offline preview export.
+export function createRiverSource(ctx, random = Math.random) {
+  const length = ctx.sampleRate * 8;
+  const buffer = ctx.createBuffer(2, length, ctx.sampleRate);
+  for (let channel = 0; channel &lt; 2; channel++) {
+    const samples = buffer.getChannelData(channel);
+    let brown = 0;
+    for (let i = 0; i &lt; length; i++) {
+      brown = (brown + (random() * 2 - 1) * 0.02) / 1.02;
+      samples[i] = brown * 3.5 + (random() * 2 - 1) * 0.16;
+    }
+    for (let i = 0; i &lt; ctx.sampleRate; i++) {
+      const t = i / ctx.sampleRate;
+      samples[length - ctx.sampleRate + i] =
+        samples[length - ctx.sampleRate + i] * (1 - t) + samples[i] * t;
+    }
+  }
+  const source = ctx.createBufferSource();
+  source.buffer = buffer;
+  source.loop = true;
+  source.loopStart = 1;
+  source.loopEnd = 8;
+  const low = ctx.createBiquadFilter();
+  low.type = &quot;lowpass&quot;;
+  low.frequency.value = 4100;
+  const high = ctx.createBiquadFilter();
+  high.type = &quot;highpass&quot;;
+  high.frequency.value = 160;
+  const gain = ctx.createGain();
+  gain.gain.value = 0;
+  source.connect(low).connect(high).connect(gain);
+  return { source, gain };
+}
+export class RiverAudio {
   async toggle() {
     if (!this.ctx) {
-      const ctx = (this.ctx = new AudioContext());
-      const length = ctx.sampleRate * 8,
-        buffer = ctx.createBuffer(2, length, ctx.sampleRate);
-      for (let channel = 0; channel &lt; 2; channel++) {
-        const samples = buffer.getChannelData(channel);
-        let brown = 0;
-        for (let i = 0; i &lt; length; i++) {
-          brown = (brown + (Math.random() * 2 - 1) * 0.02) / 1.02;
-          samples[i] = brown * 3.5 + (Math.random() * 2 - 1) * 0.16;
-        } // Crossfade the loop boundary.
-        for (let i = 0; i &lt; ctx.sampleRate; i++) {
-          const t = i / ctx.sampleRate;
-          samples[length - ctx.sampleRate + i] =
-            samples[length - ctx.sampleRate + i] * (1 - t) + samples[i] * t;
-        }
-      }
-      const source = ctx.createBufferSource();
-      source.buffer = buffer;
-      source.loop = true;
-      source.loopStart = 1;
-      source.loopEnd = 8;
-      const low = ctx.createBiquadFilter();
-      low.type = &quot;lowpass&quot;;
-      low.frequency.value = 4100;
-      const high = ctx.createBiquadFilter();
-      high.type = &quot;highpass&quot;;
-      high.frequency.value = 160;
-      this.gain = ctx.createGain();
-      this.gain.gain.value = 0;
-      source
-        .connect(low)
-        .connect(high)
-        .connect(this.gain)
-        .connect(ctx.destination);
-      source.start();
+      this.ctx = new AudioContext();
+      const graph = createRiverSource(this.ctx);
+      this.gain = graph.gain;
+      this.gain.connect(this.ctx.destination);
+      graph.source.start();
     }
     await this.ctx.resume();
     this.on = !this.on;
@@ -1787,7 +1791,95 @@ export function atmosphere(scene) {
     return this.on;
   }
 }
-</code></pre></details><details class="source"><summary>src/main.js <span>256 lines</span></summary><p class="hash">SHA-256 a0623fab032a7da53087bf8cd64b707b92729db9827ebba87c411e10fad87b24</p><pre><code>import * as THREE from &quot;three&quot;;
+</code></pre></details><details class="source"><summary>src/preview-export.js <span>89 lines</span></summary><p class="hash">SHA-256 135c5f6b7a4b4ddbc9b30c3dbd5e8bd005ae39cca360925b5f575c4a6df21218</p><pre><code>import { createRiverSource } from &quot;./audio.js&quot;;
+
+// Available only on a temporary ?capture=1 page. Times are explicit so browser
+// background requestAnimationFrame throttling cannot slow the exported movie.
+export function createPreviewExport({
+  renderer,
+  composer,
+  camera,
+  controls,
+  world,
+  water,
+  air,
+}) {
+  return {
+    frame(seconds, duration = 12) {
+      renderer.setPixelRatio(1);
+      renderer.setSize(1280, 720, false);
+      composer.setPixelRatio(1);
+      composer.setSize(1280, 720);
+      camera.aspect = 1280 / 720;
+      camera.updateProjectionMatrix();
+      controls.enableDamping = false;
+      const u = Math.max(0, Math.min(1, seconds / duration));
+      const eased = u * u * (3 - 2 * u);
+      camera.position.set(
+        0.4 + 0.6 * eased,
+        3.56 - 0.1 * eased,
+        14.4 - 1.8 * eased,
+      );
+      controls.target.set(0, 2.4, -13);
+      controls.update();
+      world.windUniform.value = seconds;
+      water.material.uniforms.time.value = seconds;
+      air.time.value = seconds;
+      renderer.info.reset();
+      composer.render();
+      renderer.getContext().finish();
+      return renderer.domElement.toDataURL(&quot;image/jpeg&quot;, 0.94);
+    },
+    async audio(seconds = 12) {
+      const rate = 48000,
+        samples = Math.round(rate * seconds);
+      const ctx = new OfflineAudioContext(2, samples, rate);
+      const { source, gain } = createRiverSource(ctx);
+      gain.connect(ctx.destination);
+      gain.gain.setTargetAtTime(0.55, 0, 0.25);
+      gain.gain.setTargetAtTime(0, seconds - 0.5, 0.1);
+      source.start();
+      const buffer = await ctx.startRendering();
+      const bytes = new Uint8Array(44 + samples * 4);
+      const view = new DataView(bytes.buffer);
+      const text = (offset, s) =&gt; {
+        for (let i = 0; i &lt; s.length; i++) bytes[offset + i] = s.charCodeAt(i);
+      };
+      text(0, &quot;RIFF&quot;);
+      view.setUint32(4, bytes.length - 8, true);
+      text(8, &quot;WAVE&quot;);
+      text(12, &quot;fmt &quot;);
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 2, true);
+      view.setUint32(24, rate, true);
+      view.setUint32(28, rate * 4, true);
+      view.setUint16(32, 4, true);
+      view.setUint16(34, 16, true);
+      text(36, &quot;data&quot;);
+      view.setUint32(40, samples * 4, true);
+      const left = buffer.getChannelData(0),
+        right = buffer.getChannelData(1);
+      for (let i = 0; i &lt; samples; i++) {
+        view.setInt16(
+          44 + i * 4,
+          Math.round(Math.max(-1, Math.min(1, left[i])) * 32767),
+          true,
+        );
+        view.setInt16(
+          46 + i * 4,
+          Math.round(Math.max(-1, Math.min(1, right[i])) * 32767),
+          true,
+        );
+      }
+      let binary = &quot;&quot;;
+      for (let i = 0; i &lt; bytes.length; i += 32768)
+        binary += String.fromCharCode(...bytes.subarray(i, i + 32768));
+      return btoa(binary);
+    },
+  };
+}
+</code></pre></details><details class="source"><summary>src/main.js <span>268 lines</span></summary><p class="hash">SHA-256 2cc3e9ea7297b31113db58febf217059cc8fbb0636f9117cec6e4b888e020e20</p><pre><code>import * as THREE from &quot;three&quot;;
 import { OrbitControls } from &quot;three/addons/controls/OrbitControls.js&quot;;
 import { EffectComposer } from &quot;three/addons/postprocessing/EffectComposer.js&quot;;
 import { RenderPass } from &quot;three/addons/postprocessing/RenderPass.js&quot;;
@@ -1798,9 +1890,11 @@ import { buildWorld } from &quot;./world.js&quot;;
 import { buildWater } from &quot;./water.js&quot;;
 import { atmosphere } from &quot;./atmosphere.js&quot;;
 import { RiverAudio } from &quot;./audio.js&quot;;
+import { createPreviewExport } from &quot;./preview-export.js&quot;;
 import &quot;./style.css&quot;;
 
 const $ = (s) =&gt; document.querySelector(s);
+const captureMode = new URLSearchParams(location.search).has(&quot;capture&quot;);
 async function init() {
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(0x879680);
@@ -1962,7 +2056,7 @@ async function init() {
     right = new THREE.Vector3(),
     move = new THREE.Vector3();
   function animate() {
-    requestAnimationFrame(animate);
+    if (!captureMode) requestAnimationFrame(animate);
     clock.update();
     const rawDelta = clock.getDelta(),
       dt = Math.min(rawDelta, 0.05);
@@ -2010,7 +2104,7 @@ async function init() {
       window.__SCENE_READY__ = true;
     }
   }
-  // Read-only diagnostics make visual/performance checks reproducible without shipping a debug HUD.
+  // Diagnostics make checks reproducible; explicit-time export is enabled only on capture pages.
   window.__ALTJA__ = {
     scene,
     camera,
@@ -2032,6 +2126,16 @@ async function init() {
       };
     },
   };
+  if (captureMode)
+    window.__ALTJA__.preview = createPreviewExport({
+      renderer,
+      composer,
+      camera,
+      controls,
+      world,
+      water,
+      air,
+    });
   animate();
 }
 init().catch((err) =&gt; {
@@ -2470,7 +2574,7 @@ for (const [name, entry] of Object.entries(manifest.textures)) {
 console.log(
   &quot;Preserved historical metadata. Run npm run provenance after intentional asset changes.&quot;,
 );
-</code></pre></details><details class="source"><summary>vite.config.js <span>30 lines</span></summary><p class="hash">SHA-256 3a5c06dc9893a164f0268ac16872c75f0146b8e05fe8da85c9f2a5ef38191a26</p><pre><code>import { defineConfig } from &quot;vite&quot;;
+</code></pre></details><details class="source"><summary>vite.config.js <span>41 lines</span></summary><p class="hash">SHA-256 adc94a8b6adbebcb2d21b5dedd2649913326690999c41c56458b97a5d75ed38e</p><pre><code>import { defineConfig } from &quot;vite&quot;;
 import { resolve } from &quot;node:path&quot;;
 import fs from &quot;node:fs/promises&quot;;
 export default defineConfig({
@@ -2487,6 +2591,17 @@ export default defineConfig({
           &quot;forest-chrome.jpg&quot;,
         ])
           await fs.copyFile(resolve(&quot;artifacts&quot;, name), resolve(out, name));
+        for (const name of [
+          &quot;ATTRIBUTION.md&quot;,
+          &quot;LICENSE&quot;,
+          &quot;THIRD_PARTY_NOTICES.md&quot;,
+        ])
+          await fs.copyFile(resolve(name), resolve(&quot;dist&quot;, name));
+        await fs.mkdir(resolve(&quot;dist/licenses&quot;), { recursive: true });
+        await fs.copyFile(
+          resolve(&quot;node_modules/three/LICENSE&quot;),
+          resolve(&quot;dist/licenses/three-LICENSE&quot;),
+        );
       },
     },
   ],
