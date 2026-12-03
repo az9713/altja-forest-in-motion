@@ -1,0 +1,261 @@
+{
+  "method": "100 consecutive requestAnimationFrame intervals; one IAB/NVIDIA laptop configuration; includes full scene rendering; not portable benchmark",
+  "before": {
+    "animals": [
+      "roe-doe",
+      "red-fox"
+    ],
+    "camera": [
+      0.3998352333618048,
+      3.5608167094131784,
+      14.388713485283631
+    ],
+    "time": 4.253499999999998
+  },
+  "measurement": {
+    "animals": {
+      "actors": [
+        {
+          "anatomy": {
+            "components": 3,
+            "removedTriangles": 1400,
+            "sex": "adult doe adaptation"
+          },
+          "anchor": [
+            -8.4,
+            1.564413933760095,
+            2
+          ],
+          "browseWeight": 0.0011449839464381356,
+          "feet": [
+            {
+              "joint": [
+                -8.11435799341017,
+                1.628384738216638,
+                1.9821348167632216
+              ],
+              "maxSoleHeight": 0.013130667814896135,
+              "minSoleHeight": -0.004139608100899972,
+              "name": "front_hoof_L",
+              "soleOffset": 0.060157656233559065,
+              "soleSamples": 47,
+              "target": [
+                -8.114034757214913,
+                1.6325539305532504,
+                1.9822074358006
+              ],
+              "targetError": 0.004182334264759621
+            },
+            {
+              "joint": [
+                -8.149308265857234,
+                1.6426702893062837,
+                2.1381733777118557
+              ],
+              "maxSoleHeight": 0.015018351902934324,
+              "minSoleHeight": -0.0027864166587228123,
+              "name": "front_hoof_R",
+              "soleOffset": 0.06008157921536083,
+              "soleSamples": 49,
+              "target": [
+                -8.149070974369453,
+                1.6458292529421088,
+                2.138301552840256
+              ],
+              "targetError": 0.003170455387823591
+            },
+            {
+              "joint": [
+                -8.723730318608034,
+                1.6478297287185613,
+                1.8453584335430644
+              ],
+              "maxSoleHeight": 0.005948448279936125,
+              "minSoleHeight": -0.00011611327510463454,
+              "name": "hind_hoof_L",
+              "soleOffset": 0.060075710646764646,
+              "soleSamples": 49,
+              "target": [
+                -8.723719227067345,
+                1.6479525648680011,
+                1.8453635399688235
+              ],
+              "targetError": 0.00012344155486744462
+            },
+            {
+              "joint": [
+                -8.758764532881264,
+                1.6524337426551452,
+                2.0014489175909227
+              ],
+              "maxSoleHeight": 0.0055316482471583495,
+              "minSoleHeight": -0.00010312910684118216,
+              "name": "hind_hoof_R",
+              "soleOffset": 0.060078196649474114,
+              "soleSamples": 44,
+              "target": [
+                -8.75875404679479,
+                1.6525433969771304,
+                2.0014514311608917
+              ],
+              "targetError": 0.0001101832399848268
+            }
+          ],
+          "name": "roe-doe",
+          "species": "deer",
+          "triangles": 11000,
+          "yaw": 1.35
+        },
+        {
+          "anatomy": {
+            "removedTriangles": 0,
+            "sex": "unspecified adult"
+          },
+          "anchor": [
+            8.4,
+            1.0135860662399048,
+            -2
+          ],
+          "browseWeight": 0.00030405535970045157,
+          "feet": [
+            {
+              "joint": [
+                8.264931370175033,
+                1.0764409467793683,
+                -1.8803899022759412
+              ],
+              "maxSoleHeight": 0.009905661306403912,
+              "minSoleHeight": 0.0033679774276760277,
+              "name": "front_hoof_L",
+              "soleOffset": 0.022093605583943576,
+              "soleSamples": 25,
+              "target": [
+                8.264930036346202,
+                1.07645438800892,
+                -1.8803886785421968
+              ],
+              "targetError": 0.000013562568911713473
+            },
+            {
+              "joint": [
+                8.22081417370873,
+                1.0722974299959591,
+                -1.9789730663802971
+              ],
+              "maxSoleHeight": 0.008994664049597478,
+              "minSoleHeight": 0.0025215727708471913,
+              "name": "front_hoof_R",
+              "soleOffset": 0.02202753395572143,
+              "soleSamples": 21,
+              "target": [
+                8.22081242093355,
+                1.0723131762832443,
+                -1.9789721716874633
+              ],
+              "targetError": 0.00001586878254203122
+            },
+            {
+              "joint": [
+                8.652060165236602,
+                1.075920149566111,
+                -2.0536426931524434
+              ],
+              "maxSoleHeight": 0.006126267141367325,
+              "minSoleHeight": 0.000218454945845048,
+              "name": "hind_hoof_L",
+              "soleOffset": 0.022097243078242235,
+              "soleSamples": 25,
+              "target": [
+                8.652057892655012,
+                1.0759418029236765,
+                -2.0536416783567426
+              ],
+              "targetError": 0.000021795924647789593
+            },
+            {
+              "joint": [
+                8.607943223054338,
+                1.074006535764546,
+                -2.152222904508475
+              ],
+              "maxSoleHeight": 0.006053351052720313,
+              "minSoleHeight": 0.0002324866697593908,
+              "name": "hind_hoof_R",
+              "soleOffset": 0.021898342531816217,
+              "soleSamples": 30,
+              "target": [
+                8.607941008990888,
+                1.0740321348178454,
+                -2.1522207202928225
+              ],
+              "targetError": 0.000025787291536930196
+            }
+          ],
+          "name": "red-fox",
+          "species": "fox",
+          "triangles": 11000,
+          "yaw": -1.15
+        }
+      ],
+      "seasonWinter": 0.9975578033403866,
+      "thinnedInstances": 181
+    },
+    "camera": [
+      0.3998352333618048,
+      3.5608167094131784,
+      14.388713485283631
+    ],
+    "maxMs": 14.100000000002185,
+    "medianMs": 6.900000000001455,
+    "p95Ms": 7.099999999998545,
+    "panelHidden": true,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025A2) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "samples": 100,
+    "soundButton": "true",
+    "state": {
+      "calls": 174,
+      "counts": {
+        "canopySprays": 16060,
+        "fronds": 9523,
+        "rocks": 159,
+        "trees": 315
+      },
+      "flow": 1,
+      "fps": 118,
+      "paused": false,
+      "season": 30.855950777721823,
+      "seasonTarget": 36,
+      "textures": 32,
+      "time": 18.339800000000775,
+      "triangles": 4013119
+    },
+    "view": [
+      1600,
+      900
+    ]
+  },
+  "afterMove": {
+    "camera": [
+      0.38125911051386785,
+      3.560816709413179,
+      13.116249070199958
+    ],
+    "state": {
+      "calls": 166,
+      "counts": {
+        "canopySprays": 16060,
+        "fronds": 9523,
+        "rocks": 159,
+        "trees": 315
+      },
+      "flow": 1,
+      "fps": 144,
+      "paused": false,
+      "season": 35.999999999999766,
+      "seasonTarget": 36,
+      "textures": 32,
+      "time": 47.23450000000088,
+      "triangles": 3832639
+    }
+  }
+}

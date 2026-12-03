@@ -1,0 +1,63 @@
+import fs from "node:fs/promises";
+import { createHash } from "node:crypto";
+import katex from "katex";
+const read = (p) => fs.readFile(p, "utf8"),
+  escape = (s) =>
+    s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+let html = await read("docs/wildlife/journey.html"),
+  count = 0;
+html = html.replace(/<math-block>([\s\S]*?)<\/math-block>/g, (_, tex) => {
+  count++;
+  return katex.renderToString(tex.trim(), {
+    displayMode: true,
+    throwOnError: true,
+    strict: "error",
+    output: "htmlAndMathml",
+  });
+});
+const files = [
+  "src/wildlife-state.js",
+  "src/wildlife-actors.js",
+  "src/wildlife-rig.js",
+  "src/wildlife-audio.js",
+  "src/math.js",
+  "src/audio.js",
+  "src/preview-export.js",
+  "src/capture-session.js",
+  "scripts/capture-middleware.mjs",
+  "scripts/encode-wildlife.ps1",
+  "scripts/check-wildlife.mjs",
+];
+let appendix = "";
+for (const file of files) {
+  const source = await read(file);
+  appendix += `<details><summary>${escape(file)}</summary><p class="hash">SHA-256 ${createHash("sha256").update(source).digest("hex")}</p><pre><code>${escape(source)}</code></pre></details>`;
+}
+// Use a callback: replacement strings interpret dollar sequences in source.
+html = html.replace("{{SOURCE_APPENDIX}}", () => appendix);
+const ledger = JSON.parse(await read("artifacts/wildlife-quality-ledger.json"));
+html = html.replace(
+  "{{QUALITY_TABLE}}",
+  `<div class="scroll"><table><caption>Milestone evidence at document build time; full records in docs/wildlife/reviews/</caption><thead><tr><th>Milestone</th><th>Sensory</th><th>Credibility</th><th>Continuity</th><th>Artistic</th><th>Operational</th><th>Explanation</th></tr></thead><tbody>${ledger.milestones.map((m) => `<tr><td>${m.id}${m.completeCandidate ? "" : " (prototype)"}</td>${m.scores.map((x) => `<td>${x ?? "U"}</td>`).join("")}</tr>`).join("")}</tbody></table></div><p>Plateau count: ${ledger.plateauCount}. Scores are not averaged. U blocks a quality pass.</p>`,
+);
+let css = await read("node_modules/katex/dist/katex.min.css");
+css = css.replace(/,url\(fonts\/[^)]+\.(?:woff|ttf)\) format\("[^"]+"\)/g, "");
+for (const url of new Set(
+  [...css.matchAll(/url\((fonts\/[^)]+\.woff2)\)/g)].map((m) => m[1]),
+))
+  css = css.replaceAll(
+    `url(${url})`,
+    `url(data:font/woff2;base64,${(await fs.readFile("node_modules/katex/dist/" + url)).toString("base64")})`,
+  );
+css += `*{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth}body{margin:0;background:#101713;color:#e8eee5;font:17px/1.8 system-ui,sans-serif}header,main,footer{max-width:1100px;margin:auto;padding:40px 30px}header{padding-top:80px;border-bottom:1px solid #435244}h1,h2,h3{font-family:Georgia,serif;line-height:1.25;font-weight:400}h1{font-size:clamp(40px,7vw,76px);margin:15px 0}h2{font-size:34px;margin:15px 0 30px}h3{font-size:25px;margin-top:40px}p,li{color:#b8c6b8}p{max-width:84ch}strong{color:#edf2e8}a{color:#d0deaf;text-underline-offset:4px}a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid #eff3b4;outline-offset:5px}nav,.flow{display:flex;gap:18px;flex-wrap:wrap}.flow span{border:1px solid #435244;padding:10px;border-radius:7px;font-size:14px}section{padding:35px 0;border-bottom:1px solid #344538}.eyebrow{letter-spacing:2px;font-size:12px}.lead{font-size:22px}blockquote{font:26px/1.5 Georgia,serif;border-left:3px solid #c5d39b;padding-left:24px;margin-left:0}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:12px;text-align:left;border-bottom:1px solid #435244;vertical-align:top}caption{color:#a5b5a5;text-align:left;padding:12px}pre{background:#0b110d;padding:20px;overflow:auto;border:1px solid #344538;font-size:13px;line-height:1.6}code{overflow-wrap:anywhere}details{margin:15px 0;border:1px solid #344538;padding:16px}summary{cursor:pointer;color:#cfddbc}.hash{font-size:12px;overflow-wrap:anywhere}.katex-display,.scroll{overflow:auto;padding:12px 0}.katex{font-size:1.05em}.lab{background:#1c2a20;border:1px solid #4d634e;border-radius:12px;padding:24px}.lab h3{margin-top:0}label{display:grid;grid-template-columns:160px 1fr 70px;align-items:center;gap:14px;margin:15px 0}input{width:100%;accent-color:#c9d79e}svg{width:100%;max-height:210px}footer{font-size:12px;color:#a7b6a3}@media(max-width:650px){body{font-size:16px}header,main,footer{padding:25px 18px}h2{font-size:28px}label{grid-template-columns:1fr;gap:3px}table{min-width:540px}section{overflow:hidden}.katex-display{font-size:13px}nav{gap:12px}pre{padding:12px}}`;
+const output = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101713"><title>Altja wildlife — Development Journey 3</title><style>${css}</style></head><body>${html}</body></html>`;
+if (
+  (output.match(/<footer>/g) || []).length !== 1 ||
+  (output.match(/<details>/g) || []).length !== files.length ||
+  output.includes("{{SOURCE_APPENDIX}}")
+)
+  throw Error("Wildlife journey structure or source insertion is invalid");
+await fs.writeFile("public/DEVELOPMENT-JOURNEY-3.html", output);
+console.log(
+  `Wildlife journey: ${count} equations, ${files.length} embedded files, ${(Buffer.byteLength(output) / 1024).toFixed(0)} KiB.`,
+);

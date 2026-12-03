@@ -1,5 +1,7 @@
 # Altja — Four Seasons
 
+The wildlife edition re-renders all 960 frames with the shared roe-deer adaptation and red fox, fixed foot targets, continuous coat shading and filtered rustle synthesis. The scene uses the current instanced snow caps. [Development Journey 3](../public/DEVELOPMENT-JOURNEY-3.html) documents the wildlife models and exact capture controls. Use `npm run capture` and `scripts/encode-wildlife.ps1` for the current checked export path; older descriptions below retain the first seasonal-film history.
+
 [Watch the film](https://az9713.github.io/altja-forest-in-motion/seasons.html) · [Development journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-2.html)
 
 40 seconds, 1920 × 1080, 24 fps, H.264/AAC. This second film uses one

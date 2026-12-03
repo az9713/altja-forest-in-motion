@@ -1,0 +1,80 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+
+// Development only. Same-origin JSON plus a custom header rejects cross-site
+// requests. The browser cannot select arbitrary filesystem paths.
+export function captureMiddleware(root) {
+  const base = path.resolve(root, "artifacts/qa/wildlife-capture");
+  return async (req, res, next) => {
+    if (req.url?.split("?")[0] !== "/__altja_capture") return next();
+    try {
+      if (
+        req.method !== "POST" ||
+        req.headers.origin !== `http://${req.headers.host}` ||
+        req.headers["x-altja-capture"] !== "1" ||
+        !req.headers["content-type"]?.startsWith("application/json")
+      )
+        throw Error("Same-origin capture POST required");
+      let raw = "",
+        size = 0;
+      for await (const chunk of req) {
+        size += chunk.length;
+        if (size > 20 * 1024 * 1024) throw Error("Capture request too large");
+        raw += chunk.toString();
+      }
+      const data = JSON.parse(raw);
+      if (!/^[a-z0-9-]{1,48}$/.test(data.run))
+        throw Error("Invalid capture run");
+      const dir = path.resolve(base, data.run);
+      if (!dir.startsWith(base + path.sep)) throw Error("Invalid capture path");
+      await fs.mkdir(dir, { recursive: true });
+      if (data.kind === "begin") {
+        await fs.writeFile(
+          path.join(dir, "manifest.json"),
+          JSON.stringify({
+            state: "capturing",
+            run: data.run,
+            film: data.film,
+            started: new Date().toISOString(),
+          }),
+        );
+      } else if (data.kind === "frame") {
+        if (
+          !Number.isInteger(data.index) ||
+          data.index < 0 ||
+          data.index >= 2000
+        )
+          throw Error("Invalid frame index");
+        const bytes = Buffer.from(data.bytes, "base64");
+        if (bytes[0] !== 255 || bytes[1] !== 216) throw Error("JPEG required");
+        await fs.writeFile(
+          path.join(dir, `frame-${String(data.index).padStart(6, "0")}.jpg`),
+          bytes,
+        );
+        await fs.writeFile(
+          path.join(dir, "progress.json"),
+          JSON.stringify({
+            run: data.run,
+            saved: data.index + 1,
+            updated: new Date().toISOString(),
+          }),
+        );
+      } else if (data.kind === "audio") {
+        await fs.writeFile(
+          path.join(dir, "ambience.wav"),
+          Buffer.from(data.bytes, "base64"),
+        );
+      } else if (data.kind === "manifest") {
+        await fs.writeFile(
+          path.join(dir, "manifest.json"),
+          JSON.stringify(data.manifest, null, 2),
+        );
+      } else throw Error("Invalid capture kind");
+      res.writeHead(200, { "Content-Type": "application/json" });
+      res.end('{"saved":true}');
+    } catch (error) {
+      res.writeHead(400, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ error: error.message }));
+    }
+  };
+}

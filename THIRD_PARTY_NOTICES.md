@@ -17,3 +17,6 @@ Exact installed versions and dependency integrity hashes are pinned by
 covered separately by `ATTRIBUTION.md`.
 
 Static deployments also retain the Three.js license at licenses/three-LICENSE. FFmpeg is used as a local encoding tool and is not distributed with the application.
+
+- tevy Roe Deer v1 and Red Fox v1: **CC0 1.0**, original compressed native GLB models under `public/assets/wildlife/`. [Wildlife provenance](docs/wildlife/SOURCES.md) records pinned URLs, metadata, hashes, modifications and map resolutions. These assets retain CC0 status as exceptions to the reference-derived media policy.
+- Basis Universal transcoder JS/WASM: **Apache 2.0**; copied from installed Three.js examples, full license at `public/assets/basis/LICENSE`. Meshopt decoder comes through Three.js and retains its distributed MIT notice.

@@ -1,6 +1,7 @@
 import * as THREE from "three";
 import { groundY, riverCenter, riverWidth, instances, rng } from "./math.js";
 import { createRiverSource } from "./audio.js";
+import { createWildlifeAudio } from "./wildlife-audio.js";
 
 export const SEASON_DURATION = 40;
 const smooth = (x) => {
@@ -327,9 +328,11 @@ export async function seasonalAudio(seconds = SEASON_DURATION) {
   riverFilter.type = "lowpass";
   gain.connect(riverFilter).connect(ctx.destination);
   source.start();
+  const wildlifeSound = createWildlifeAudio(ctx, ctx.destination);
   for (let t = 0; t <= seconds; t += 0.125) {
     const w = seasonWeights(t);
     const fade = smooth(t / 1.2) * smooth((seconds - t) / 1.3);
+    wildlifeSound.set(t, w[3], t, { ramp: true, fade });
     gain.gain.linearRampToValueAtTime(
       (0.69 * w[0] + 0.55 * w[1] + 0.48 * w[2] + 0.3 * w[3]) * fade,
       t,

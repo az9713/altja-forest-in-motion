@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "slug": "red-fox",
+  "name": "Red Fox",
+  "category": "animals",
+  "tags": [
+    "animal",
+    "red fox",
+    "fox",
+    "wildlife",
+    "rigged",
+    "animated",
+    "predator",
+    "forest",
+    "roadside"
+  ],
+  "description": "Red fox, 0.40 m at the shoulder with a 0.7 m body and a 0.4 m bushy white-tipped tail. Orange-red coat, white chin and chest, black lower legs and black ear backs. Walk and trot play in place: move it at 1 m/s walking and 2.5 m/s trotting.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+    "x": 0.194,
+    "y": 0.606,
+    "z": 1.087
+  },
+  "parts": [],
+  "animations": [
+    {
+      "name": "idle",
+      "duration": 6.033
+    },
+    {
+      "name": "graze",
+      "duration": 5.033
+    },
+    {
+      "name": "trot",
+      "duration": 0.4
+    },
+    {
+      "name": "walk",
+      "duration": 0.667
+    }
+  ],
+  "wind": false,
+  "preview": "/models/red-fox/v1/preview.webp",
+  "files": [
+    {
+      "lod": 0,
+      "path": "/models/red-fox/v1/lod0.glb",
+      "bytes": 1475056,
+      "sha256": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+      "triangles": 11000
+    },
+    {
+      "lod": 1,
+      "path": "/models/red-fox/v1/lod1.glb",
+      "bytes": 550600,
+      "sha256": "901920897cc62ba153ffd0ba705d26f0ee0d6bca1d6f50ad7888ac8196ce5ccb",
+      "triangles": 4500
+    },
+    {
+      "lod": 2,
+      "path": "/models/red-fox/v1/lod2.glb",
+      "bytes": 204152,
+      "sha256": "2816831cdd73be58e732e03a9cc54b66696ed9b9022eee83324f6451bc34bb5a",
+      "triangles": 1000
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-10-27",
+      "changes": "First release.",
+      "preview": "/models/red-fox/v1/preview.webp",
+      "files": [
+        {
+          "lod": 0,
+          "path": "/models/red-fox/v1/lod0.glb",
+          "bytes": 1475056,
+          "sha256": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+          "triangles": 11000
+        },
+        {
+          "lod": 1,
+          "path": "/models/red-fox/v1/lod1.glb",
+          "bytes": 550600,
+          "sha256": "901920897cc62ba153ffd0ba705d26f0ee0d6bca1d6f50ad7888ac8196ce5ccb",
+          "triangles": 4500
+        },
+        {
+          "lod": 2,
+          "path": "/models/red-fox/v1/lod2.glb",
+          "bytes": 204152,
+          "sha256": "2816831cdd73be58e732e03a9cc54b66696ed9b9022eee83324f6451bc34bb5a",
+          "triangles": 1000
+        }
+      ]
+    }
+  ]
+}

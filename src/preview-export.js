@@ -1,4 +1,6 @@
 import { createRiverSource } from "./audio.js";
+import { createWildlifeAudio } from "./wildlife-audio.js";
+import { rng } from "./math.js";
 
 // Available only on a temporary ?capture=1 page. Times are explicit so browser
 // background requestAnimationFrame throttling cannot slow the exported movie.
@@ -10,9 +12,14 @@ export function createPreviewExport({
   world,
   water,
   air,
+  wildlife,
 }) {
   return {
-    frame(seconds, duration = 12, { width = 1280, height = 720 } = {}) {
+    frame(
+      seconds,
+      duration = 12,
+      { width = 1280, height = 720, position, target, season = 12 } = {},
+    ) {
       renderer.setPixelRatio(1);
       renderer.setSize(width, height, false);
       composer.setPixelRatio(1);
@@ -28,10 +35,14 @@ export function createPreviewExport({
         14.4 - 1.8 * eased,
       );
       controls.target.set(0, 2.4, -13);
+      if (position) camera.position.set(...position);
+      if (target) controls.target.set(...target);
       controls.update();
       world.windUniform.value = seconds;
       water.material.uniforms.time.value = seconds;
       air.time.value = seconds;
+      wildlife?.update(seconds, season);
+      wildlife?.setCamera(camera);
       renderer.info.reset();
       composer.render();
       renderer.getContext().finish();
@@ -41,11 +52,17 @@ export function createPreviewExport({
       const rate = 48000,
         samples = Math.round(rate * seconds);
       const ctx = new OfflineAudioContext(2, samples, rate);
-      const { source, gain } = createRiverSource(ctx);
+      const { source, gain } = createRiverSource(ctx, rng(71293));
       gain.connect(ctx.destination);
       gain.gain.setTargetAtTime(0.55, 0, 0.25);
       gain.gain.setTargetAtTime(0, seconds - 0.5, 0.1);
       source.start();
+      const wildlifeSound = createWildlifeAudio(ctx, ctx.destination);
+      for (let time = 0; time <= seconds; time += 0.125)
+        wildlifeSound.set(time, 0, time, {
+          ramp: true,
+          fade: Math.min(1, time, seconds - time),
+        });
       const buffer = await ctx.startRendering();
       const bytes = new Uint8Array(44 + samples * 4);
       const view = new DataView(bytes.buffer);

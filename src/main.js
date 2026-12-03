@@ -10,6 +10,7 @@ import { buildWater } from "./water.js";
 import { atmosphere } from "./atmosphere.js";
 import { RiverAudio } from "./audio.js";
 import { createPreviewExport } from "./preview-export.js";
+import { createWildlife } from "./wildlife.js";
 import "./style.css";
 
 const $ = (s) => document.querySelector(s);
@@ -108,6 +109,8 @@ async function init() {
     lightScale = 1,
     bloomScale = 1;
   seasons?.update(seasonTime, 0);
+  $("#load-status").textContent = "Watching for wildlife…";
+  const wildlife = await createWildlife(scene, renderer);
   const seasonVisible = (visible, restoreFocus = false) => {
     $("#season-panel").hidden = !visible;
     $("#season-toggle").ariaExpanded = String(visible);
@@ -282,6 +285,7 @@ async function init() {
       );
     }
     world.windUniform.value = t;
+    wildlife.update(t, seasonTime);
     water.material.uniforms.time.value = waterTime;
     air.time.value = t;
     move.set(0, 0, 0);
@@ -304,6 +308,8 @@ async function init() {
       camera.position.z = THREE.MathUtils.clamp(camera.position.z, -90, 30);
     }
     controls.update();
+    if (!captureMode) audio.setWildlife(t, wildlife.winter, camera, paused);
+    wildlife.setCamera(camera);
     renderer.info.reset();
     composer.render();
     frames++;
@@ -329,6 +335,7 @@ async function init() {
     composer,
     water,
     world,
+    wildlife,
     get state() {
       return {
         time: t,
@@ -353,6 +360,7 @@ async function init() {
       world,
       water,
       air,
+      wildlife,
     });
     if (new URLSearchParams(location.search).has("seasons")) {
       window.__ALTJA__.seasons = {
@@ -362,11 +370,14 @@ async function init() {
           return window.__ALTJA__.preview.frame(seconds, SEASON_DURATION, {
             width,
             height,
+            season: seconds,
           });
         },
         audio: seasonalAudio,
       };
     }
+    const { installCapture } = await import("./capture-session.js");
+    installCapture(window.__ALTJA__);
   }
   animate();
 }

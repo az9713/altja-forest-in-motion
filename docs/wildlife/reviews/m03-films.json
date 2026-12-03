@@ -1,0 +1,165 @@
+{
+  "milestone": "M03",
+  "name": "Complete local wildlife films and explanatory candidate",
+  "reviewDate": "2026-12-03",
+  "reviewer": "Independent Codex reviewer agent /root/review_m03",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "scope": "Both completed local MP4s, independently decoded frames and adjacent-frame crop measurements, frozen M03 source, contact evidence, supplied off-path views, current provenance/journey and local HTTP range serving. This review does not establish deployed playback, uninterrupted audiovisual viewing, or live-world controls/performance.",
+  "notAHumanExpertReview": true,
+  "eligibleForCompletedCandidatePlateauCount": false,
+  "plateauEligibilityReason": "Publication and complete live/delivery verification remain pending. This is the local-film milestone, not the first fully served/pushed delivery candidate.",
+  "axes": ["sensoryFidelity", "physicalEcologicalCredibility", "continuityIdentity", "artisticFitness", "operationalFitness", "explanatoryIntegrity"],
+  "localCandidateScores": ["U", 2, "U", 2, 2, 3],
+  "aggregateScores": ["U", 2, "U", 2, "U", 3],
+  "aggregateScope": "Full requested delivery; the operational component is U because live/deployed operation was not independently verified.",
+  "provisionalVisualOnlyScore": 2,
+  "provisionalVisualContinuityScore": 3,
+  "audioPerceptuallyAuditioned": false,
+  "allDimensionsFour": false,
+  "releaseReady": false,
+  "perArtifact": {
+    "summerFilm": {
+      "scores": ["U", 2, "U", 2, 2, 3],
+      "visualFidelity": 2,
+      "visualContinuity": 3,
+      "auditoryFidelity": "U",
+      "audioContinuity": "U"
+    },
+    "seasonalFilm": {
+      "scores": ["U", 2, "U", 2, 2, 3],
+      "visualFidelity": 2,
+      "visualContinuity": 3,
+      "auditoryFidelity": "U",
+      "audioContinuity": "U"
+    },
+    "liveWorld": {
+      "scores": ["U", 2, "U", 2, "U", 3],
+      "evidenceLimit": "Native off-path stills and frozen source were inspected. No independent runtime/input/frame-time study was possible in this reviewer execution."
+    }
+  },
+  "observations": {
+    "sensoryFidelity": "Native 1080p decoded summer/winter frames, an eight-time seasonal sheet and supplied M03 river-side close views were inspected. The forest retains depth and dense detail, but foliage cards, highly streaked water and faceted snow remain apparent. Both mammals still have smooth, simplified forms. The fox's close coat remains toy-like; the doe's close forelimb pose looks awkward. Added UV fibers and nearby shells do not establish convincing groomed fur. Wide-film wildlife is too small for strong material/anatomical assessment. Visual score2. AAC audio was decoded and signal-measured; natural timbre, balance and audible seams were not perceptually auditioned, so combined sensory scoreU.",
+    "physicalEcologicalCredibility": "The source record preserves regionally plausible species, native metre scale, opposite-bank stationary behavior, an antler-free adaptation and restrained synthetic rustles without asserted mammal calls. The revised stance function uses the actual terrain-cell interpolant. Independent execution of check-wildlife.mjs passed its ray/triangle comparison and native asset checks. Saved M03 sweep reports joint-target maximum0.004847225m, minimum sole clearance-0.004649326m and maximum sampled clearance0.018248244m, with deterministic seeking true. This is useful numerical evidence, not proof of whole-body/root/timber clearance, anatomical joint limits, all-vertex support or realistic balance. Lower limbs remain concealed in the films; the close doe pose reveals an unnatural-looking bend/splay. Score2.",
+    "continuityIdentity": "Both films decode fully. Eight seasonal times retain consistent landmarks and animal identities across spring, summer, autumn and winter. All960 seasonal frames were compared in fixed animal-area grayscale crops. Native loop neighborhoods and seasonal boundary neighborhoods show no exceptional discontinuity relative to the broader snow-transition changes. Frozen code drives explicit absolute time and continuous envelope/season weights; existing season tests passed. This supports visual continuity3, not C1 anatomical motion or perceptual audiovisual certification. Uninterrupted normal-speed viewing, audio seams, camera LOD threshold behavior and interrupted live transitions were not independently assessed. Combined continuityU.",
+    "artisticFitness": "The pair is now present in complete films, with readable head/torso changes when their bank positions are noticed. The original forest composition remains dominant and all four seasons are recognizable. At normal wide-film size the fox is still a tiny orange detail, while timber/root silhouettes conceal meaningful foot support and parts of the doe. More pixels did not remove the staging limitation. Snow emphasizes the constructed appearance. Functional but compromised:2. This is not an uninterrupted audience discoverability study.",
+    "operationalFitness": "Independent FFprobe/frame count and full FFmpeg decode confirm both required local files, correct durations,1080p24,H.264,yuv420p/BT.709 and stereo48kHz AAC. Local range requests return206 and1024-byte video/mp4 responses for both assets; README thumbnails point to real player pages. This supports local encoded delivery2, not actual player seeking/audio, public publication or live responsiveness. Reviewer CUA returned 'Browser is not available: iab', so no independent UI result is claimed. A source-level capture-order bug remains: starting summer after seasons retains winter world materials because preview.frame updates wildlife season but not the seasonal world. Full operational aggregateU.",
+    "explanatoryIntegrity": "The new journey connects inverse-rendering ambiguity, hierarchical skinning, quaternion clip blending, CCD support, terrain triangle interpolation, seasonal weights, derivative-filtered fur and spatial noise synthesis to source. It preserves provenance, native map resolutions, imported-versus-imagegen distinctions, failed probes, correlated-review limitations and measured contact caveats. A callback now inserts source literally rather than interpreting PowerShell dollar sequences. This is a substantial improvement to3 for the explanatory candidate. Fresh-checkout reproduction, independently operated capture order and final served source/media identity remain incomplete; no4 is justified."
+  },
+  "deliveryEvidence": {
+    "summer": {
+      "file": "public/media/forest-preview.mp4",
+      "sha256": "f08fe3c7138458b56f3fe436a2a54c123f18752f96915fc6fc936dfaa3e8e750",
+      "bytes": 13937532,
+      "durationSeconds": 12,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24/1",
+      "decodedVideoFrames": 288,
+      "audioSampleRate": 48000,
+      "audioChannels": 2,
+      "audioMeanDb": -20.8,
+      "audioPeakDb": -6.8,
+      "fullDecodeSucceeded": true,
+      "localRangeStatus": 206
+    },
+    "seasons": {
+      "file": "public/media/forest-four-seasons.mp4",
+      "sha256": "1119192b078382ee35166fab9a02652b9aad04b60245ada0b890607ba939bd12",
+      "bytes": 42242651,
+      "durationSeconds": 40,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24/1",
+      "decodedVideoFrames": 960,
+      "audioSampleRate": 48000,
+      "audioChannels": 2,
+      "audioMeanDb": -21.2,
+      "audioPeakDb": -4.1,
+      "fullDecodeSucceeded": true,
+      "localRangeStatus": 206
+    },
+    "videoColor": "limited range, BT.709 space/transfer/primaries",
+    "codecs": "H.264 video, AAC audio",
+    "signalMeasurementsAreNotPerceptualAudition": true
+  },
+  "independentTemporalEvidence": {
+    "method": "Decoded all960 seasonal video frames into two fixed native crops: deer300x220 at(100,510), fox270x220 at(1400,510); grayscale/downsample to96x72; adjacent mean absolute differences. Crops include camera/background motion and do not isolate animal skinning.",
+    "deer": {
+      "medianDifference": 0.6604456019,
+      "p95Difference": 3.2142650463,
+      "maximumDifference": 5.8794849537,
+      "maximumAtFrame": 727,
+      "seasonBoundaryNeighborhoodMaximums": [0.6634837963,0.7550636574,0.8728298611,0.8036747685,0.8865740741,0.6804108796],
+      "nativeIdleLoopNeighborhoodMaximums": [0.7309027778,0.8531539352,1.5457175926,4.25,0.51953125],
+      "nativeBrowseLoopNeighborhoodMaximums": [0.6634837963,0.8311631944,0.8990162037,0.8842592593,3.1205150463,0.51953125]
+    },
+    "fox": {
+      "medianDifference": 0.3832465278,
+      "p95Difference": 1.6490162037,
+      "maximumDifference": 3.8080150463,
+      "maximumAtFrame": 665,
+      "seasonBoundaryNeighborhoodMaximums": [0.4471932870,0.5075231481,0.5530960648,0.5491898148,0.5804398148,0.5522280093],
+      "nativeIdleLoopNeighborhoodMaximums": [0.5561342593,0.5759548611,0.5500578704,0.3893229167],
+      "nativeBrowseLoopNeighborhoodMaximums": [0.4975405093,0.5591724537,0.5789930556,2.0509259259,0.3614004630]
+    },
+    "seasonBoundaryTimesSeconds": [6,10,16,20,26,31],
+    "nativeDurationsSeconds": [6.0333333015,5.0333333015],
+    "deerPlaybackRate": 0.87,
+    "foxPlaybackRate": 0.71,
+    "doesNotCertifyPerceptualOrAudioContinuity": true
+  },
+  "checksIndependentlyRun": [
+    "FFprobe -count_frames for each complete film",
+    "Full FFmpeg decode of each complete film to null output",
+    "Native summer/winter frame extraction and eight seasonal timestamps",
+    "Complete seasonal animal-area adjacent-frame measurements",
+    "FFmpeg volumedetect for both soundtracks",
+    "node scripts/check-wildlife.mjs",
+    "node scripts/check-seasons.mjs",
+    "Local byte-range HTTP requests for both MP4s",
+    "README/player source-link inspection"
+  ],
+  "findings": [
+    {
+      "severity": "high",
+      "dimension": 5,
+      "title": "Capture order can produce a winter-world summer export",
+      "evidence": "Frozen src/capture-session.js calls preview.frame for summer; preview.frame does not update world season, only wildlife. A preceding seasons capture ends at winter. The supplied summer-then-seasons runs avoid this path, so their encoded content is not invalidated.",
+      "recommendation": "Reset world seasonal appearance to12 for every summer capture, or centralize a shared frame appearance update. Check seasons-then-summer and repeated/interrupted capture order. Keep the documented developer API and UI behavior consistent."
+    },
+    {
+      "severity": "high",
+      "dimension": 4,
+      "title": "The wide camera still conceals a meaningful support silhouette",
+      "evidence": "Decoded summer native frame and seasonal overview: tiny fox; doe head/torso visible but lower limbs behind roots/timber.",
+      "recommendation": "Find a genuine gap exposing head, torso and support points across poses and seasons. Preserve native scale and established landmarks. Use camera-path visibility checks and a fresh viewer's discoverability test."
+    },
+    {
+      "severity": "high",
+      "dimension": 1,
+      "title": "Close anatomy and fur remain visibly synthetic",
+      "evidence": "M03 doe-river.jpg and fox-river.jpg: smooth simplified coat/forms; awkward doe forelimb pose. Shell/fiber code alone does not show exceptional fur in the output.",
+      "recommendation": "Improve pose anatomy and groom/silhouette evidence, compare against species references, and inspect temporal aliasing in encoded close clips. Do not score texture size or added layers as a perceptual improvement without visible evidence."
+    },
+    {
+      "severity": "medium",
+      "dimension": 2,
+      "title": "Support correction is not anatomical or whole-body collision validation",
+      "evidence": "CCD rotates three joint ancestors without anatomical limits. The saved sweep covers selected sole points and joint errors, not body/limb clearance from nearby roots/logs.",
+      "recommendation": "Retain the actual-triangle height correction, add anatomical bend/rotation constraints and body/limb clearance checks, and remeasure all relevant sole/body geometry through pose loops."
+    },
+    {
+      "severity": "medium",
+      "dimension": 3,
+      "title": "Numerical visual continuity remains narrower than audiovisual/live continuity",
+      "recommendation": "Review uninterrupted output with perceptual audio assessment, check final blended/IK positions and velocities at clip seams, and test live season reversal and the9-metre fur LOD threshold. Preserve U where evidence is missing."
+    },
+    {
+      "severity": "medium",
+      "dimension": 6,
+      "title": "Final reproduction and publication still need independent evidence",
+      "recommendation": "Exercise a fresh checkout's export path, record source/media identity and browser input/frame-time conditions, then verify anonymously served players/assets and update the ledger. M03 must not increment a complete-delivery plateau counter."
+    }
+  ],
+  "nextMilestonePriority": "Repair capture-order correctness, complete live and publication verification, and deliver a full-scope candidate before beginning the five-refinement plateau counter. Continue targeting visible stance/readability/fur weaknesses rather than inflating scores."
+}

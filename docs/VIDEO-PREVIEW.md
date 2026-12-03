@@ -1,5 +1,7 @@
 # Recording the video preview
 
+The wildlife edition updates the complete 12-second film to **1920 × 1080**, retains its original camera path, and adds the shared native animals and quiet rustle synthesis. For the current reproducible capture controls and checked encoder, see [Wildlife journey](../public/DEVELOPMENT-JOURNEY-3.html) and `scripts/encode-wildlife.ps1`. The historical manual capture description below records the initial 720p version; it is not the current resolution. Current audio uses a fixed seed rather than Math.random, while cross-browser output is still not guaranteed bit-identical.
+
 The original forest-desktop.jpg is a still screenshot. It was never a video.
 The playable preview is public/media/forest-preview.mp4, shown by public/preview.html.
 The hosted player is https://az9713.github.io/altja-forest-in-motion/preview.html.

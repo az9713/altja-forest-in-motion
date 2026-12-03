@@ -5,12 +5,13 @@
   "main": "index.js",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
+    "capture": "vite --host 127.0.0.1 --port 5174 --strictPort --mode capture",
     "build": "npm run docs && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "check": "node scripts/check-assets.mjs",
-    "docs": "node scripts/build-journey.mjs",
+    "docs": "node scripts/build-journey.mjs && node scripts/build-wildlife-journey.mjs",
     "provenance": "node scripts/provenance.mjs",
-    "verify": "npm run docs && npm run check && node scripts/check-docs.mjs && node scripts/check-seasons.mjs",
+    "verify": "npm run docs && npm run check && node scripts/check-docs.mjs && node scripts/check-seasons.mjs && node scripts/check-wildlife.mjs",
     "format": "prettier --write src scripts docs/journey.js docs/journey.css index.html vite.config.js package.json"
   },
   "keywords": [],

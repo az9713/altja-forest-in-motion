@@ -1,0 +1,9 @@
+{
+  "method": "RGB mean absolute pixel difference at256x144,8bit; supports appearance match,not identical raw rendering",
+  "meanDifference": 0.00001808449074074074,
+  "maximumDifference": 1,
+  "paths": [
+    "artifacts/qa/wildlife-capture/m03-summer/frame-000000.jpg",
+    "artifacts/qa/wildlife-capture/m04-order-test/frame-000000.jpg"
+  ]
+}

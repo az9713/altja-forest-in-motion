@@ -1,0 +1,15 @@
+{
+  "method": "Adjacent grayscale mean absolute difference, 96x54, 8-bit values; this is supporting evidence, not perceptual certification",
+  "frames": 960,
+  "median": 0.4637345679012346,
+  "maximum": 2.3348765432098766,
+  "maximumAtFrame": 731,
+  "boundaries": {
+    "6s": 0.44560185185185186,
+    "10s": 0.46064814814814814,
+    "16s": 0.4635416666666667,
+    "20s": 0.47588734567901236,
+    "26s": 0.4903549382716049,
+    "31s": 0.39949845679012347
+  }
+}

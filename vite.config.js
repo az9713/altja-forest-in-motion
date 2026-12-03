@@ -1,9 +1,20 @@
 import { defineConfig } from "vite";
 import { resolve } from "node:path";
 import fs from "node:fs/promises";
-export default defineConfig({
+import { captureMiddleware } from "./scripts/capture-middleware.mjs";
+export default defineConfig(({ mode }) => ({
   base: "./",
   plugins: [
+    ...(mode === "capture"
+      ? [
+          {
+            name: "local-frame-capture",
+            configureServer(server) {
+              server.middlewares.use(captureMiddleware(process.cwd()));
+            },
+          },
+        ]
+      : []),
     {
       name: "copy-review-evidence",
       async closeBundle() {
@@ -21,6 +32,20 @@ export default defineConfig({
           "THIRD_PARTY_NOTICES.md",
         ])
           await fs.copyFile(resolve(name), resolve("dist", name));
+        await fs.mkdir(resolve("dist/docs/wildlife"), { recursive: true });
+        await fs.cp(
+          resolve("docs/wildlife/reviews"),
+          resolve("dist/docs/wildlife/reviews"),
+          { recursive: true },
+        );
+        await fs.copyFile(
+          resolve("docs/wildlife/SOURCES.md"),
+          resolve("dist/docs/wildlife/SOURCES.md"),
+        );
+        await fs.copyFile(
+          resolve("artifacts/wildlife-quality-ledger.json"),
+          resolve(out, "wildlife-quality-ledger.json"),
+        );
         await fs.mkdir(resolve("dist/licenses"), { recursive: true });
         await fs.copyFile(
           resolve("node_modules/three/LICENSE"),
@@ -37,4 +62,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));

@@ -1,0 +1,126 @@
+<header>
+<p class="eyebrow">ALTJA · DEVELOPMENT JOURNEY 3 · 3 DECEMBER 2026</p>
+<h1>Giving the forest inhabitants.</h1>
+<p class="lead">How native 3D wildlife joins a procedural river scene—and why a rig, a 2K texture and a smooth transition do not by themselves establish realism.</p>
+<nav><a href="./index.html">Explore</a><a href="./preview.html">Summer film</a><a href="./seasons.html">Four-season film</a><a href="./wildlife-brief-and-rubric.html">Prompt & rubric</a><a href="#models">Mathematics</a><a href="#failures">Failures</a><a href="#source">Source</a></nav>
+</header><main>
+<section><h2>1. The brief and the evidence boundary</h2>
+<blockquote>“add some wild lives to both videos.”</blockquote>
+<p>The confirmed outcome was a forest that feels inhabited, with convincing wildlife, natural movement and sound, and seasonally appropriate behavior. The user then required a fresh review agent at every milestone, continuing until all six rubric dimensions reach 4 or five substantive complete-candidate refinements produce no improvement in any dimension.</p>
+<p>This chapter extends the <a href="./DEVELOPMENT-JOURNEY.html">original journey</a> and <a href="./DEVELOPMENT-JOURNEY-2.html">seasonal journey</a>. Earlier wildlife work is reconstructed from retained source, prototype artifacts, reviews and the session handoff; later changes are documented from the current session. This is not an exhaustive raw transcript. Source excerpts below are generated from current files with hashes.</p>
+<p>The starting published source was commit <code>70047f0a4e6bf7e0122f1ef67c1ea2c63c75bff4</code>. It contained a shared navigable forest, explicit-time exporters, a 12-second film, a 40-second seasonal film, river synthesis and compact season controls. It had no wildlife. Existing materials came from imagegen; these animals come from pinned native GLB assets.</p>
+<p>The original <a href="https://commons.wikimedia.org/wiki/File:Altja_j%C3%B5gi_Lahemaal.jpg">photograph by Margus Opp, CC BY-SA 4.0</a>, and <a href="https://www.youtube.com/watch?v=NXDwvNO4_HI">YouTube workflow inspiration</a> remain credited. No soundtrack or footage from that video is used.</p>
+</section>
+<section><h2>2. What the computer actually constructs</h2>
+<p>A photograph does not determine unique depth, hidden surfaces, scale, roughness, illumination or sound. Codex makes authored choices guided by the image; it does not recover the real river's geometry or acoustic field.</p>
+<math-block>I=\mathcal{R}(G,M,L,C),\qquad\mathcal{R}^{-1}(I)\ \text{is generally non-unique}.</math-block>
+<p>Geometry G, materials M, lighting L and camera C can trade off while producing similar pixels. The project writes and revises an executable approximation. There is no runtime AI inference, image-to-video model, NeRF, Gaussian splatting, fluid solver or recovered audio.</p>
+<div class="flow"><span>Reference + brief</span><span>Geometry / native rigs</span><span>Pose + season</span><span>WebGL shading</span><span>Frames + synthetic audio</span><span>MP4 / live browser</span></div>
+<p>The shared forest retains 315 trunks, 9,523 fern fronds, 16,060 canopy sprays and 159 rocks. Local openings permanently shorten selected understory instances. Trees, rocks and timber do not move between seasons. Animals occupy upper banks at native metre scale.</p>
+</section>
+<section><h2>3. Decisions and provenance</h2>
+<p>Roe deer and red fox appear in <a href="https://www.kaitsealad.ee/sites/default/files/uploads/Lahemaa%20rahvuspark/Infomaterjalid/lahemaa_loomad_ENG.pdf">Lahemaa National Park mammal material</a>. Regional plausibility does not establish visits to this photographed reach. The Woodland Trust's <a href="https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/mammals/roe-deer/">roe-deer reference</a> supports browsing and seasonal coat differences; its <a href="https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/mammals/fox/">fox reference</a> supports a small, largely crepuscular animal investigating cover. This is artistic staging, not an ecological survey.</p>
+<p>The models are <a href="https://tevy.dev/models/roe-deer">tevy Roe Deer v1</a> and <a href="https://tevy.dev/models/red-fox">Red Fox v1</a>, declared CC0 in author and embedded metadata. Unchanged binaries and vendor metadata/hashes are retained. The deer starts at 12,400 triangles / 29 bones; the fox has 11,000 triangles / 32 bones. Each uses a 2048² color map, 1024² normal map and 512² roughness map. “2K” describes one map, not a certificate of realism.</p>
+<p>A coarser fox was rejected because of its stylization. A larger cast was deferred until this pair could be grounded and inspected. Translating walk/trot clips were not used: arbitrary translation speed would cause foot skating. Both animals instead idle, browse or sniff with fixed supports. They do not navigate, hunt, swim or generate splashes.</p>
+<p>The buck asset raised an annual antler problem. Runtime connectivity analysis welds coincident vertices to 0.1 mm, groups connected triangles, then removes two separate antler components: 1,400 triangles. The remaining 11,000-triangle animal is an antler-free, doe-like adaptation. Its anatomy was not independently calibrated to female measurements. This avoids retaining summer buck antlers across the whole year.</p>
+</section>
+<section id="models"><h2>4. The crux: animated geometry must stay supported</h2>
+<h3>4.1 Hierarchical transforms and skinning</h3>
+<p>Each bone has translation, rotation and scale. Its world transform multiplies its ancestors. Linear blend skinning combines weighted bone transforms and inverse bind transforms; vertex weights sum to one.</p>
+<math-block>W_j=W_{\mathrm{parent}(j)}T_jR_jS_j,\qquad p'=M\sum_jw_jW_jB_j^{-1}p,\quad\sum_jw_j=1.</math-block>
+<p>This is the conceptual equation; Three.js also accounts for the mesh bind matrix and inverse. Bone indices and weights come from the GLB. The geometry remains three-dimensional outside the movie camera path.</p>
+<h3>4.2 Pose blending, independent clocks</h3>
+<p>Absolute time drives the native idle and graze clips. The fox reuses lowered-head motion after jaw channels are removed. The deer plays at rate 0.87 and fox at 0.71; their behavior-envelope periods are 19.7 and 24.3 seconds.</p>
+<math-block>u_i(t)=\tfrac12-\tfrac12\cos\!\left(2\pi\frac{t+\phi_i}{P_i}\right),\qquad b_i(t,s)=A_i u_i(t)^2[1-0.35w_{\rm winter}(s)].</math-block>
+<p>Amplitudes A are 0.82 / 0.72; phases are 0 / 7.2 seconds. Translation and scale blend by weight; rotations use quaternion interpolation. A small head oscillation at 0.31 radians/second shrinks during browsing. These are authored behaviors, not an ecological AI policy.</p>
+<math-block>x=(1-b)x_{\rm idle}(rt)+bx_{\rm browse}(rt),\qquad q=\operatorname{slerp}(q_{\rm idle}(rt),q_{\rm browse}(rt),b).</math-block>
+<div class="lab"><h3>Inspect the exact behavior envelope</h3><label>Motion time <input id="motion" type="range" min="0" max="40" step=".01" value="12"><output id="motion-value"></output></label><label>Winter influence <input id="winter" type="range" min="0" max="1" step=".01" value="0"><output id="winter-value"></output></label><svg viewBox="0 0 640 165" role="img" aria-label="Deer and fox browsing weights over forty seconds"><path d="M20 145H620M20 15V145" stroke="#617467" fill="none"/><path id="deer-curve" fill="none" stroke="#dac08b" stroke-width="2.5"/><path id="fox-curve" fill="none" stroke="#bb8868" stroke-width="2.5"/><path id="cursor" stroke="#fff" stroke-dasharray="4 4"/></svg><p id="blend-values" aria-live="polite"></p><p>Gold: deer. Copper: fox. This plots the envelope, not the complete rig or sound.</p></div>
+<h3>4.3 Contact depends on rendered triangles</h3>
+<p>The analytic terrain function creates a 220 × 240-cell plane. Inside each cell the visible ground is planar, so the solver must interpolate its triangles rather than reevaluate the smooth function. An independent raycast against 60 mesh locations checks this interpolant within 2 micrometres.</p>
+<math-block>h(a,b)=\begin{cases}h_{00}+a(h_{10}-h_{00})+b(h_{01}-h_{00}),&a+b\le1,\\h_{11}+(1-a)(h_{01}-h_{11})+(1-b)(h_{10}-h_{11}),&a+b>1.\end{cases}</math-block>
+<p>Skin weights identify foot-dominated vertices; the lowest 6 mm band supplies sole samples. A root offset of −35 mm leaves leg reach on the slope. Each foot has a fixed world-space target, derived from minimum sole clearance. Three ancestor joints receive cyclic-coordinate-descent corrections: up to 24 passes, angular steps capped at 0.12 radians.</p>
+<math-block>\theta=\min[0.12,\arccos(\operatorname{clamp}(\hat a\cdot\hat b,-1,1))],\qquad\hat k=\frac{\hat a\times\hat b}{\|\hat a\times\hat b\|}.</math-block>
+<p>Vector a points from a joint to the foot; b points to its target. The world rotation axis is transformed into the parent frame before updating the local quaternion. The foot's initial world orientation is restored. This corrects a pose; it does not simulate forces, balance, muscles or anatomical joint limits. Close angles can still expose unnatural bends.</p>
+<p>M02's analytic-ground sweep found 0.758 mm worst joint error and 0.474 mm sole penetration. The M03 visible-triangle sweep instead found 4.85 mm joint error, 4.65 mm minimum sole penetration and 18.25 mm maximum sampled sole clearance. These are different measurement models. Maximum clearance spans a curved sole on a slope; it does not mean every foot floats by that amount. Neither metric alone certifies credible stance.</p>
+<h3>4.4 Season changes preserve identity</h3>
+<p>Season controls appearance; a separate motion clock controls pose. Smoothstep weights form a partition of unity. Rigs and anchors persist. Winter slightly reduces browsing and mutes warm fur. Coat growth, molting and antler development are not simulated.</p>
+<math-block>S(x)=\operatorname{clamp}(x,0,1)^2[3-2\operatorname{clamp}(x,0,1)],\quad a=S((s-6)/4),\ b=S((s-16)/4),\ c=S((s-26)/5),\quad w=(1-a,a-b,b-c,c).</math-block>
+<p>The existing critically damped live control preserves position and velocity through interrupted transitions. The 40-second movie compresses a year artistically; it is not a validated annual animal-behavior model.</p>
+<h3>4.5 Fur and the limits of material detail</h3>
+<p>PBR color, normal and roughness maps interact with forest lighting, shadows and reflected rendering. A luminance-based mask mutes warm fur in winter. This does not replace calibrated reflectance or fiber multiple scattering.</p>
+<p>UV-locked fiber variation is attenuated using derivatives, so unresolved detail does not shimmer strongly. Four short skinned shell layers sparsely offset the surface along rest normals. They appear within 9 metres, extending up to 4.8 mm on the fox and 2.8 mm on the deer. All share the original skeleton.</p>
+<math-block>f=\sin(2\pi u_f+1.3\sin(2\pi v_f)),\quad r=\exp[-2\|\operatorname{fwidth}(u_f,v_f)\|^2],\quad C'=C(1+0.13rfm).</math-block>
+<p>Mask m suppresses detail on dark features. These are fur approximations, not groomed hair curves. Smooth synthetic anatomy remains visible close up. More polygons or larger maps would not automatically correct it.</p>
+<h3>4.6 Sound from noise, filters and geometry</h3>
+<p>The river uses independent stereo leaky noise plus white noise, high-pass filtered at 160 Hz and low-pass filtered at 4100 Hz. Seasonal gain and filtering blend smoothly; the seasonal film adds quiet wind and illustrative bird-like chirps. No species-specific bird identity is claimed.</p>
+<math-block>y_n=(y_{n-1}+0.02u_n)/1.02,\quad x_n=3.5y_n+0.16v_n,\quad S_y(\omega)=\frac{b^2\sigma_u^2}{1+a^2-2a\cos\omega},\ a=1/1.02,\ b=0.02/1.02.</math-block>
+<p>Wildlife adds quiet vegetation rustle rather than animal calls. Seeded noise follows yₙ=0.72yₙ₋₁+0.28uₙ. Broad band-pass filters use 1350 Hz for deer and 1900 Hz for fox, Q=0.7. Those are design choices, not measured animal spectra. A raised-cosine overlap smooths the noise loop.</p>
+<math-block>g_i(t)=\frac{0.075[0.04+b_i(t)^2]}{1+(d_i/5)^2},\qquad p_i=\operatorname{clamp}\!\left(\frac{(X_i-C)\cdot R_C}{\max(1,d_i)},-0.9,0.9\right).</math-block>
+<p>Live sound uses camera position C and right direction R. Gain/pan follow 0.15-second exponential smoothing. Rustles mute during visual pause. Offline films use a fixed 15-metre distance approximation, bank pan, 0.125-second ramps and boundary fades. There are no propagation delays, measured HRTFs, acoustic occlusion or reverberation. No music is used. Noise seeds are retained, but browser/GPU differences still prevent a universal bit-identical reproduction claim.</p>
+</section>
+<section><h2>5. Tools, agents and the checks outside the author</h2>
+<table><thead><tr><th>Tool</th><th>What it did here</th></tr></thead><tbody>
+<tr><td>Three.js 0.187 / GLTFLoader</td><td>Native skinning, animation mixing, KTX2/Meshopt decoding, shadows, reflection and WebGL rendering.</td></tr>
+<tr><td>Web Audio</td><td>Local live synthesis and OfflineAudioContext WAV generation; no audio service.</td></tr>
+<tr><td>Vite capture mode</td><td>Same-origin local POST endpoint writes explicit-time frames, WAV and run manifest beneath artifacts/qa/wildlife-capture/.</td></tr>
+<tr><td>CUA browser controls</td><td>Observed native browser views, controls, explicit captures and diagnostics.</td></tr>
+<tr><td>FFmpeg / FFprobe 7.1.1</td><td>MP4 encoding, native frame extraction, duration/stream checks and signal analysis.</td></tr>
+<tr><td>Node.js checks</td><td>Vendor hashes, semantic map dimensions, rig structure, behavior continuity and independent terrain intersection.</td></tr>
+<tr><td>Fresh review agents</td><td>M00 baseline, M01 single-animal probe, M02 shared prototype, then complete-film and delivery reviews. Separate executions use the same model family; they do not constitute independent expert or blinded human validation.</td></tr>
+</tbody></table>
+<p>The <a href="./wildlife-brief-and-rubric.html#rubric">rubric</a> measures sensory fidelity, physical/ecological credibility, continuity/identity, artistic fitness, operational fitness and explanatory integrity. Scores are ordinal. U means unassessed. Each film and the live world require their own applicable evidence; no average can conceal a failed feature.</p>
+<p>The plateau counter begins with complete candidates. Prototype gaps cannot manufacture a stopping condition. Each counted iteration needs a substantive attempted improvement and a new reviewer. Any improved best dimension resets it. Plateau is an exit condition, not certification of exceptional quality.</p>
+{{QUALITY_TABLE}}
+</section>
+<section id="failures"><h2>6. What went wrong, and the fixes</h2><ol>
+<li><strong>Wildlife was present but concealed.</strong> Initial placements vanished behind shrubs, ferns and a trunk. A water-edge placement broke support on the steep bank. Upper-bank anchors and permanent understory thinning improved readability, but the unchanged camera and timber still hide lower limbs.</li>
+<li><strong>A five-second probe missed the idle loop.</strong> The idle clip lasts approximately 6.033 seconds before rate adjustment. M02's 18 seconds span over two idle cycles per animal. Independently decoded clip endpoints match in translation and within 5.97×10⁻⁸ radians in normalized rotation, supporting C0 pose continuity. This does not prove matching velocities or uninterrupted audiovisual smoothness.</li>
+<li><strong>Joint height did not establish contact.</strong> A joint sits above its sole. Skinned sole samples exposed about 23 mm penetration. Root settling and 24 CCD passes reduced it. A reviewer then identified the analytic-height/visible-triangle distinction; the next correction changed the measurement model rather than claiming a false submillimetre result.</li>
+<li><strong>A diagnostic mixed summer animals with winter ground.</strong> The preview frame's season argument updates wildlife, not world materials. Correct views first call seasons.frame at the same coordinate before setting a custom camera. Earlier mismatched views remain prototype records.</li>
+<li><strong>High-resolution maps still looked synthetic.</strong> The fox close view read as smooth and toy-like. Fiber variation and nearby shells add limited detail. They do not solve all anatomy or material defects. “Texture dimensions specify an input; they do not measure the final experience.”</li>
+<li><strong>Hot reload can invalidate a render.</strong> Candidate source stays frozen while capture runs. A manifest and exact frame count distinguish a completed sequence from a partial folder. A monitoring timeout is not evidence that a process died.</li>
+<li><strong>Two patches failed before mutation.</strong> The tool returned <code>apply_patch verification failed: invalid patch: multiple operations target</code> when one patch listed the same file twice. Consolidating each file's edits fixed it. Aborted dispatches were retried after checking whether they executed.</li>
+<li><strong>A check confused file order with material identity.</strong> <code>AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal</code> arose because the normal image preceded the color image in the GLB. The corrected test follows texture references, then asserts color2048/normal1024/roughness512.</li>
+<li><strong>Persistent tool state expired.</strong> <code>Kernel state was reset after inactivity. This code was not executed.</code> required reinitializing imports and handles. Persisted files outrank a remembered variable. A separate reviewer also found that skipping an unnecessary PowerShell profile reduced command startup delay.</li>
+</ol>
+<p><strong>Two later verification findings:</strong> literal source insertion used a JavaScript replacement string, so a PowerShell dollar/apostrophe sequence inserted the document suffix into its own appendix. Browser inspection caught the duplicate footer; a replacement callback and structural assertions fixed it. The M03 reviewer also found that summer exported after a completed seasonal run retained winter world materials. The capture controller now resets the entire world to summer before its first frame. A winter-first 24-frame test confirms the reset. A pending manifest now marks incomplete captures, preventing a stale completed manifest from certifying a restarted, partial run.</p>
+<p>The first-probe brief proposed 20 minutes. Placement and contact investigation exceeded that target; it was a missed time-box. No new paid generation, API credits or external rendering service was used. Model-token and wall-clock usage remain real costs. An exact monetary total is unavailable and is not invented.</p>
+</section>
+<section><h2>7. Reproduction and verification</h2>
+<p>Use Node.js 22.12+, a WebGL 2 browser with hardware acceleration, and FFmpeg/FFprobe in PATH. Source, original models and decoders are bundled; no vendor account is needed to build the checkout.</p>
+<pre><code>npm ci
+npm run verify
+npm run capture</code></pre>
+<p>Open <code>http://127.0.0.1:5174/?capture=1&amp;seasons=1</code>. Temporary export controls appear only on capture pages. Choose Render summer or Render four seasons. Frame n uses time n/24. Background timing changes capture wall time, not simulation time. The local middleware requires same-origin JSON with a custom header, validates names/indices and writes only below its fixed capture directory. It is absent from ordinary development and production hosting.</p>
+<pre><code>// Developer API after window.__SCENE_READY__:
+await window.__ALTJA__.capture.start({
+  run: 'my-summer', film: 'summer', width: 1920, height: 1080
+});
+await window.__ALTJA__.capture.start({
+  run: 'my-seasons', film: 'seasons', width: 1920, height: 1080
+});
+// In PowerShell after each run completes:
+pwsh -File scripts/encode-wildlife.ps1 -Run my-summer -Film summer
+pwsh -File scripts/encode-wildlife.ps1 -Run my-seasons -Film seasons
+npm run build</code></pre>
+<p>Summer requires 288 frames and seasons 960. The encoder checks the manifest and every frame before running FFmpeg. Full-range JPEG converts to limited-range BT.709; delivery uses H.264/yuv420p, stereo48kHz AAC and fast-start MP4. Seasonal titles are an overlay. There are no scene cuts.</p>
+<p>Use a new run name for each candidate: capturing over an existing run overwrites numbered files. Preserve its manifest and media hashes. GPU floating-point output, browser audio implementation and encoder metadata can differ across machines. Seeded construction is not a promise of bit-identical rendered files.</p>
+<p>Numerical tests establish bounded sampled errors. Native-resolution images establish what was drawn. Runtime browser checks establish controls and delivery. These are distinct evidence classes; none replaces the others or human perceptual assessment.</p>
+<p>A live 100-frame requestAnimationFrame probe on the NVIDIA GeForce RTX 3050 laptop configuration, at a 1600×900 render buffer near winter, measured median 6.9 ms, p95 7.1 ms and maximum 14.1 ms. This is one configuration and short sample, not a portable performance guarantee. Season selection retained the camera; a 400 ms W input moved it approximately 1.27 metres. Sound initialized, hide/restore worked, the season panel dismissed after selection, and a 390×844 viewport showed the compact controls. Physical-phone performance remains unverified.</p>
+</section>
+<section><h2>8. Where things stand—and unknown unknowns</h2>
+<p id="candidate-state">The wildlife implementation and complete-film candidate are under evaluation. Final scores, publication checks and remaining defects belong in the quality ledger and review records. This chapter does not claim that every dimension reached 4.</p>
+<p><strong>Perceptual scale:</strong> screen-space size can matter more than polygon count. Head, torso and planted limbs should be readable together; a tiny correct rig can evade meaningful inspection. Recorded and off-path viewpoints expose different failures.</p>
+<p><strong>Temporal aliasing:</strong> fine fur, leaf masks and highlights may look rich in stills but crawl in motion. Derivative filtering and compression-aware review matter. An MP4 may lose detail present in raw frames.</p>
+<p><strong>Physical coupling:</strong> an animal implies contact shadows, vegetation response, support and audible perspective. This version approximates these relationships; it lacks full colliders/navigation, force-based animation, anatomical joint-limit guarantees and acoustic occlusion.</p>
+<p><strong>Ecological time:</strong> smooth color changes do not establish validated phenology. This short shot cannot prove migration, breeding, molting or weather realism. Sound must not suggest species or behaviors absent from evidence.</p>
+<p><strong>Distribution:</strong> video cadence differs from live frame time. Physical phones, Safari, Firefox, hearing conditions and a broad GPU matrix need explicit testing before broad compatibility claims. The season menu remains closed until requested, so scenery is not permanently covered.</p>
+<p><strong>Correlated judges:</strong> model agents reviewing model output are useful but share failure modes. A stronger study would use blinded A/B comparisons, field-reference clips, multiple humans and inter-rater agreement. Counts and scorecards are easy to optimize while leaving the experience synthetic.</p>
+<p>No memory files were modified. Durable state lives in source, README, provenance, milestone artifacts and the quality ledger. Failed findings remain in the review history.</p>
+</section>
+<section id="source"><h2>9. Auditable source</h2><p>Generated from the checkout with SHA-256 for each excerpt. Asset binaries and earlier milestone snapshots remain in the repository.</p>{{SOURCE_APPENDIX}}</section>
+</main><footer>Original photo Margus Opp / CC BY-SA 4.0 · Native wildlife tevy / CC0 · Code and original explanation ISC</footer>
+<script>
+const motion=document.querySelector('#motion'),winter=document.querySelector('#winter');
+function draw(){const t=+motion.value,w=+winter.value;document.querySelector('#motion-value').textContent=t.toFixed(2)+' s';document.querySelector('#winter-value').textContent=w.toFixed(2);let values=[];for(const [id,A,P,phase]of [['deer',.82,19.7,0],['fox',.72,24.3,7.2]]){const B=s=>A*(.5-.5*Math.cos(2*Math.PI*(s+phase)/P))**2*(1-.35*w);let d='';for(let i=0;i<=400;i++)d+=(i?'L':'M')+(20+600*i/400).toFixed(2)+' '+(145-130*B(i/10)).toFixed(2);document.querySelector('#'+id+'-curve').setAttribute('d',d);values.push(id+': '+B(t).toFixed(3))}document.querySelector('#cursor').setAttribute('d','M'+(20+15*t)+' 15V145');document.querySelector('#blend-values').textContent=values.join(' · ')}motion.addEventListener('input',draw);winter.addEventListener('input',draw);draw();
+</script>

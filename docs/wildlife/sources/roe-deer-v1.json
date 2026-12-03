@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "slug": "roe-deer",
+  "name": "Roe Deer",
+  "category": "animals",
+  "tags": [
+    "animal",
+    "roe deer",
+    "deer",
+    "buck",
+    "wildlife",
+    "rigged",
+    "animated",
+    "antlers",
+    "forest",
+    "roadside"
+  ],
+  "description": "Roe deer buck, 0.75 m at the shoulder and 1.2 m long, with short three-tined antlers. Red-brown summer coat, pale rump patch, black nose, white chin and large ears. Walk and trot play in place: move it at 1.2 m/s walking and 3 m/s trotting.",
+  "license": "CC0-1.0",
+  "version": 1,
+  "changes": "First release.",
+  "created": "2026-10-27",
+  "updated": "2026-10-27",
+  "units": "meters",
+  "up": "+Y",
+  "forward": "+Z",
+  "dimensions": {
+    "x": 0.294,
+    "y": 1.239,
+    "z": 1.159
+  },
+  "parts": [],
+  "animations": [
+    {
+      "name": "idle",
+      "duration": 6.033
+    },
+    {
+      "name": "graze",
+      "duration": 5.033
+    },
+    {
+      "name": "trot",
+      "duration": 0.533
+    },
+    {
+      "name": "walk",
+      "duration": 0.867
+    }
+  ],
+  "wind": false,
+  "preview": "/models/roe-deer/v1/preview.webp",
+  "files": [
+    {
+      "lod": 0,
+      "path": "/models/roe-deer/v1/lod0.glb",
+      "bytes": 1215616,
+      "sha256": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+      "triangles": 12400
+    },
+    {
+      "lod": 1,
+      "path": "/models/roe-deer/v1/lod1.glb",
+      "bytes": 465916,
+      "sha256": "2761025c7be21b96af5b21493c3f8765c8219938c5ba50a7cff7cf65daecdce4",
+      "triangles": 4500
+    },
+    {
+      "lod": 2,
+      "path": "/models/roe-deer/v1/lod2.glb",
+      "bytes": 175340,
+      "sha256": "46dbe5fb4bb305f337328902511d1b716852c4e37f53149fa2fa04747586f7a9",
+      "triangles": 900
+    }
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "date": "2026-10-27",
+      "changes": "First release.",
+      "preview": "/models/roe-deer/v1/preview.webp",
+      "files": [
+        {
+          "lod": 0,
+          "path": "/models/roe-deer/v1/lod0.glb",
+          "bytes": 1215616,
+          "sha256": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+          "triangles": 12400
+        },
+        {
+          "lod": 1,
+          "path": "/models/roe-deer/v1/lod1.glb",
+          "bytes": 465916,
+          "sha256": "2761025c7be21b96af5b21493c3f8765c8219938c5ba50a7cff7cf65daecdce4",
+          "triangles": 4500
+        },
+        {
+          "lod": 2,
+          "path": "/models/roe-deer/v1/lod2.glb",
+          "bytes": 175340,
+          "sha256": "46dbe5fb4bb305f337328902511d1b716852c4e37f53149fa2fa04747586f7a9",
+          "triangles": 900
+        }
+      ]
+    }
+  ]
+}

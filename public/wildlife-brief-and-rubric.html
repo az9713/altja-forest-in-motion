@@ -1,0 +1,1396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101713" />
+    <meta
+      name="description"
+      content="The proposed Altja wildlife production prompt and its six-dimensional quality rubric, in two accessible tabs."
+    />
+    <title>Altja — Wildlife prompt & quality rubric</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #101713;
+        --paper: #16201a;
+        --raised: #1c2921;
+        --ink: #e9eee5;
+        --muted: #afbdaf;
+        --quiet: #819384;
+        --line: #324438;
+        --accent: #c8dca8;
+        --gold: #d8c395;
+        --radius: 12px;
+        font-family:
+          Segoe UI,
+          system-ui,
+          sans-serif;
+        font-size: 16px;
+        line-height: 1.75;
+        background: var(--bg);
+        color: var(--ink);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background:
+          radial-gradient(ellipse at 90% 0, #263c2960, transparent 650px),
+          var(--bg);
+      }
+      a {
+        color: var(--accent);
+        text-underline-offset: 4px;
+      }
+      a:hover {
+        color: #eef6de;
+      }
+      button {
+        font: inherit;
+        color: inherit;
+        cursor: pointer;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 5px;
+      }
+      button {
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        background: var(--raised);
+        padding: 9px 16px;
+        font-size: 13px;
+      }
+      button:hover {
+        border-color: #78926a;
+      }
+      p {
+        margin: 0 0 18px;
+        color: var(--muted);
+      }
+      strong {
+        color: var(--ink);
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: Georgia, serif;
+        font-weight: 400;
+        line-height: 1.25;
+        color: var(--ink);
+      }
+      h1 {
+        font-size: clamp(35px, 6vw, 65px);
+        letter-spacing: -1.5px;
+        margin: 14px 0 20px;
+      }
+      h2 {
+        font-size: clamp(28px, 4vw, 36px);
+        margin: 0 0 22px;
+      }
+      h3 {
+        font-size: 25px;
+        margin: 43px 0 18px;
+      }
+      h4 {
+        font-size: 21px;
+        margin: 24px 0 15px;
+      }
+      ol,
+      ul {
+        padding-left: 25px;
+        color: var(--muted);
+      }
+      li {
+        padding-left: 5px;
+        margin-bottom: 12px;
+      }
+      blockquote {
+        margin: 0 0 24px;
+        border-left: 2px solid var(--accent);
+        padding: 10px 0 10px 22px;
+      }
+      blockquote p {
+        margin: 0;
+        color: var(--ink);
+      }
+      code,
+      .math {
+        font-family: Consolas, ui-monospace, monospace;
+        font-size: 0.9em;
+      }
+      code {
+        color: #d3dfc1;
+      }
+      .math {
+        display: block;
+        padding: 20px 24px;
+        background: #0f1812;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        font-size: 15px;
+        line-height: 1.9;
+        margin: 22px 0;
+        color: #dbe6cc;
+      }
+      .shell {
+        width: min(1120px, 100%);
+        margin: auto;
+        padding: 0 32px;
+      }
+      .masthead {
+        padding-top: 55px;
+        padding-bottom: 31px;
+      }
+      .topline {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        color: var(--quiet);
+        font-size: 11px;
+        letter-spacing: 1.8px;
+        text-transform: uppercase;
+      }
+      .brand {
+        color: var(--accent);
+      }
+      .lede {
+        font-size: 17px;
+        max-width: 760px;
+      }
+      .meta {
+        display: flex;
+        gap: 9px;
+        flex-wrap: wrap;
+        margin-top: 22px;
+      }
+      .pill {
+        font-size: 11px;
+        color: #c1cfbd;
+        background: #223026;
+        border: 1px solid var(--line);
+        padding: 4px 10px;
+        border-radius: 999px;
+        letter-spacing: 0.3px;
+      }
+      .tab-bar {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        background: #101713f2;
+        backdrop-filter: blur(14px);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+      .tabs {
+        display: flex;
+        gap: 5px;
+        padding: 10px 0;
+      }
+      .tab {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-height: 48px;
+        padding: 10px 24px;
+        border: 1px solid transparent;
+        background: none;
+        border-radius: 7px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+      .tab .number {
+        font:
+          12px Consolas,
+          monospace;
+        color: var(--quiet);
+      }
+      .tab[aria-selected="true"] {
+        color: var(--ink);
+        background: var(--raised);
+        border-color: #4c6350;
+      }
+      .tab[aria-selected="true"] .number {
+        color: var(--accent);
+      }
+      .panel {
+        padding-top: 40px;
+        padding-bottom: 64px;
+      }
+      .panel[hidden] {
+        display: none;
+      }
+      .kicker {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin-bottom: 12px;
+      }
+      .intro {
+        max-width: 850px;
+      }
+      .card {
+        padding: 28px 30px;
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        margin: 27px 0;
+      }
+      .card.highlight {
+        border-color: #627950;
+        background: linear-gradient(130deg, #203023, #18221b);
+      }
+      .card > :last-child {
+        margin-bottom: 0;
+      }
+      .card h3:first-child {
+        margin-top: 0;
+      }
+      .card-label {
+        font-size: 11px;
+        color: var(--accent);
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        margin-bottom: 14px;
+      }
+      .prompt-list {
+        font-size: 16px;
+      }
+      .prompt-list li {
+        padding: 4px 0 7px 7px;
+      }
+      .support {
+        margin-top: 24px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+      }
+      .support p {
+        margin-bottom: 12px;
+      }
+      .tools {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        flex-wrap: wrap;
+        margin: 22px 0 0;
+      }
+      .status {
+        font-size: 12px;
+        color: var(--accent);
+      }
+      details {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        margin-top: 16px;
+        background: #131d16;
+      }
+      summary {
+        padding: 19px 24px;
+        cursor: pointer;
+        color: var(--ink);
+        font-size: 16px;
+      }
+      details[open] summary {
+        border-bottom: 1px solid var(--line);
+      }
+      .details-content {
+        padding: 0 25px 20px;
+      }
+      .details-content h3 {
+        margin-top: 25px;
+      }
+      .table-wrap {
+        overflow-x: auto;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        margin: 24px 0 30px;
+        scrollbar-color: #53694f #142018;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+        line-height: 1.65;
+        min-width: 640px;
+      }
+      th {
+        text-align: left;
+        color: var(--accent);
+        font-weight: 500;
+        font-size: 11px;
+        letter-spacing: 0.7px;
+        text-transform: uppercase;
+        background: #1c2920;
+      }
+      td,
+      th {
+        padding: 18px 20px;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+      tr:last-child td {
+        border-bottom: 0;
+      }
+      tbody tr:nth-child(even) {
+        background: #17211a;
+      }
+      td:first-child {
+        color: var(--ink);
+      }
+      .rubric-table td:first-child {
+        width: 23%;
+      }
+      .rubric-table td:nth-child(2) {
+        width: 45%;
+      }
+      .compact-table {
+        min-width: 450px;
+      }
+      .compact-table td,
+      .compact-table th {
+        padding: 13px 18px;
+      }
+      .note {
+        padding: 19px 23px;
+        border-left: 2px solid var(--gold);
+        background: #29271d55;
+        border-radius: 0 7px 7px 0;
+        margin: 27px 0;
+      }
+      .note p {
+        color: #d1ccb9;
+        margin-bottom: 0;
+      }
+      .chain {
+        font:
+          18px/1.85 Georgia,
+          serif;
+        color: var(--accent);
+        padding: 22px 25px;
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+      }
+      .minor {
+        font-size: 13px;
+        color: var(--quiet);
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 27px 0 40px;
+        font-size: 12px;
+        color: var(--quiet);
+      }
+      footer .shell {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .skip {
+        position: fixed;
+        left: 15px;
+        top: -70px;
+        z-index: 20;
+        background: var(--raised);
+        padding: 10px 18px;
+      }
+      .skip:focus {
+        top: 12px;
+      }
+      noscript p {
+        padding: 20px;
+        background: var(--raised);
+      }
+      @media (max-width: 700px) {
+        .shell {
+          padding: 0 19px;
+        }
+        .masthead {
+          padding-top: 30px;
+        }
+        .topline {
+          align-items: flex-start;
+          font-size: 10px;
+        }
+        .topline time {
+          letter-spacing: 0.5px;
+        }
+        .lede {
+          font-size: 15px;
+        }
+        h1 {
+          letter-spacing: -0.7px;
+        }
+        .tab {
+          flex: 1;
+          justify-content: center;
+          padding: 9px 12px;
+          font-size: 14px;
+          gap: 9px;
+        }
+        .card {
+          padding: 22px 20px;
+        }
+        .panel {
+          padding-top: 30px;
+        }
+        .details-content {
+          padding: 0 18px 18px;
+        }
+        summary {
+          padding: 17px 18px;
+        }
+        .math {
+          padding: 17px;
+          font-size: 13px;
+        }
+        table {
+          font-size: 13px;
+        }
+        .chain {
+          font-size: 16px;
+        }
+        .rubric-table {
+          min-width: 760px;
+        }
+      }
+      @media print {
+        :root {
+          color-scheme: light;
+          --bg: #fff;
+          --paper: #fff;
+          --raised: #f2f4ef;
+          --ink: #111;
+          --muted: #333;
+          --quiet: #555;
+          --line: #ccc;
+          --accent: #294a27;
+          --gold: #544522;
+          font-size: 11pt;
+        }
+        body {
+          background: #fff;
+        }
+        .shell {
+          width: 100%;
+          padding: 0;
+        }
+        .masthead {
+          padding-top: 0;
+        }
+        .tab-bar,
+        .tools,
+        .skip {
+          display: none;
+        }
+        .panel,
+        .panel[hidden] {
+          display: block !important;
+          padding: 20px 0;
+        }
+        .panel + .panel {
+          break-before: page;
+        }
+        .card,
+        .card.highlight,
+        .math,
+        .note,
+        .chain {
+          background: #fff;
+          box-shadow: none;
+        }
+        .table-wrap {
+          overflow: visible;
+        }
+        table,
+        .rubric-table,
+        .compact-table {
+          min-width: 0;
+          font-size: 9pt;
+        }
+        td,
+        th {
+          padding: 8px;
+        }
+        tr {
+          break-inside: avoid;
+        }
+        h2,
+        h3,
+        h4 {
+          break-after: avoid;
+        }
+        a {
+          color: #234923;
+        }
+        details:not([open]) {
+          display: none;
+        }
+        .topline {
+          color: #333;
+        }
+        footer {
+          padding-bottom: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="shell masthead">
+      <div class="topline">
+        <span class="brand">Altja / Forest in motion</span
+        ><time datetime="2026-12-03">3 December 2026</time>
+      </div>
+      <h1>A forest that feels inhabited.</h1>
+      <p class="lede">
+        The proposed wildlife production prompt and the criteria for judging its
+        output. One shared brief, with an explicit standard for deciding when
+        the work is ready.
+      </p>
+      <div class="meta">
+        <span class="pill">Two films + the shared 3D world</span
+        ><span class="pill">Confirmed goal</span
+        ><span class="pill">Six quality dimensions</span>
+      </div>
+    </header>
+    <nav class="tab-bar" aria-label="Document sections">
+      <div class="shell">
+        <div
+          class="tabs"
+          id="document-tabs"
+          role="tablist"
+          aria-label="Wildlife brief and quality rubric"
+        >
+          <button
+            class="tab"
+            id="tab-prompt"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-prompt"
+            tabindex="0"
+          >
+            <span class="number" aria-hidden="true">01</span>Prompt
+          </button>
+          <button
+            class="tab"
+            id="tab-rubric"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-rubric"
+            tabindex="-1"
+          >
+            <span class="number" aria-hidden="true">02</span>Quality rubric
+          </button>
+        </div>
+      </div>
+    </nav>
+    <main id="content" class="shell">
+      <noscript
+        ><p>
+          JavaScript is disabled. Both sections are shown below. The document
+          remains readable.
+        </p></noscript
+      >
+      <section
+        class="panel"
+        id="panel-prompt"
+        role="tabpanel"
+        aria-labelledby="tab-prompt"
+        tabindex="0"
+      >
+        <div class="intro">
+          <p class="kicker">The production brief</p>
+          <h2>Wildlife in the same living forest.</h2>
+          <p>
+            <strong>Original:</strong> “add some wild lives to both videos.”
+          </p>
+          <p>
+            <strong>Confirmed goal:</strong> Make both films feel like the same
+            living forest, with convincing wildlife, natural movement and sound,
+            and seasonally appropriate behavior.
+          </p>
+          <p>
+            <strong>Already exists:</strong> The shared Three.js forest,
+            continuous seasonal transitions, both video exporters, procedural
+            sound, verification scripts, and README video players.
+          </p>
+        </div>
+        <article class="card highlight">
+          <div class="card-label">Combined — recommended</div>
+          <div id="recommended-prompt">
+            <p>
+              <strong
+                >Add a small, convincing wildlife cast to both Altja
+                films.</strong
+              >
+            </p>
+            <ol class="prompt-list">
+              <li>
+                Inspect the existing scene and exporters. Verify locally
+                plausible species and seasonal behavior against primary
+                natural-history sources; record asset provenance.
+              </li>
+              <li>
+                Choose a few animals whose actions suit this river setting.
+                Prioritize believable encounters, anatomy, scale, and movement.
+              </li>
+              <li>
+                Build one shared wildlife system with continuous animation,
+                grounded movement, correct occlusion, and appropriate shadows or
+                water interactions. Preserve the forest geometry, camera paths,
+                and smooth seasonal transitions.
+              </li>
+              <li>
+                Integrate restrained spatial sound and seasonal activity. Keep
+                behavior coherent when seasons change, including during
+                interrupted transitions.
+              </li>
+              <li>
+                Check trajectories, ground contact, intersections, continuity,
+                and rendering cost automatically. Have a separate visual-review
+                subagent identify anatomical defects, sliding, floating,
+                repetition, and distracting behavior; fix its findings.
+              </li>
+              <li>
+                Render both complete films, update their README players,
+                document the mathematics and programming, and commit and push
+                the verified results.
+              </li>
+            </ol>
+            <p>
+              <strong>User's execution instruction:</strong> Run this prompt.
+              At every milestone, spin up a new agent to verify the output
+              against the rubric. Stop only when every dimension scores
+              <strong>4</strong>, or when no dimension improves in
+              <strong>five successive refinement iterations</strong>.
+            </p>
+          </div>
+          <div class="tools">
+            <button id="copy-prompt" type="button">
+              Copy recommended prompt</button
+            ><span
+              class="status"
+              id="copy-status"
+              role="status"
+              aria-live="polite"
+            ></span>
+          </div>
+          <div class="support">
+            <p>
+              <strong>Precedent:</strong> This project already transformed one
+              shared forest continuously across four seasons.
+              <a
+                href="https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-2.html"
+                >Development journey</a
+              >.
+            </p>
+            <p>
+              <strong>First probe:</strong> Spend at most 20 minutes producing a
+              five-second encounter with one animal in the existing scene. Check
+              silhouette, contact, motion, occlusion, and rendering cost before
+              expanding the cast.
+            </p>
+            <p>
+              <strong>Missing:</strong> Sourced wildlife references and suitable
+              models, rigs, or procedural constructions. No additional
+              installation is justified yet.
+            </p>
+            <p>
+              <strong>Judge:</strong> Automated geometric and continuity checks,
+              FFprobe delivery checks, and a separate visual reviewer. The
+              reviewer is weaker than an external expert because it uses the
+              same model family.
+            </p>
+          </div>
+        </article>
+        <h3>Alternative ambition axes</h3>
+        <p>
+          The other three prompt formulations are retained below. The combined
+          prompt above is the recommendation.
+        </p>
+        <details>
+          <summary>Altitude — make the forest behave as a living place</summary>
+          <div class="details-content">
+            <ol>
+              <li>
+                Identify a few observable cues that would make viewers believe
+                animals inhabit this forest: purposeful movement, pauses,
+                environmental interaction, and seasonal changes.
+              </li>
+              <li>
+                Implement those cues as a reusable wildlife layer shared by both
+                films and the explorable world.
+              </li>
+              <li>
+                Compare identical camera views before and after the addition.
+                Retain behaviors that improve believability without overwhelming
+                the setting.
+              </li>
+              <li>
+                Publish both updated films and document how the wildlife system
+                works.
+              </li>
+            </ol>
+            <div class="support">
+              <p>
+                <strong>Why:</strong> Moves from adding animal objects to
+                establishing a coherent sense of habitation.
+              </p>
+              <p>
+                <strong>Missing:</strong> Behavioral references and wildlife
+                assets.
+              </p>
+              <p>
+                <strong>Judge:</strong> Matched-view comparisons, geometry
+                checks, and a separate visual reviewer using explicit
+                believability criteria.
+              </p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>Depth — get movement and contact right</summary>
+          <div class="details-content">
+            <ol>
+              <li>
+                Start from original wildlife footage and anatomical references.
+                Measure proportions, movement cadence, stance duration, and
+                interaction with terrain.
+              </li>
+              <li>
+                Build or obtain suitable animal geometry and rigs with
+                documented provenance.
+              </li>
+              <li>
+                Use continuous gait phases, terrain-aware foot placement, and
+                arc-length parameterized paths. During stance, keep the planted
+                foot approximately fixed in world coordinates.
+              </li>
+              <li>
+                Couple motion to shadows, occlusion, water contact, and sound.
+                Preserve animation phase across seasonal changes.
+              </li>
+              <li>
+                Validate contact and intersections automatically, obtain a
+                separate visual review, then regenerate both films and publish
+                the implementation explanation.
+              </li>
+            </ol>
+            <div class="support">
+              <p>
+                <strong>Why:</strong> Uses raw movement evidence, biomechanics,
+                inverse kinematics, and measurable contact constraints—the
+                details that determine whether an animal feels alive.
+              </p>
+              <p>
+                <strong>Missing:</strong> Reference footage and rigged or
+                procedurally articulated models.
+              </p>
+              <p>
+                <strong>Judge:</strong> Foot-sliding measurements, penetration
+                checks, trajectory continuity, rendering measurements, and
+                separate anatomical review.
+              </p>
+            </div>
+          </div>
+        </details>
+        <details>
+          <summary>Range — combine ecology, animation, film, and sound</summary>
+          <div class="details-content">
+            <ol>
+              <li>
+                Frame the task as helping viewers discover that the forest is
+                inhabited.
+              </li>
+              <li>
+                Use ecology to select plausible activity; biomechanics to
+                construct movement; cinematography to stage readable encounters;
+                and psychoacoustics to place restrained sounds.
+              </li>
+              <li>
+                Test an encounter where sound or environmental movement reveals
+                an animal before it becomes fully visible.
+              </li>
+              <li>
+                Integrate the strongest encounters into both films while
+                preserving the continuous scenery and seasonal transitions.
+              </li>
+              <li>
+                Review ecological plausibility, movement, visibility, and sound
+                together; publish the verified films and explanatory
+                documentation.
+              </li>
+            </ol>
+            <div class="support">
+              <p>
+                <strong>Why:</strong> Surfaces an easily missed possibility:
+                wildlife can establish its presence through sound, partial
+                concealment, and environmental interaction.
+              </p>
+              <p>
+                <strong>Missing:</strong> Ecological references, wildlife
+                assets, and suitable sound constructions or licensed recordings.
+              </p>
+              <p>
+                <strong>Judge:</strong> Sourced behavior checks, synchronized
+                audio/video inspection, geometric tests, and a separate visual
+                reviewer.
+              </p>
+            </div>
+          </div>
+        </details>
+        <p class="minor" style="margin-top: 25px">
+          <strong>Axis that fits least:</strong> Altitude. The strongest
+          improvement here comes from deeper execution and carefully chosen
+          cross-disciplinary methods.
+        </p>
+      </section>
+      <section
+        class="panel"
+        id="panel-rubric"
+        role="tabpanel"
+        aria-labelledby="tab-rubric"
+        tabindex="0"
+      >
+        <div class="intro">
+          <p class="kicker">The acceptance standard</p>
+          <h2>Six dimensions. No compensating averages.</h2>
+          <p>
+            I recommend
+            <strong>six dimensions for the complete Altja deliverable</strong>:
+            the two films, explorable world, and explanatory repository.
+            <strong>Five suffice for the films alone</strong>; the sixth
+            measures your explicit goal of demystifying their creation.
+          </p>
+          <p>
+            “Orthogonal” here means <strong>diagnostically separable</strong>:
+            each dimension answers a different question. Statistical
+            independence would require empirical validation. There is no
+            uniquely provable smallest rubric for subjective quality.
+          </p>
+        </div>
+        <h3>The rubric</h3>
+        <div
+          class="table-wrap"
+          role="region"
+          aria-label="Six quality dimensions"
+          tabindex="0"
+        >
+          <table class="rubric-table">
+            <thead>
+              <tr>
+                <th scope="col">Dimension</th>
+                <th scope="col">What it measures and how to assess it</th>
+                <th scope="col">Why it deserves a separate axis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>1. Sensory fidelity</strong><br /><em
+                    >Does it look and sound real?</em
+                  >
+                </td>
+                <td>
+                  Animal form, materials, vegetation, water, lighting detail,
+                  and sound timbre. Examine native-resolution frames,
+                  normal-speed clips, and audio against photographic or field
+                  references. Record visual and auditory findings separately.
+                </td>
+                <td>
+                  An animal can move correctly yet look plastic. Believable
+                  behavior cannot compensate for visibly artificial rendering.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>2. Physical and ecological credibility</strong
+                  ><br /><em>Could this happen here?</em>
+                </td>
+                <td>
+                  Ground contact, gait, balance, collision avoidance, water
+                  interaction, consistent shadows/reflections, locally plausible
+                  species, seasonal activity, and appropriate calls. Use
+                  geometric checks and sourced behavioral references.
+                </td>
+                <td>
+                  A beautifully rendered animal can slide, penetrate a rock, or
+                  behave implausibly in winter. Image quality does not establish
+                  credibility.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>3. Continuity and identity</strong><br /><em
+                    >Does the same world persist through time?</em
+                  >
+                </td>
+                <td>
+                  Stable landmarks and animal identities; continuous
+                  trajectories, camera motion, seasonal changes, and audio
+                  transitions; absence of popping, flickering, teleportation, or
+                  loop seams. Check scene invariants
+                  <strong>and the rendered output</strong>.
+                </td>
+                <td>
+                  Individually convincing scenes can still jump between
+                  incompatible states. Conversely, perfectly smooth animation
+                  can remain physically wrong.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>4. Artistic fitness to the brief</strong><br /><em
+                    >Does the experience achieve its purpose?</em
+                  >
+                </td>
+                <td>
+                  Recognizable Altja atmosphere, readable wildlife encounters,
+                  appropriate pacing, restrained sound, composition, and balance
+                  between animals and forest. After one uninterrupted viewing,
+                  ask reviewers what they noticed and whether the forest felt
+                  inhabited.
+                </td>
+                <td>
+                  Technically realistic footage can be dull, cluttered, badly
+                  framed, or overwhelmed by wildlife. More animals and more
+                  motion do not automatically improve it.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>5. Operational fitness</strong><br /><em
+                    >Can people actually experience it properly?</em
+                  >
+                </td>
+                <td>
+                  Working README playback, reliable seeking/audio, correct
+                  delivery, browser stability, responsive exploration,
+                  accessible controls, and unobstructed scenery. Measure
+                  loading, frame-time distributions, input response, and errors
+                  on declared devices.
+                </td>
+                <td>
+                  A convincing film behind a broken link is an unsuccessful
+                  deliverable. Your obstructive season panel demonstrated this
+                  dimension directly.
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>6. Explanatory integrity and reproducibility</strong
+                  ><br /><em
+                    >Can someone understand, verify, and rebuild it?</em
+                  >
+                </td>
+                <td>
+                  Accurate links between equations, code, assets, and rendered
+                  effects; documented provenance and licenses; reproducible
+                  export instructions; honest distinctions between simulation,
+                  procedural approximation, and generated assets. Test through a
+                  fresh checkout and a reader unfamiliar with the
+                  implementation.
+                </td>
+                <td>
+                  Excellent imagery can accompany misleading explanations or an
+                  unreproducible repository. That would fail your educational
+                  objective.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          The separation between imaging quality, aesthetics, and temporal
+          consistency also appears in <strong>VBench</strong>. Its general video
+          metrics would supplement this rubric; they would not establish animal
+          contact or ecological correctness.
+          <a
+            href="https://openaccess.thecvf.com/content/CVPR2024/html/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.html"
+            >VBench, CVPR 2024</a
+          >
+        </p>
+        <h3>Boundaries that prevent double-counting</h3>
+        <p>Classify a defect by the question it violates:</p>
+        <div
+          class="table-wrap"
+          role="region"
+          aria-label="Defect classification"
+          tabindex="0"
+        >
+          <table class="compact-table">
+            <thead>
+              <tr>
+                <th scope="col">Defect</th>
+                <th scope="col">Primary dimension</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Fur resembles molded plastic</td>
+                <td>Sensory fidelity</td>
+              </tr>
+              <tr>
+                <td>Feet slide while supposedly planted</td>
+                <td>Physical credibility</td>
+              </tr>
+              <tr>
+                <td>Animal suddenly changes location or identity</td>
+                <td>Continuity</td>
+              </tr>
+              <tr>
+                <td>Animal is technically present but impossible to notice</td>
+                <td>Artistic fitness</td>
+              </tr>
+              <tr>
+                <td>Controls cover the encounter</td>
+                <td>Operational fitness</td>
+              </tr>
+              <tr>
+                <td>
+                  Documentation describes shader foam as a fluid simulation
+                </td>
+                <td>Explanatory integrity</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Audio follows the <strong>same dimensions</strong>, rather than
+          becoming a seventh axis:
+        </p>
+        <ul>
+          <li>Artificial timbre → <strong>1</strong></li>
+          <li>Inappropriate seasonal call → <strong>2</strong></li>
+          <li>Audible transition click → <strong>3</strong></li>
+          <li>Birds drowning out the river → <strong>4</strong></li>
+          <li>Sound button failing → <strong>5</strong></li>
+          <li>
+            Synthetic audio falsely described as a field recording →
+            <strong>6</strong>
+          </li>
+        </ul>
+        <p>This keeps the rubric compact without neglecting sound.</p>
+        <h3>Scoring</h3>
+        <p>
+          Use a common <strong>0–4 ordinal scale</strong>, supported by
+          timestamped evidence:
+        </p>
+        <div
+          class="table-wrap"
+          role="region"
+          aria-label="Score anchors"
+          tabindex="0"
+        >
+          <table class="compact-table">
+            <thead>
+              <tr>
+                <th scope="col">Score</th>
+                <th scope="col">Interpretation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>0</strong></td>
+                <td>Missing, fundamentally incorrect, or unusable</td>
+              </tr>
+              <tr>
+                <td><strong>1</strong></td>
+                <td>Major, readily apparent defects</td>
+              </tr>
+              <tr>
+                <td><strong>2</strong></td>
+                <td>Functional, with noticeable compromises</td>
+              </tr>
+              <tr>
+                <td><strong>3</strong></td>
+                <td>Convincing; only minor defects</td>
+              </tr>
+              <tr>
+                <td><strong>4</strong></td>
+                <td>
+                  Exceptional; negligible defects under the agreed viewing and
+                  inspection conditions
+                </td>
+              </tr>
+              <tr>
+                <td><strong>U</strong></td>
+                <td>Unassessed; evidence is insufficient</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Retain the quality vector:</p>
+        <div
+          class="math"
+          role="math"
+          aria-label="Quality vector q of artifact A equals q one through q six"
+        >
+          q(A) = (q₁, q₂, q₃, q₄, q₅, q₆).
+        </div>
+        <p>
+          <strong>Do not hide it behind an arithmetic average.</strong> These
+          are ordinal judgments, and averaging permits excellent lighting to
+          conceal broken animation or delivery.
+        </p>
+        <p>If one summary is required, use the bottleneck:</p>
+        <div
+          class="math"
+          role="math"
+          aria-label="Quality floor of A equals the minimum score across applicable dimensions"
+        >
+          Q_floor(A) = minᵢ qᵢ.
+        </div>
+        <p>
+          Score both films separately. A strong summer film must not conceal a
+          defective seasonal film. For the live world, repeat relevant checks
+          from viewpoints outside the recorded camera path.
+        </p>
+        <div class="note">
+          <p>
+            <strong>Active stopping rule — supplied by the user:</strong>
+            Every dimension must reach <strong>4</strong>, or no dimension may
+            improve across <strong>five successive substantive refinement
+            iterations</strong>, each reviewed by a newly spawned agent.
+            Unassessed dimensions cannot pass. The plateau count begins with
+            complete candidates covering both films, the live world, and the
+            documentation; prototypes do not count. Any increase in a
+            dimension's best evidenced score resets the count. A plateau must
+            disclose remaining defects and does not certify exceptional quality.
+          </p>
+        </div>
+        <p>The original proposed release thresholds, retained for context, are:</p>
+        <ul>
+          <li>
+            <strong>Release:</strong> every applicable dimension scores at least
+            <strong>3</strong>, with no unassessed dimension.
+          </li>
+          <li>
+            <strong>“Exceptional” claim:</strong> dimensions
+            <strong>1–4</strong> each reach <strong>4</strong>, while
+            <strong>5–6</strong> remain at least <strong>3</strong>.
+          </li>
+          <li>
+            Required features—wildlife in both films, four-season coverage,
+            preserved scenery, and working players—are
+            <strong>release gates</strong>, not bonus points.
+          </li>
+        </ul>
+        <div class="note">
+          <p>
+            These thresholds are project choices, not scientifically established
+            universal cutoffs.
+          </p>
+        </div>
+        <h3>Why this set is minimal</h3>
+        <p>
+          Each dimension has a failure case that the others cannot reliably
+          detect:
+        </p>
+        <ol>
+          <li>
+            Correct, coherent, well-presented wildlife can still look synthetic.
+          </li>
+          <li>Photorealistic wildlife can still move or behave incorrectly.</li>
+          <li>
+            Realistic, physically credible moments can still be joined
+            discontinuously.
+          </li>
+          <li>
+            A realistic, coherent scene can still fail to communicate an
+            engaging encounter.
+          </li>
+          <li>
+            A successful viewing experience can still be inaccessible through
+            its actual delivery.
+          </li>
+          <li>
+            A usable, beautiful artifact can still be unexplained or
+            misrepresented.
+          </li>
+        </ol>
+        <p>
+          Merging any pair would conceal an actionable distinction. Further
+          subdivision—fur, feathers, water, snow, footsteps, reflections—would
+          mostly create
+          <strong>inspection checklists beneath these dimensions</strong>,
+          rather than new top-level quality questions.
+        </p>
+        <p>
+          This is a defensible minimum
+          <strong>at useful diagnostic granularity</strong>, rather than a proof
+          that six is the only possible representation.
+        </p>
+        <h3>Why it is complete for these artifacts</h3>
+        <p>The brief requires six kinds of success:</p>
+        <p class="chain">
+          Convincing sensations → credible events → a persistent world → the
+          intended experience → usable delivery → understandable construction.
+        </p>
+        <p>Every explicit requirement maps into that chain:</p>
+        <ul>
+          <li>
+            Photorealism, bloom, texture detail, and natural sound →
+            <strong>1</strong>
+          </li>
+          <li>
+            Wildlife movement, environmental interaction, and seasonal
+            appropriateness → <strong>2</strong>
+          </li>
+          <li>
+            Same scenery, smooth transitions, and continuous sound →
+            <strong>3</strong>
+          </li>
+          <li>
+            Atmosphere, discoverable encounters, and restraint →
+            <strong>4</strong>
+          </li>
+          <li>
+            Browser exploration, clear controls, and README playback →
+            <strong>5</strong>
+          </li>
+          <li>
+            Mathematical explanations, source, provenance, and reproduction →
+            <strong>6</strong>
+          </li>
+        </ul>
+        <p>
+          Completeness should also survive deliberate attempts to fool the
+          rubric:
+        </p>
+        <ul>
+          <li>
+            <strong>Freeze the animals:</strong> continuity may improve, but
+            behavior and artistic fitness must decline.
+          </li>
+          <li>
+            <strong>Hide wildlife behind foliage:</strong> presence checks may
+            pass, but encounter readability must fail.
+          </li>
+          <li>
+            <strong>Increase bloom until detail disappears:</strong> spectacle
+            must not inflate sensory fidelity.
+          </li>
+          <li>
+            <strong
+              >Keep transforms unchanged but distort geometry in a
+              shader:</strong
+            >
+            source invariants alone must not establish continuity.
+          </li>
+          <li>
+            <strong>Export at 24 fps from a sluggish renderer:</strong> video
+            cadence must not establish live performance.
+          </li>
+        </ul>
+        <p>
+          For perceptual scoring, use blinded comparisons, consistent viewing
+          conditions, and multiple independent human reviewers. Automated checks
+          provide evidence; they do not certify realism. ITU-T P.910 provides
+          the relevant reference for subjective video-assessment methods.
+          <a href="https://www.itu.int/rec/T-REC-P.910/en">ITU-T P.910</a>
+        </p>
+        <p>
+          <strong>The remaining validation task is empirical:</strong> test
+          controlled variants, check whether reviewers distinguish the
+          dimensions consistently, and look for important defects that escape
+          all six. That would establish whether this proposed rubric works as a
+          measurement instrument.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <div class="shell">
+        <span
+          >Altja · Wildlife production brief & quality rubric · 3 December
+          2026</span
+        ><span>Self-contained HTML · No external scripts or fonts</span>
+      </div>
+    </footer>
+    <script>
+      (() => {
+        const tabs = [...document.querySelectorAll('[role="tab"]')];
+        const panels = tabs.map((tab) =>
+          document.getElementById(tab.getAttribute("aria-controls")),
+        );
+        function activate(id, { focus = false, updateHash = true } = {}) {
+          const index = tabs.findIndex((tab) => tab.id === id);
+          if (index < 0) return;
+          tabs.forEach((tab, i) => {
+            const selected = i === index;
+            tab.setAttribute("aria-selected", String(selected));
+            tab.tabIndex = selected ? 0 : -1;
+            panels[i].hidden = !selected;
+          });
+          if (focus) tabs[index].focus();
+          if (updateHash) {
+            history.replaceState(null, "", index === 1 ? "#rubric" : "#prompt");
+            const headerHeight =
+              document.querySelector(".masthead").offsetHeight;
+            if (window.scrollY > headerHeight)
+              window.scrollTo({ top: headerHeight, behavior: "instant" });
+          }
+        }
+        tabs.forEach((tab, index) => {
+          tab.addEventListener("click", () => activate(tab.id));
+          tab.addEventListener("keydown", (event) => {
+            let target;
+            if (event.key === "ArrowRight") target = (index + 1) % tabs.length;
+            if (event.key === "ArrowLeft")
+              target = (index - 1 + tabs.length) % tabs.length;
+            if (event.key === "Home") target = 0;
+            if (event.key === "End") target = tabs.length - 1;
+            if (target !== undefined) {
+              event.preventDefault();
+              activate(tabs[target].id, { focus: true });
+            }
+          });
+        });
+        const fromHash = () =>
+          activate(location.hash === "#rubric" ? "tab-rubric" : "tab-prompt", {
+            updateHash: false,
+          });
+        fromHash();
+        window.addEventListener("hashchange", () => {
+          if (location.hash === "#prompt" || location.hash === "#rubric")
+            fromHash();
+        });
+        document
+          .querySelector("#copy-prompt")
+          .addEventListener("click", async () => {
+            const source = document.querySelector("#recommended-prompt");
+            const heading = source.querySelector("p").innerText.trim();
+            const steps = [...source.querySelectorAll("li")].map(
+              (li, i) => `${i + 1}. ${li.innerText.trim()}`,
+            );
+            const text = [heading, "", ...steps].join("\n");
+            const status = document.querySelector("#copy-status");
+            try {
+              await navigator.clipboard.writeText(text);
+              status.textContent = "Recommended prompt copied.";
+            } catch {
+              const range = document.createRange();
+              range.selectNodeContents(source);
+              const selection = window.getSelection();
+              selection.removeAllRanges();
+              selection.addRange(range);
+              status.textContent =
+                "Prompt selected. Use your browser’s Copy command.";
+            }
+          });
+      })();
+    </script>
+  </body>
+</html>

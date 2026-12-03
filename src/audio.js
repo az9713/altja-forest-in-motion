@@ -1,4 +1,5 @@
 // Shared recipe for live playback and offline preview export.
+import { createWildlifeAudio } from "./wildlife-audio.js";
 export function createRiverSource(ctx, random = Math.random) {
   const length = ctx.sampleRate * 8;
   const buffer = ctx.createBuffer(2, length, ctx.sampleRate);
@@ -39,12 +40,20 @@ export class RiverAudio {
       this.gain = graph.gain;
       this.low = graph.low;
       this.gain.connect(this.ctx.destination);
+      this.wildlife = createWildlifeAudio(this.ctx, this.ctx.destination);
       graph.source.start();
     }
     await this.ctx.resume();
     this.on = !this.on;
     this.setSeason(this.weights || [0, 1, 0, 0], true);
     return this.on;
+  }
+  setWildlife(seconds, winter, camera, paused) {
+    if (!this.ctx) return;
+    this.wildlife.set(seconds, winter, this.ctx.currentTime, {
+      camera,
+      enabled: this.on && !paused,
+    });
   }
   setSeason(weights, force = false) {
     this.weights = weights;

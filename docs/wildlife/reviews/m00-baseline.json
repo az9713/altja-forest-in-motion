@@ -1,0 +1,89 @@
+{
+  "milestone": "M00",
+  "name": "Pre-wildlife baseline",
+  "reviewDate": "2026-12-03",
+  "timezone": "America/Los_Angeles",
+  "reviewer": "Independent Codex reviewer agent /root/review_m00",
+  "sourceCommit": "70047f0a4e6bf7e0122f1ef67c1ea2c63c75bff4",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "scope": "Current 12-second film, current 40-second film, live-world implementation, and documentation, assessed against the new wildlife objective.",
+  "notAHumanExpertReview": true,
+  "eligibleForCompletedCandidatePlateauCount": false,
+  "plateauEligibilityReason": "This is the initial pre-implementation baseline, not an improvement iteration of a complete wildlife candidate.",
+  "axes": [
+    "sensory_fidelity",
+    "physical_and_ecological_credibility",
+    "continuity_and_identity",
+    "artistic_fitness_to_brief",
+    "operational_fitness",
+    "explanatory_integrity_and_reproducibility"
+  ],
+  "scoringPolicy": "0-4 ordinal rubric. U means an essential part was not independently assessed. It blocks acceptance and must not be treated as 4 or omitted from an acceptance average. null means not applicable to that artifact. Numeric sub-observations are not full-axis passes.",
+  "artifacts": {
+    "summerFilm": {
+      "path": "public/media/forest-preview.mp4",
+      "sha256": "9d02f43faeefd298db258cb12acd3476973b3f1423e705be6a6345e13ccbca2f",
+      "scores": ["U", 0, "U", 0, 2, null],
+      "observations": {
+        "sensory": "Decoded frame at 5 s was inspected. Visual fidelity is provisionally 2/4: dense and recognizable forest composition, but flat frond/card silhouettes, repeated foliage shapes, very streaked/smeared foam, and a visibly artificial split timber surface remain. Audio timbre was not auditioned, so the combined sensory dimension is U.",
+        "credibility": "No visible wildlife in the inspected frame and no wildlife construction/animation module in the inspected source. There is no animal behavior, contact, or ecological brief to validate.",
+        "continuity": "Export has 288 decoded frames, and the source provides explicit-time water/wind/camera sampling. No full normal-speed, audio-inclusive continuity review was completed; a frame count and analytic path do not prove absence of rendered popping or audible seams.",
+        "artistic": "The new brief requires a readable wildlife encounter. It is absent, so the wildlife-specific artistic requirement is fundamentally missing. Forest atmosphere alone cannot satisfy it.",
+        "operational": "Independently decoded 12.000 s, 1280x720, 24/1 fps H.264/yuv420p with AAC stereo 48 kHz. Local and public HTML players returned HTTP 200 with video/source markup. This supports 2/4; seeking, actual browser playback in this review, device performance, and input latency remain unverified. Transfer/primaries are not reported by ffprobe, whereas the seasonal film explicitly reports both.",
+        "audioMeasurements": "FFmpeg measured mean -20.7 dB and peak -6.6 dB. These establish signal presence/headroom, not natural timbre or perceptual realism."
+      }
+    },
+    "seasonalFilm": {
+      "path": "public/media/forest-four-seasons.mp4",
+      "sha256": "4a81187e5d7f4a85468ab3c9f15b5b726ffe0d04bb039964b4b1e3158d9f4cd2",
+      "scores": ["U", 0, "U", 0, 2, null],
+      "observations": {
+        "sensory": "Decoded frames at 3 s, 22 s, and 35 s were independently viewed. Visual fidelity is provisionally 2/4. Spring/autumn foliage cards remain conspicuous; the winter frame exposes straight cylinder trunks/branches and faceted, intersecting-looking snow caps/sheets. There is no animal surface/anatomy to assess. Audio perception remains U.",
+        "credibility": "No wildlife or season-specific animal behavior exists. The source explicitly calls the bird-like sounds illustrative rather than species recordings; this honest disclosure is not evidence of ecological correctness.",
+        "continuity": "The same diagonal timber, split log, rock placement, and river framing are visible in the sampled seasonal frames. Independent model checks passed. Full frame-by-frame/normal-speed audiovisual inspection was not completed, so the full dimension remains U.",
+        "artistic": "The four seasonal appearances are legible, but there is no wildlife encounter, so the new central artistic requirement is absent.",
+        "operational": "Independently decoded 40.000 s, 1920x1080, 24/1 fps, 960 video frames, H.264/yuv420p limited-range BT.709 including transfer and primaries, AAC stereo 48 kHz. Local/public player HTML returned HTTP 200 with movie source markup. Browser seeking and multi-device performance were not independently exercised in this baseline; 2/4.",
+        "audioMeasurements": "FFmpeg measured mean -21.2 dB and peak -4.2 dB. These match the prior evidence record but are not an audition."
+      }
+    },
+    "liveWorld": {
+      "path": "src/main.js",
+      "scores": ["U", 0, "U", 0, "U", null],
+      "observations": "The live implementation, model checks, and earlier verification record were inspected. A current runtime session, off-camera views, interruptions, actual input latency, and live frame-time distributions were not independently tested by this reviewer. The earlier verification record is historical evidence, not a new runtime observation. No wildlife system is present in the inspected implementation."
+    },
+    "documentation": {
+      "paths": ["README.md", "docs/VIDEO-PREVIEW.md", "docs/FOUR-SEASONS.md", "public/wildlife-brief-and-rubric.html"],
+      "scores": [null, null, null, null, null, 0],
+      "observations": "Existing forest/seasonal documentation is unusually candid and technically useful: it distinguishes procedural approximations, native/upscaled texture dimensions, synthetic audio, and controlled export cadence from runtime speed. However, the new wildlife construction, species evidence, asset provenance, gait/contact methods, reproducible exports, and independent wildlife review trail do not exist at baseline. The new wildlife-specific explanatory artifact is therefore missing (0), rather than credited with the old forest documentation's quality."
+    }
+  },
+  "aggregateScores": ["U", 0, "U", 0, "U", 0],
+  "acceptanceFloorWithUnknownAsBlockingZero": [0, 0, 0, 0, 0, 0],
+  "allDimensionsFour": false,
+  "releaseReady": false,
+  "gates": {
+    "wildlifeInBothFilms": false,
+    "fourSeasonCoverage": true,
+    "preservedScenery": "Supported by selected decoded frames and historical transform evidence; not a full rendered continuity certification",
+    "workingPlayers": "HTTP/video-source structure verified; current interactive playback remains untested in this review"
+  },
+  "evidence": [
+    "public/media/forest-preview.mp4: ffprobe decoded 288 video frames and measured 12.000 seconds",
+    "public/media/forest-four-seasons.mp4: ffprobe decoded 960 video frames and measured 40.000 seconds",
+    "Decoded frame observations: summer film 5 s; seasonal film 3 s, 22 s, 35 s. Temporary PNGs were extracted under the OS temp directory; the durable evidence sources are the named MP4s and time offsets.",
+    "Fresh SHA-256 calculations match artifacts/preview-export.json and artifacts/seasons-export.json",
+    "FFmpeg volumedetect ran on both audio streams",
+    "HTTP 200 and video/source markup checks: localhost and GitHub Pages preview.html and seasons.html",
+    "node scripts/check-seasons.mjs passed",
+    "node scripts/check-assets.mjs passed all six 2048x2048 delivery textures",
+    "src/main.js, src/audio.js, src/seasons.js: inspected current baseline source; no animal implementation found",
+    "artifacts/live-seasons-verification.json: read as historical evidence, not independently revalidated runtime behavior"
+  ],
+  "priorityImprovements": [
+    {"priority": 1, "action": "Create a small locally plausible wildlife cast with sourced species/seasonal behavior and asset provenance; make a clearly readable encounter in each existing camera path."},
+    {"priority": 2, "action": "Prove articulated movement and environmental contact with world-space stance-slip, penetration, collision, and trajectory checks. Inspect side/back and off-path views so a camera-facing cutout cannot pass as a convincing navigable 3D animal."},
+    {"priority": 3, "action": "Render and independently watch both complete updated films with sound, including every seasonal transition. Review repeated motion and audio loop seams; do not infer those results from smoothstep code or transform hashes."},
+    {"priority": 4, "action": "Keep underlying scene realism weaknesses in the scoring scope: flat cards, split timber, water streaking, and winter snow faceting cap the overall sensory result even if a wildlife addition is attractive."},
+    {"priority": 5, "action": "Update the mathematical/programming explanation, evidence records, README player links, and a reproducible capture/export path; independently exercise live controls and actual delivery on declared devices."}
+  ]
+}

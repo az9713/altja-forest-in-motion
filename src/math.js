@@ -20,6 +20,28 @@ export function groundY(x, z) {
     Math.sin(z * 0.65) * 0.12
   );
 }
+// Height of the actual two-triangle cells in world.js's 220 x 240 terrain.
+// Interpolating the analytic function directly misses the mesh by millimetres
+// on curved parts of the bank. World placement still uses groundY.
+export function terrainY(x, z) {
+  const u = Math.max(0, Math.min(220 - 1e-8, ((x + 75) / 150) * 220)),
+    v = Math.max(0, Math.min(240 - 1e-8, ((z + 120) / 160) * 240)),
+    i = Math.floor(u),
+    j = Math.floor(v),
+    a = u - i,
+    b = v - j,
+    x0 = (i * 150) / 220 - 75,
+    z0 = (j * 160) / 240 - 120,
+    x1 = x0 + 150 / 220,
+    z1 = z0 + 160 / 240,
+    h00 = groundY(x0, z0),
+    h10 = groundY(x1, z0),
+    h01 = groundY(x0, z1),
+    h11 = groundY(x1, z1);
+  return a + b <= 1
+    ? h00 + a * (h10 - h00) + b * (h01 - h00)
+    : h11 + (1 - a) * (h01 - h11) + (1 - b) * (h10 - h11);
+}
 export function instances(scene, geo, mat, items, { shadow = true } = {}) {
   const mesh = new THREE.InstancedMesh(geo, mat, items.length);
   const dummy = new THREE.Object3D();

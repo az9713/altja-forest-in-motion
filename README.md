@@ -1,12 +1,12 @@
 # Altja — Forest in Motion
 
-A navigable Three.js woodland stream inspired by a still photograph: mossy rocks, rough trunks, curved fern rosettes, hanging foliage, fallen timber, reflective flowing water, soft light shafts, drifting particles, and optional synthesized river sound.
+A navigable Three.js woodland stream inspired by a still photograph: mossy rocks, rough trunks, ferns, fallen timber, reflective flowing water, light shafts and drifting particles. A native 3D roe-deer adaptation and red fox inhabit opposite banks, with continuous pose animation, seasonal coat shading and optional synthesized river/rustle sound.
 
 **[Explore the 3D world in all four seasons](https://az9713.github.io/altja-forest-in-motion/?v=seasons)** — open **Seasons** in the header, then choose Spring / Summer / Autumn / Winter or use the continuous year slider. Walk and look around freely while the same forest changes smoothly around you; changing seasons preserves your camera position. The menu starts closed and dismisses after selection so it does not cover the forest.
 
-[![Watch the animated forest preview](artifacts/forest-desktop.jpg)](https://az9713.github.io/altja-forest-in-motion/preview.html)
+[![Play the summer forest film with wildlife](public/media/forest-preview-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/preview.html)
 
-**[Play the 12-second video with sound](https://az9713.github.io/altja-forest-in-motion/preview.html)** · **[Explore the live 3D scene](https://az9713.github.io/altja-forest-in-motion/)**
+**[Play the 12-second 1080p video with sound](https://az9713.github.io/altja-forest-in-motion/preview.html)** · **[Explore the live 3D scene](https://az9713.github.io/altja-forest-in-motion/)**
 
 **[Watch Altja through four seasons — 40 seconds, 1080p](https://az9713.github.io/altja-forest-in-motion/seasons.html)** — one continuous camera move through the same forest, with gradual foliage, lighting, reflection, leaf-fall, and snow transitions. River, wind, and synthesized bird-like sounds blend continuously. There are no cuts or music splices. [Seasonal development journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-2.html) · [Models and reproduction](docs/FOUR-SEASONS.md).
 
@@ -15,6 +15,18 @@ A navigable Three.js woodland stream inspired by a still photograph: mossy rocks
 Click this autumn thumbnail to open the **playable four-season video**, then choose **Play four seasons with sound**. The same player provides a 1080p MP4 download.
 
 The thumbnail is a still image linked to the video player. Opening the JPG file itself shows only that screenshot.
+
+## Wildlife: how it works
+
+Both films and the explorable world share two skinned GLB animals at native metre scale: an antler-free roe-deer adaptation on the left bank and a red fox on the right. They blend idle and lowered-head clips on independent clocks, keep fixed foot supports through inverse kinematics, and change fur appearance continuously with the season. Nearby cameras reveal additional short skinned fur shells. The animals remain stationary; there is no locomotion, hunting, swimming or ecological simulation. Permanent understory openings improve visibility without moving trees, stones or timber between seasons.
+
+**[Wildlife development journey—with equations, an interactive animation lab and embedded source](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html)** · [Prompt and six-axis rubric](https://az9713.github.io/altja-forest-in-motion/wildlife-brief-and-rubric.html) · [Sources and limitations](docs/wildlife/SOURCES.md) · [Quality ledger](artifacts/wildlife-quality-ledger.json).
+
+Quiet synthesized vegetation rustles follow the pose envelopes. Live panning and attenuation follow the camera; offline films use a fixed bank-perspective approximation. No species-specific mammal call or field recording is claimed. The two model files are by [tevy](https://tevy.dev/), CC0; their native maps are 2048² color, 1024² normal and 512² roughness. Original forest textures retain the separately documented imagegen provenance below.
+
+Current visual limits include small wildlife silhouettes in the wide films, timber occlusion of legs, smooth imported anatomy and visible foliage cards. Numerical contact tests and native texture dimensions do not certify photorealism. Independent milestone reviews retain these defects rather than declaring every output exceptional.
+
+To reproduce both films, run `npm run capture`, open `http://127.0.0.1:5174/?capture=1&seasons=1`, and use its temporary export controls. Then run [the checked encoder](scripts/encode-wildlife.ps1) with the displayed run name. The [journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html) gives exact commands, numerical models, failed approaches, measured limits and what remains unverified.
 
 **[Read the development journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY.html)** ([HTML source](DEVELOPMENT-JOURNEY.html)) — a dark-mode HTML explanation with equations, four interactive labs, eleven embedded source files, exact prompts, source snapshots, failures, and an evidence/limitations audit. After starting the app, open **[the journey locally](http://127.0.0.1:5173/DEVELOPMENT-JOURNEY.html)**. GitHub displays HTML as source; download/open it or serve the project to read the designed page.
 

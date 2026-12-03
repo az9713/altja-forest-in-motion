@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "objective": "Wildlife in both Altja films and the shared four-season 3D world; documented, verified and published.",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "dimensions": [
+    "sensoryFidelity",
+    "physicalEcologicalCredibility",
+    "continuityIdentity",
+    "artisticFitness",
+    "operationalFitness",
+    "explanatoryIntegrity"
+  ],
+  "stopRule": {
+    "allDimensions": 4,
+    "successiveCompleteIterationsWithoutAnyBestScoreImprovement": 5,
+    "requireSubstantiveAttemptPerIteration": true
+  },
+  "bestScores": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "plateauCount": 0,
+  "milestones": [
+    {
+      "id": "M00",
+      "review": "docs/wildlife/reviews/m00-baseline.json",
+      "scores": [
+        "U",
+        0,
+        "U",
+        0,
+        "U",
+        0
+      ],
+      "completeCandidate": false
+    },
+    {
+      "id": "M01",
+      "review": "docs/wildlife/reviews/m01-probe.json",
+      "scores": [
+        "U",
+        2,
+        "U",
+        1,
+        2,
+        2
+      ],
+      "completeCandidate": false
+    },
+    {
+      "id": "M02",
+      "review": "docs/wildlife/reviews/m02-shared.json",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        2,
+        2
+      ],
+      "completeCandidate": false
+    },
+    {
+      "id": "M03",
+      "review": "docs/wildlife/reviews/m03-films.json",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        "U",
+        3
+      ],
+      "completeCandidate": false
+    }
+  ],
+  "completeIterations": []
+}
