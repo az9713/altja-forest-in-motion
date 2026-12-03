@@ -42,6 +42,17 @@
 <math-block>\theta=\min[0.12,\arccos(\operatorname{clamp}(\hat a\cdot\hat b,-1,1))],\qquad\hat k=\frac{\hat a\times\hat b}{\|\hat a\times\hat b\|}.</math-block>
 <p>Vector a points from a joint to the foot; b points to its target. The world rotation axis is transformed into the parent frame before updating the local quaternion. The foot's initial world orientation is restored. This corrects a pose; it does not simulate forces, balance, muscles or anatomical joint limits. Close angles can still expose unnatural bends.</p>
 <p>M02's analytic-ground sweep found 0.758 mm worst joint error and 0.474 mm sole penetration. The M03 visible-triangle sweep instead found 4.85 mm joint error, 4.65 mm minimum sole penetration and 18.25 mm maximum sampled sole clearance. These are different measurement models. Maximum clearance spans a curved sole on a slope; it does not mean every foot floats by that amount. Neither metric alone certifies credible stance.</p>
+<h3>4.3a The first complete refinement: sight lines and tilted soles</h3>
+<p>M04 established the complete published baseline at [U,2,U,2,3,3]. A geometric audit then sampled 18 skinned points per head, torso and foot region from three points on the unchanged camera path. It approximated nearby solid wood with 104 conservative cylinder capsules. The original fox overlapped a conservative bound by about 0.30 m. The diagnostic ignores foliage alpha and rocks, so its visibility fractions are a placement heuristic rather than a perceptual certificate.</p>
+<p>The placement search rewards visible head/torso/support samples and penalizes penetration and large terrain-height variation. It moved the deer from (−8.4,2) to (−8.65,−0.25) and fox from (8.4,−2) to (8.55,−1), in world x/z metres. Permanent planting openings follow the revised anchors; all seasons share that layout. Existing trees, rocks, timber and the movie camera remain fixed.</p>
+<math-block>J_{\rm placement}=3v_h+2v_b+v_f-(15\,\mathrm{m}^{-1})\max(0,-c)-(1\,\mathrm{m}^{-1})\Delta h.</math-block>
+<p>The weights in this diagnostic objective are authored priorities, not calibrated quality units or the six-axis acceptance rubric. Visibility v is a fraction, clearance c and height variation Δh are in metres. A rendered comparison remains necessary.</p>
+<p>Each foot now aligns with the local terrain normal. Its anatomical sole samples are selected <em>before</em> rotation; choosing only the lowest world-space vertices afterwards would hide an elevated toe from the measurement. A central difference with ε=1 mm estimates the triangle surface slope. The desired foot orientation rotates the actor's up direction toward that normal, then applies the original rest orientation.</p>
+<math-block>n_g=\frac{(-\partial_xh,1,-\partial_zh)}{\|(-\partial_xh,1,-\partial_zh)\|},\qquad q_{\rm foot}=q_{\rm fromTo}(u_{\rm actor},n_g)\,q_{\rm rest}.</math-block>
+<p>The revised 401-time sweep found maximum joint errors of 0.114 mm for the deer and 0.0316 mm for the fox; minimum sampled sole heights were −0.113 mm and +0.153 mm. Maximum sole clearances were 6.38 mm / 9.73 mm. These results improve support geometry. The doe's awkward forelimb shape remains visible: low contact error does not resolve an underdetermined joint pose.</p>
+<math-block>E_{\rm contact}(q)=\sum_f\|p_f(q)-t_f\|^2.</math-block>
+<p>Many joint configurations can minimize this error. Anatomical bounds, a source-pose regularizer and body support-plane fitting are further methods to test; they are not implemented by this contact objective. This is a graphics/robotics distinction: satisfying an end-effector target does not establish a plausible articulated body.</p>
+{{WILDLIFE_GALLERY}}
 <h3>4.4 Season changes preserve identity</h3>
 <p>Season controls appearance; a separate motion clock controls pose. Smoothstep weights form a partition of unity. Rigs and anchors persist. Winter slightly reduces browsing and mutes warm fur. Coat growth, molting and antler development are not simulated.</p>
 <math-block>S(x)=\operatorname{clamp}(x,0,1)^2[3-2\operatorname{clamp}(x,0,1)],\quad a=S((s-6)/4),\ b=S((s-16)/4),\ c=S((s-26)/5),\quad w=(1-a,a-b,b-c,c).</math-block>
@@ -59,7 +70,7 @@
 <p>Live sound uses camera position C and right direction R. Gain/pan follow 0.15-second exponential smoothing. Rustles mute during visual pause. Offline films use a fixed 15-metre distance approximation, bank pan, 0.125-second ramps and boundary fades. There are no propagation delays, measured HRTFs, acoustic occlusion or reverberation. No music is used. Noise seeds are retained, but browser/GPU differences still prevent a universal bit-identical reproduction claim.</p>
 </section>
 <section><h2>5. Tools, agents and the checks outside the author</h2>
-<table><thead><tr><th>Tool</th><th>What it did here</th></tr></thead><tbody>
+<div class="scroll"><table><thead><tr><th>Tool</th><th>What it did here</th></tr></thead><tbody>
 <tr><td>Three.js 0.187 / GLTFLoader</td><td>Native skinning, animation mixing, KTX2/Meshopt decoding, shadows, reflection and WebGL rendering.</td></tr>
 <tr><td>Web Audio</td><td>Local live synthesis and OfflineAudioContext WAV generation; no audio service.</td></tr>
 <tr><td>Vite capture mode</td><td>Same-origin local POST endpoint writes explicit-time frames, WAV and run manifest beneath artifacts/qa/wildlife-capture/.</td></tr>
@@ -67,7 +78,7 @@
 <tr><td>FFmpeg / FFprobe 7.1.1</td><td>MP4 encoding, native frame extraction, duration/stream checks and signal analysis.</td></tr>
 <tr><td>Node.js checks</td><td>Vendor hashes, semantic map dimensions, rig structure, behavior continuity and independent terrain intersection.</td></tr>
 <tr><td>Fresh review agents</td><td>M00 baseline, M01 single-animal probe, M02 shared prototype, then complete-film and delivery reviews. Separate executions use the same model family; they do not constitute independent expert or blinded human validation.</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>The <a href="./wildlife-brief-and-rubric.html#rubric">rubric</a> measures sensory fidelity, physical/ecological credibility, continuity/identity, artistic fitness, operational fitness and explanatory integrity. Scores are ordinal. U means unassessed. Each film and the live world require their own applicable evidence; no average can conceal a failed feature.</p>
 <p>The plateau counter begins with complete candidates. Prototype gaps cannot manufacture a stopping condition. Each counted iteration needs a substantive attempted improvement and a new reviewer. Any improved best dimension resets it. Plateau is an exit condition, not certification of exceptional quality.</p>
 {{QUALITY_TABLE}}

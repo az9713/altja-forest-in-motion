@@ -1,0 +1,71 @@
+{
+  "checked": "2026-12-03T13:44:52.264Z",
+  "method": "Native Play button clicks, requestVideoFrameCallback progression, summer seeked event, public scene diagnostics",
+  "summer": {
+    "duration": 12,
+    "error": null,
+    "height": 1080,
+    "mediaTime": 0.25,
+    "muted": false,
+    "paused": false,
+    "presentedFrames": 7,
+    "width": 1920
+  },
+  "summerSeek": {
+    "error": null,
+    "seeking": false,
+    "time": 8
+  },
+  "seasons": {
+    "duration": 40,
+    "error": null,
+    "height": 1080,
+    "mediaTime": 0.25,
+    "muted": false,
+    "paused": false,
+    "presentedFrames": 7,
+    "width": 1920
+  },
+  "world": {
+    "animals": [
+      {
+        "anchor": [
+          -8.4,
+          1.564413933760095,
+          2
+        ],
+        "name": "roe-doe",
+        "triangles": 11000
+      },
+      {
+        "anchor": [
+          8.4,
+          1.0135860662399048,
+          -2
+        ],
+        "name": "red-fox",
+        "triangles": 11000
+      }
+    ],
+    "ready": true,
+    "seasonPanelHidden": true,
+    "state": {
+      "calls": 162,
+      "counts": {
+        "canopySprays": 16060,
+        "fronds": 9523,
+        "rocks": 159,
+        "trees": 315
+      },
+      "flow": 1,
+      "fps": 143,
+      "paused": false,
+      "season": 12,
+      "seasonTarget": 12,
+      "textures": 32,
+      "time": 14.484999999999898,
+      "triangles": 3675391
+    }
+  },
+  "consoleErrors": []
+}

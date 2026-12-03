@@ -23,12 +23,12 @@
       "sha256": "bc054816952b69de834457c88a80c5c23e909544a4533c9b2a783d84affda71c"
     },
     "DEVELOPMENT-JOURNEY.html": {
-      "bytes": 944750,
-      "sha256": "a3ffe0cbb5f6333ff7764e5f21cdb0bf2c6cebb20179f3bf6b1b2c9ff1f7563f"
+      "bytes": 944788,
+      "sha256": "e0defdafe60a9ea8172786f180cc0b3eef4ee860dc23c70a88b9b1d01fa45409"
     },
     "HANDOFF.md": {
-      "bytes": 2944,
-      "sha256": "192690176a27cbb08af08bae2984ebc19fc23507f485051f8460871c8b9bc552"
+      "bytes": 4451,
+      "sha256": "2fdc86d749e7d3a1a9c7b6dce53b5189291c484b5c555235dd8a48a00aa6d073"
     },
     "LICENSE": {
       "bytes": 1090,
@@ -123,8 +123,8 @@
       "sha256": "414bb916f5585852c0e77f45816baf1505269e4fe6ad256a4cb4b9c75d8fb988"
     },
     "artifacts/wildlife-quality-ledger.json": {
-      "bytes": 1576,
-      "sha256": "68a0a17d27319dc9b223c64c811594284034016f77281182934a3f1c1253c174"
+      "bytes": 1757,
+      "sha256": "8a60e1c57edf75251d5ef6f36d64c5693980e0de01f9b3dc9beaa2bc07dca5f7"
     },
     "artifacts/wildlife/m01/clearing-probe.jpg": {
       "bytes": 417175,
@@ -318,6 +318,90 @@
       "bytes": 6018,
       "sha256": "6cffa10c23f01a7a6e670b99c9e00900be290245a834d21f66985ccd8f668766"
     },
+    "artifacts/wildlife/m04/public-browser.json": {
+      "bytes": 1407,
+      "sha256": "93bbce11826e2fd37426a345092d4d87f25057b97bd8fa84d73bd5f2e20cedfd"
+    },
+    "artifacts/wildlife/m04/publication.json": {
+      "bytes": 1698,
+      "sha256": "3e65f58b9182e2801fbe585762505bd798ffd896711aac6ddd781d878f83e519"
+    },
+    "artifacts/wildlife/m05/autumn.jpg": {
+      "bytes": 888683,
+      "sha256": "2895835d546285db5f93c5788afd7a0463f482a10e79d779d25bb798a781eb8b"
+    },
+    "artifacts/wildlife/m05/contact-before-foot-tilt.json": {
+      "bytes": 412,
+      "sha256": "6a85dd7220483cbce496199cfa5880784c357e59844d110fa4523ced54ef33b5"
+    },
+    "artifacts/wildlife/m05/contact-sweep.json": {
+      "bytes": 6987,
+      "sha256": "367f1dd942acc90b58c0daf1eb4dc287bd17465671e162b1d54f37a4aeebacaa"
+    },
+    "artifacts/wildlife/m05/doe-close.jpg": {
+      "bytes": 389954,
+      "sha256": "ccb21304587a0d65c853b80f5383e4d632f71da89fe832f7424d526075790d69"
+    },
+    "artifacts/wildlife/m05/final-placement-check.json": {
+      "bytes": 947,
+      "sha256": "86e80fef3e63fa866e7d6386ecc139e21b8312c71f3c63ce1b62504a84f72d7b"
+    },
+    "artifacts/wildlife/m05/fox-close.jpg": {
+      "bytes": 393388,
+      "sha256": "c82993bb4329310a00d00954cd34ed73bb2ff146176582a6361831e06e293f83"
+    },
+    "artifacts/wildlife/m05/media-audit.json": {
+      "bytes": 1159,
+      "sha256": "c77820e98b2b488a5c5c85d7ba497247b0cfa216d5afe872e282644490f648b4"
+    },
+    "artifacts/wildlife/m05/placement-audit.json": {
+      "bytes": 9579,
+      "sha256": "7fed9992a51af34c9b08e2602c9b1bc71f2de9d9d9209c8fc48a68b2e2e588b9"
+    },
+    "artifacts/wildlife/m05/seasonal-summer.jpg": {
+      "bytes": 881519,
+      "sha256": "de44840a9ad81bbef01aa3f8beb31af7da8f779f8fdd5de9bf474af2f210fef0"
+    },
+    "artifacts/wildlife/m05/seasons-capture.json": {
+      "bytes": 7235,
+      "sha256": "2e407f77a48f77a21a701f13e56a28e676944a9df97fba48b277714926a5d0e2"
+    },
+    "artifacts/wildlife/m05/source/placement-audit.js": {
+      "bytes": 4893,
+      "sha256": "aee09fe2b26f705f2b5be3583b43d676644087d6a2302d42895d975aeb2956d1"
+    },
+    "artifacts/wildlife/m05/source/wildlife-actors.js": {
+      "bytes": 5296,
+      "sha256": "b7885cc5bd862614cb30cff995930f48df7b9de8acbfd0227b16084ed67215c2"
+    },
+    "artifacts/wildlife/m05/source/wildlife-audio.js": {
+      "bytes": 2645,
+      "sha256": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580"
+    },
+    "artifacts/wildlife/m05/source/wildlife-rig.js": {
+      "bytes": 10539,
+      "sha256": "33da16d8cad29e4d9a8c8e91e5b07f68c63211453e314f57b3fcb4fe1f9afa21"
+    },
+    "artifacts/wildlife/m05/source/wildlife-state.js": {
+      "bytes": 656,
+      "sha256": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc"
+    },
+    "artifacts/wildlife/m05/spring.jpg": {
+      "bytes": 898265,
+      "sha256": "eb1388a0015137184d379d125ea3e1ad7292636ae3f2bc402c7e3d6ce6f0efe4"
+    },
+    "artifacts/wildlife/m05/summer-capture.json": {
+      "bytes": 7238,
+      "sha256": "e8b75a84a01082ccd296c90eb0e0e61870e4fed816f45559de5c6f14976f180f"
+    },
+    "artifacts/wildlife/m05/summer.jpg": {
+      "bytes": 886627,
+      "sha256": "f3ec8244251781bde04330b9fbaabd806e363249f9511fc6215e91430697a947"
+    },
+    "artifacts/wildlife/m05/winter.jpg": {
+      "bytes": 632837,
+      "sha256": "589ae4285fc2ebeb5c53c5fc17a99883e5079f3a7b024fc74ad05b1d4eb48e2a"
+    },
     "docs/FOUR-SEASONS.md": {
       "bytes": 6783,
       "sha256": "4b8bf54361cd6e5a066f0754bdcec3df5fb1393854e793f441f67cad684dd0d7"
@@ -343,12 +427,12 @@
       "sha256": "d21ef001c691b4561eb447cbf6a524ce80740f786802232d1bda256e2f140d1a"
     },
     "docs/wildlife/SOURCES.md": {
-      "bytes": 4100,
-      "sha256": "ae626df9743c943a95d90569942b4e71bedffcc04382805ed47262522c2a529b"
+      "bytes": 4668,
+      "sha256": "6e2e8d782b52175ca94982caa8dce159f81c5033b15aeddbe0b95f3c2953bb40"
     },
     "docs/wildlife/journey.html": {
-      "bytes": 24809,
-      "sha256": "47885b9ee7a7ca1ba003614be747214a8629c3150949c1a879e6e3470635fdfa"
+      "bytes": 27576,
+      "sha256": "5bf5ef8a2558d06697aac48b9e99a7ac62b5e3e5f33c589546d0a8efe7712790"
     },
     "docs/wildlife/reviews/m00-baseline.json": {
       "bytes": 8999,
@@ -382,6 +466,14 @@
       "bytes": 7051,
       "sha256": "593cb93e0fe1a726f6d065133576bc3ec0b0830385a59939e3ad235c0ef5be71"
     },
+    "docs/wildlife/reviews/m04-published.json": {
+      "bytes": 11657,
+      "sha256": "057828930044645d2ee2323719d1a4107b6e4728d80d3353c616d25b89dfdd0f"
+    },
+    "docs/wildlife/reviews/m04-published.md": {
+      "bytes": 5385,
+      "sha256": "ac68f714db7ed72d3cc7cfa84db974eacf5c10259fa5d721a653b56502720fed"
+    },
     "docs/wildlife/sources/red-fox-v1.json": {
       "bytes": 2606,
       "sha256": "c25ae7b95c1c815fe9dddb66a812141e65af12f3307a36698ee359db9850d0df"
@@ -411,8 +503,8 @@
       "sha256": "1b5cf1ae0a3b576375363dc46543e480936ffebb21b060e5b31c77a5f3c2a2f9"
     },
     "public/DEVELOPMENT-JOURNEY-3.html": {
-      "bytes": 526986,
-      "sha256": "4c2c2087ce3c237dc8d9872136d3b9484efa042cf58370f9a068fa8a7633f854"
+      "bytes": 1625469,
+      "sha256": "4fa2c023888b2854cc6988896a343b545c83c9ed7353b99d69ca944b3083a856"
     },
     "public/assets/bark.webp": {
       "bytes": 1585682,
@@ -711,28 +803,28 @@
       "sha256": "00e0b094171b07f58422075f469b4feac2b2f7bce1aeec943c08da4d697f4dcf"
     },
     "public/media/forest-four-seasons-poster.jpg": {
-      "bytes": 889724,
-      "sha256": "03f719a358474cef7ac8bee5b40dd52179954209835367cea1f673e081e89878"
+      "bytes": 888683,
+      "sha256": "2895835d546285db5f93c5788afd7a0463f482a10e79d779d25bb798a781eb8b"
     },
     "public/media/forest-four-seasons.mp4": {
-      "bytes": 42242651,
-      "sha256": "1119192b078382ee35166fab9a02652b9aad04b60245ada0b890607ba939bd12"
+      "bytes": 42163471,
+      "sha256": "4319aa291e50ee08ab05efece7d1a085c10c5694c0961cff7de3dec6e08233ca"
     },
     "public/media/forest-preview-poster.jpg": {
-      "bytes": 887198,
-      "sha256": "f5f20a724088597c1f2cd82bb62fcd79edf710f6edd6b8a734c902414ca94ec2"
+      "bytes": 886627,
+      "sha256": "f3ec8244251781bde04330b9fbaabd806e363249f9511fc6215e91430697a947"
     },
     "public/media/forest-preview.mp4": {
-      "bytes": 13937532,
-      "sha256": "f08fe3c7138458b56f3fe436a2a54c123f18752f96915fc6fc936dfaa3e8e750"
+      "bytes": 14002562,
+      "sha256": "e2b391dd1bec6c984183173513d00e487d33c59a5e733ca32fb2fc7fb8f97333"
     },
     "public/preview.html": {
-      "bytes": 4038,
-      "sha256": "f9de804c40e3d7445daa226a303a315427583b1bee342eb9c94713a297e91b7d"
+      "bytes": 4051,
+      "sha256": "d8a03cb5a32ac8f02c1c1823bd2be8a8a9d0e8ec4c800b752731b5e72c58571a"
     },
     "public/seasons.html": {
-      "bytes": 4997,
-      "sha256": "be85592f3280508423bcfea02dce3c976de230846925c8c47d0aaa18b4930ad9"
+      "bytes": 5010,
+      "sha256": "325f34777f0e10dd85dca7bea84e4df2c31e5d82566281ab68fa71343d9e38d5"
     },
     "public/wildlife-brief-and-rubric.html": {
       "bytes": 46242,
@@ -751,8 +843,8 @@
       "sha256": "ad62eb760997868517ed7907ca50dca000f5e44b58ece8d3b31f3e54ecb3e59e"
     },
     "scripts/build-wildlife-journey.mjs": {
-      "bytes": 5257,
-      "sha256": "82b34c655e6a9d5572fd4d70a01f5c266428827696a6f3bccfdd2cc10ef5db80"
+      "bytes": 6680,
+      "sha256": "ff233b78a1ef51eee4f82536640dfeffd00dcaf57c215f7adde5af7419e0b996"
     },
     "scripts/capture-middleware.mjs": {
       "bytes": 2920,
@@ -839,12 +931,12 @@
       "sha256": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580"
     },
     "src/wildlife-rig.js": {
-      "bytes": 9322,
-      "sha256": "f52532a02d8d94d91579a3a807288b803d5c30654a7062ae958b2eb3333361e0"
+      "bytes": 10539,
+      "sha256": "33da16d8cad29e4d9a8c8e91e5b07f68c63211453e314f57b3fcb4fe1f9afa21"
     },
     "src/wildlife-state.js": {
-      "bytes": 650,
-      "sha256": "5317aeae962fa72aaa8f7b3d9fdffb6b78b0cfa77154e3d417be3a4a89bc14cb"
+      "bytes": 656,
+      "sha256": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc"
     },
     "src/wildlife.js": {
       "bytes": 55,
@@ -855,8 +947,8 @@
       "sha256": "4ad569254a0eb746b32efb842455ae3662adca2c81ec109900069b2865c30307"
     },
     "vite.config.js": {
-      "bytes": 1992,
-      "sha256": "cee4a4d504c209d71b71bc43e4c112c08fac6917c65844d19fbcbba6f34a79d1"
+      "bytes": 2020,
+      "sha256": "20736d121d693b3fdcdde50477bc94b778ed8d230ea29d900bc26fb8bf9800c3"
     }
   }
 }

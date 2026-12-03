@@ -3,8 +3,8 @@ export const WILDLIFE = [
   {
     name: "roe-doe",
     species: "deer",
-    x: -8.4,
-    z: 2,
+    x: -8.65,
+    z: -0.25,
     yaw: 1.35,
     rate: 0.87,
     period: 19.7,
@@ -13,8 +13,8 @@ export const WILDLIFE = [
   {
     name: "red-fox",
     species: "fox",
-    x: 8.4,
-    z: -2,
+    x: 8.55,
+    z: -1,
     yaw: -1.15,
     rate: 0.71,
     period: 24.3,

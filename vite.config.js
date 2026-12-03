@@ -30,6 +30,7 @@ export default defineConfig(({ mode }) => ({
           "ATTRIBUTION.md",
           "LICENSE",
           "THIRD_PARTY_NOTICES.md",
+          ".gitattributes",
         ])
           await fs.copyFile(resolve(name), resolve("dist", name));
         await fs.mkdir(resolve("dist/docs/wildlife"), { recursive: true });

@@ -1,0 +1,355 @@
+{
+  "actors": [
+    {
+      "baseline": {
+        "baseY": 1.564413933760095,
+        "clearance": 0.3361744652040757,
+        "heightRange": 0.028721188769804673,
+        "score": 2.637945477896862,
+        "visibility": {
+          "feet": 0,
+          "head": 0.6666666666666666,
+          "torso": 0.3333333333333333
+        },
+        "x": -8.4,
+        "z": 2
+      },
+      "best": [
+        {
+          "baseY": 1.420711806744521,
+          "clearance": 0.0659327031632021,
+          "heightRange": 0.16496253407824524,
+          "score": 5.835037465921754,
+          "visibility": {
+            "feet": 1,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -8.2,
+          "z": -0.25
+        },
+        {
+          "baseY": 1.388561018977204,
+          "clearance": 0.05243954840117915,
+          "heightRange": 0.06158018633745588,
+          "score": 5.827308702551433,
+          "visibility": {
+            "feet": 0.8888888888888888,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -8.45,
+          "z": -0.5
+        },
+        {
+          "baseY": 1.4109759156523567,
+          "clearance": 0.2205465398676224,
+          "heightRange": 0.05904316038553081,
+          "score": 5.7742901729478024,
+          "visibility": {
+            "feet": 0.8333333333333334,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -8.45,
+          "z": -0.25
+        },
+        {
+          "baseY": 1.411498400112254,
+          "clearance": 0.14898182754614797,
+          "heightRange": 0.2894827010624612,
+          "score": 5.710517298937539,
+          "visibility": {
+            "feet": 1,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -7.95,
+          "z": 0
+        },
+        {
+          "baseY": 1.4423368052516028,
+          "clearance": 0.27282197349751025,
+          "heightRange": 0.14786543654514905,
+          "score": 5.685467896788184,
+          "visibility": {
+            "feet": 0.8333333333333334,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -8.2,
+          "z": 0
+        },
+        {
+          "baseY": 1.272368579705396,
+          "clearance": 0.2829605993732697,
+          "heightRange": 0.37799662903190856,
+          "score": 5.622003370968091,
+          "visibility": {
+            "feet": 1,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -7.7,
+          "z": 0.25
+        },
+        {
+          "baseY": 1.3746293594395778,
+          "clearance": 0.26078920701064334,
+          "heightRange": 0.06943278024033961,
+          "score": 5.597233886426327,
+          "visibility": {
+            "feet": 0.6666666666666666,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -8.7,
+          "z": -0.5
+        },
+        {
+          "baseY": 1.4336160770165571,
+          "clearance": 0.4136616384570207,
+          "heightRange": 0.05605706940499178,
+          "score": 5.555054041706119,
+          "visibility": {
+            "feet": 0.6111111111111112,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -8.45,
+          "z": 0
+        },
+        {
+          "baseY": 1.4519819619442542,
+          "clearance": 0.377094670585051,
+          "heightRange": 0.2812644686252137,
+          "score": 5.55206886470812,
+          "visibility": {
+            "feet": 0.8333333333333334,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -7.95,
+          "z": 0.25
+        },
+        {
+          "baseY": 1.4636513491225749,
+          "clearance": 0.4850317662286184,
+          "heightRange": 0.15032934718757307,
+          "score": 5.516337319479094,
+          "visibility": {
+            "feet": 0.6666666666666666,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -8.2,
+          "z": 0.25
+        },
+        {
+          "baseY": 1.3108968950790765,
+          "clearance": 0.523802510914057,
+          "heightRange": 0.36074650979059486,
+          "score": 5.472586823542738,
+          "visibility": {
+            "feet": 0.8333333333333334,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -7.7,
+          "z": 0.5
+        },
+        {
+          "baseY": 1.232981054716508,
+          "clearance": 0.04655907213220278,
+          "heightRange": 0.3952201556337278,
+          "score": 5.438113177699606,
+          "visibility": {
+            "feet": 0.8333333333333334,
+            "head": 1,
+            "torso": 1
+          },
+          "x": -7.7,
+          "z": 0
+        }
+      ],
+      "method": "Conservative cylinder capsules, 18 skinned points per region, 3 canonical cameras; ignores alpha foliage and rocks; not perceptual visibility certification",
+      "name": "roe-doe"
+    },
+    {
+      "baseline": {
+        "baseY": 1.0135860662399048,
+        "clearance": -0.30239085716665143,
+        "heightRange": 0.005036592520802241,
+        "score": 0.014656105534981643,
+        "visibility": {
+          "feet": 0.4444444444444444,
+          "head": 1,
+          "torso": 0.5555555555555556
+        },
+        "x": 8.4,
+        "z": -2
+      },
+      "best": [
+        {
+          "baseY": 1.0340033827290025,
+          "clearance": 0.03764977796850288,
+          "heightRange": 0.00788966303896066,
+          "score": 5.992110336961039,
+          "visibility": {
+            "feet": 1,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.55,
+          "z": -1.5
+        },
+        {
+          "baseY": 1.0480268407673352,
+          "clearance": 0.25253200465946746,
+          "heightRange": 0.00982987375549671,
+          "score": 5.990170126244504,
+          "visibility": {
+            "feet": 1,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.55,
+          "z": -1.25
+        },
+        {
+          "baseY": 1.0646572787734556,
+          "clearance": 0.439213449863801,
+          "heightRange": 0.010998998531982496,
+          "score": 5.989001001468018,
+          "visibility": {
+            "feet": 1,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.55,
+          "z": -1
+        },
+        {
+          "baseY": 1.0564852231647928,
+          "clearance": 0.1752173682558873,
+          "heightRange": 0.014350162448807602,
+          "score": 5.874538726440082,
+          "visibility": {
+            "feet": 1,
+            "head": 1,
+            "torso": 0.9444444444444444
+          },
+          "x": 8.8,
+          "z": -1.25
+        },
+        {
+          "baseY": 1.096085711059407,
+          "clearance": 0.8218415322333568,
+          "heightRange": 0.04434069700593479,
+          "score": 5.8445481918829545,
+          "visibility": {
+            "feet": 0.8888888888888888,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.3,
+          "z": -0.5
+        },
+        {
+          "baseY": 1.0301953428943855,
+          "clearance": 0.16378680067352305,
+          "heightRange": 0.010161052868197906,
+          "score": 5.712061169354024,
+          "visibility": {
+            "feet": 0.7222222222222222,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.3,
+          "z": -1.5
+        },
+        {
+          "baseY": 1.043139552839044,
+          "clearance": 0.3756061944553324,
+          "heightRange": 0.02604183509218605,
+          "score": 5.6961803871300365,
+          "visibility": {
+            "feet": 0.7222222222222222,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.3,
+          "z": -1.25
+        },
+        {
+          "baseY": 1.0587006378395798,
+          "clearance": 0.5111720736177108,
+          "heightRange": 0.026041835092185828,
+          "score": 5.6961803871300365,
+          "visibility": {
+            "feet": 0.7222222222222222,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.3,
+          "z": -1
+        },
+        {
+          "baseY": 1.076494433105643,
+          "clearance": 0.6578486433242461,
+          "heightRange": 0.0287542691833087,
+          "score": 5.693467953038914,
+          "visibility": {
+            "feet": 0.7222222222222222,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.3,
+          "z": -0.75
+        },
+        {
+          "baseY": 1.0835083668825711,
+          "clearance": 0.544720864689682,
+          "heightRange": 0.011448030043508028,
+          "score": 5.655218636623159,
+          "visibility": {
+            "feet": 1,
+            "head": 1,
+            "torso": 0.8333333333333334
+          },
+          "x": 8.55,
+          "z": -0.75
+        },
+        {
+          "baseY": 1.1114574848586996,
+          "clearance": 0.8527096240821793,
+          "heightRange": 0.1693684111813315,
+          "score": 5.552853811040891,
+          "visibility": {
+            "feet": 0.7222222222222222,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.05,
+          "z": -0.25
+        },
+        {
+          "baseY": 1.1321295821555637,
+          "clearance": 0.629515561130035,
+          "heightRange": 0.17453988792013597,
+          "score": 5.5476823343020865,
+          "visibility": {
+            "feet": 0.7222222222222222,
+            "head": 1,
+            "torso": 1
+          },
+          "x": 8.05,
+          "z": 0
+        }
+      ],
+      "method": "Conservative cylinder capsules, 18 skinned points per region, 3 canonical cameras; ignores alpha foliage and rocks; not perceptual visibility certification",
+      "name": "red-fox"
+    }
+  ],
+  "capsules": 104
+}

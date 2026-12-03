@@ -1,0 +1,38 @@
+{
+  "capsules": 104,
+  "method": "Conservative cylinder capsules, 18 skinned points per region, 3 canonical cameras; ignores alpha foliage and rocks; not perceptual visibility certification",
+  "actors": [
+    {
+      "name": "roe-doe",
+      "baseline": {
+        "baseY": 1.4008108209677228,
+        "clearance": 0.3652455557249869,
+        "heightRange": 0.06405255087960882,
+        "score": 5.547058560231502,
+        "visibility": {
+          "feet": 0.6111111111111112,
+          "head": 1,
+          "torso": 1
+        },
+        "x": -8.65,
+        "z": -0.25
+      }
+    },
+    {
+      "name": "red-fox",
+      "baseline": {
+        "baseY": 1.0646572787734556,
+        "clearance": 0.4392134498638078,
+        "heightRange": 0.010985533397195546,
+        "score": 5.9890144666028045,
+        "visibility": {
+          "feet": 1,
+          "head": 1,
+          "torso": 1
+        },
+        "x": 8.55,
+        "z": -1
+      }
+    }
+  ]
+}

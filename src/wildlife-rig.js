@@ -105,18 +105,56 @@ export function createStance(actor, mesh) {
     const minY = Math.min(...samples.map((v) => v.y)),
       soleIndices = samples.filter((v) => v.y < minY + 0.006).map((v) => v.i);
     const joint = bone.getWorldPosition(new THREE.Vector3()),
-      offset = joint.y - minY,
       target = joint.clone();
-    const restSoleClearance = Math.min(
-      ...samples.filter((v) => soleIndices.includes(v.i)).map((v) => v.height),
+    // Select the anatomical sole before tilting it; selecting lowest world-Y
+    // vertices after tilting would hide an elevated toe from diagnostics.
+    const epsilon = 0.001;
+    const terrainNormal = new THREE.Vector3(
+      -(
+        terrainY(joint.x + epsilon, joint.z) -
+        terrainY(joint.x - epsilon, joint.z)
+      ) /
+        (2 * epsilon),
+      1,
+      -(
+        terrainY(joint.x, joint.z + epsilon) -
+        terrainY(joint.x, joint.z - epsilon)
+      ) /
+        (2 * epsilon),
+    ).normalize();
+    const bodyUp = new THREE.Vector3(0, 1, 0).applyQuaternion(
+      actor.getWorldQuaternion(new THREE.Quaternion()),
     );
-    target.y -= restSoleClearance;
-    const restRotation = bone.getWorldQuaternion(new THREE.Quaternion()),
+    const restRotation = new THREE.Quaternion()
+      .setFromUnitVectors(bodyUp, terrainNormal)
+      .multiply(bone.getWorldQuaternion(new THREE.Quaternion()));
+    bone.parent.getWorldQuaternion(qParent).invert();
+    bone.quaternion.copy(qParent).multiply(restRotation);
+    bone.updateMatrixWorld(true);
+    mesh.skeleton.update();
+    let restSoleClearance = Infinity,
+      rotatedMinY = Infinity;
+    for (const i of soleIndices) {
+      mesh.getVertexPosition(i, p).applyMatrix4(mesh.matrixWorld);
+      restSoleClearance = Math.min(restSoleClearance, p.y - terrainY(p.x, p.z));
+      rotatedMinY = Math.min(rotatedMinY, p.y);
+    }
+    const offset = joint.y - rotatedMinY,
       links = [];
+    target.y -= restSoleClearance;
     let parent = bone.parent;
     for (let j = 0; j < 3 && parent?.isBone; j++, parent = parent.parent)
       links.push(parent);
-    return { name, bone, links, target, offset, soleIndices, restRotation };
+    return {
+      name,
+      bone,
+      links,
+      target,
+      offset,
+      soleIndices,
+      restRotation,
+      terrainNormal,
+    };
   });
   function solve() {
     for (const f of feet) {
@@ -160,6 +198,7 @@ export function createStance(actor, mesh) {
         target: f.target.toArray(),
         targetError: position.distanceTo(f.target),
         soleOffset: f.offset,
+        terrainNormal: f.terrainNormal.toArray(),
         soleSamples: distances.length,
         minSoleHeight: Math.min(...distances),
         maxSoleHeight: Math.max(...distances),

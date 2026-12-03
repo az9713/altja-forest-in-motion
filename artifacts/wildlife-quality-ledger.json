@@ -15,68 +15,49 @@
     "successiveCompleteIterationsWithoutAnyBestScoreImprovement": 5,
     "requireSubstantiveAttemptPerIteration": true
   },
-  "bestScores": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null
-  ],
+  "bestScores": [null, 2, null, 2, 3, 3],
   "plateauCount": 0,
   "milestones": [
     {
       "id": "M00",
       "review": "docs/wildlife/reviews/m00-baseline.json",
-      "scores": [
-        "U",
-        0,
-        "U",
-        0,
-        "U",
-        0
-      ],
+      "scores": ["U", 0, "U", 0, "U", 0],
       "completeCandidate": false
     },
     {
       "id": "M01",
       "review": "docs/wildlife/reviews/m01-probe.json",
-      "scores": [
-        "U",
-        2,
-        "U",
-        1,
-        2,
-        2
-      ],
+      "scores": ["U", 2, "U", 1, 2, 2],
       "completeCandidate": false
     },
     {
       "id": "M02",
       "review": "docs/wildlife/reviews/m02-shared.json",
-      "scores": [
-        "U",
-        2,
-        "U",
-        2,
-        2,
-        2
-      ],
+      "scores": ["U", 2, "U", 2, 2, 2],
       "completeCandidate": false
     },
     {
       "id": "M03",
       "review": "docs/wildlife/reviews/m03-films.json",
-      "scores": [
-        "U",
-        2,
-        "U",
-        2,
-        "U",
-        3
-      ],
+      "scores": ["U", 2, "U", 2, "U", 3],
       "completeCandidate": false
+    },
+    {
+      "id": "M04",
+      "review": "docs/wildlife/reviews/m04-published.json",
+      "scores": ["U", 2, "U", 2, 3, 3],
+      "completeCandidate": true,
+      "kind": "baseline"
     }
   ],
-  "completeIterations": []
+  "completeIterations": [
+    {
+      "id": "M04",
+      "kind": "baseline",
+      "scores": ["U", 2, "U", 2, 3, 3],
+      "plateauCount": 0,
+      "sourceCommit": "6b91f1456819f9194a4b669b90f3bf2644888c98",
+      "pagesCommit": "8958d521dfef93a47c7b15d21a4d2f9bea1db8bc"
+    }
+  ]
 }
