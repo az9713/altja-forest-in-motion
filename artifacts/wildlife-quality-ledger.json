@@ -15,51 +15,121 @@
     "successiveCompleteIterationsWithoutAnyBestScoreImprovement": 5,
     "requireSubstantiveAttemptPerIteration": true
   },
-  "bestScores": [null, 2, null, 2, 3, 3],
-  "plateauCount": 0,
+  "bestScores": [
+    null,
+    2,
+    null,
+    2,
+    3,
+    3
+  ],
+  "plateauCount": 1,
   "milestones": [
     {
       "id": "M00",
       "review": "docs/wildlife/reviews/m00-baseline.json",
-      "scores": ["U", 0, "U", 0, "U", 0],
+      "scores": [
+        "U",
+        0,
+        "U",
+        0,
+        "U",
+        0
+      ],
       "completeCandidate": false
     },
     {
       "id": "M01",
       "review": "docs/wildlife/reviews/m01-probe.json",
-      "scores": ["U", 2, "U", 1, 2, 2],
+      "scores": [
+        "U",
+        2,
+        "U",
+        1,
+        2,
+        2
+      ],
       "completeCandidate": false
     },
     {
       "id": "M02",
       "review": "docs/wildlife/reviews/m02-shared.json",
-      "scores": ["U", 2, "U", 2, 2, 2],
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        2,
+        2
+      ],
       "completeCandidate": false
     },
     {
       "id": "M03",
       "review": "docs/wildlife/reviews/m03-films.json",
-      "scores": ["U", 2, "U", 2, "U", 3],
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        "U",
+        3
+      ],
       "completeCandidate": false
     },
     {
       "id": "M04",
       "review": "docs/wildlife/reviews/m04-published.json",
-      "scores": ["U", 2, "U", 2, 3, 3],
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
       "completeCandidate": true,
       "kind": "baseline"
     },
     {
       "id": "M05",
       "review": "docs/wildlife/reviews/m05-refined.json",
-      "scores": ["U", 2, "U", 2, 3, 3],
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
       "completeCandidate": true,
       "kind": "refinement"
     },
     {
       "id": "M06",
       "review": "docs/wildlife/reviews/m06-refined.json",
-      "scores": ["U", 2, "U", 2, 3, 3],
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "completeCandidate": true,
+      "kind": "refinement"
+    },
+    {
+      "id": "M07",
+      "review": "docs/wildlife/reviews/m07-refined.json",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
       "completeCandidate": true,
       "kind": "refinement"
     }
@@ -68,7 +138,14 @@
     {
       "id": "M04",
       "kind": "baseline",
-      "scores": ["U", 2, "U", 2, 3, 3],
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
       "plateauCount": 0,
       "sourceCommit": "6b91f1456819f9194a4b669b90f3bf2644888c98",
       "pagesCommit": "8958d521dfef93a47c7b15d21a4d2f9bea1db8bc"
@@ -76,7 +153,14 @@
     {
       "id": "M05",
       "kind": "refinement",
-      "scores": ["U", 2, "U", 2, 3, 3],
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
       "improvedDimensions": [],
       "plateauCount": 1,
       "sourceCommit": "6cfb1a6e952f56f12bdb5c18931f9103ae55641b",
@@ -87,15 +171,43 @@
     {
       "id": "M06",
       "kind": "refinement",
-      "scores": ["U", 2, "U", 2, 3, 3],
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
       "improvedDimensions": [],
-      "improvedFacets": ["liveWorld.visualContinuity"],
+      "improvedFacets": [
+        "liveWorld.visualContinuity"
+      ],
       "plateauCount": 0,
       "sourceCommit": "c43ad75ce637ced9b838b12b338d9cc082f4dd8a",
       "pagesCommit": "7f0ad5f28f68f510f6e27401d6bc6ee7a03da8da",
       "attempt": "Authored-pose restoration fixes repeated-time and paused head drift; both complete films rerendered and published",
       "review": "docs/wildlife/reviews/m06-refined.json",
       "historicalAdjudication": "M05 reproduced the same pause defect in M04, superseding M04's broad live-continuity assumption. Corrected live facet baseline1 improves to3 in M06. Film3 must not mask this live recovery; historical reports remain unchanged."
+    },
+    {
+      "id": "M07",
+      "kind": "refinement",
+      "scores": [
+        "U",
+        2,
+        "U",
+        2,
+        3,
+        3
+      ],
+      "improvedDimensions": [],
+      "improvedFacets": [],
+      "plateauCount": 1,
+      "sourceCommit": "baad2f10553c0d95df7dd89ae7cd8e85e6e1c7f6",
+      "pagesCommit": "8ddb003f59d1ebbc459e53357dbfdc236faaba7a",
+      "attempt": "Published broken-patch river foam refinement",
+      "review": "docs/wildlife/reviews/m07-refined.json"
     }
   ],
   "bestFacetScores": {
@@ -105,8 +217,17 @@
     "auditoryContinuity": null
   },
   "bestPerArtifactFacetScores": {
-    "summerFilm": {"visualFidelity": 2, "visualContinuity": 3},
-    "seasonalFilm": {"visualFidelity": 2, "visualContinuity": 3},
-    "liveWorld": {"visualFidelity": 2, "visualContinuity": 3}
+    "summerFilm": {
+      "visualFidelity": 2,
+      "visualContinuity": 3
+    },
+    "seasonalFilm": {
+      "visualFidelity": 2,
+      "visualContinuity": 3
+    },
+    "liveWorld": {
+      "visualFidelity": 2,
+      "visualContinuity": 3
+    }
   }
 }

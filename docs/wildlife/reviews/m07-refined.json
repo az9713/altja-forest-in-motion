@@ -1,0 +1,70 @@
+{
+  "milestone": "M07",
+  "name": "Published broken-patch river foam refinement",
+  "reviewDate": "2026-12-03",
+  "reviewer": "Independent Codex reviewer agent /root/review_m07",
+  "notAHumanExpertReview": true,
+  "sourceCommit": "baad2f10553c0d95df7dd89ae7cd8e85e6e1c7f6",
+  "pagesCommit": "8ddb003f59d1ebbc459e53357dbfdc236faaba7a",
+  "scope": "Frozen M07 source, both complete publicly served films, matched summer water images, winter image, live public shader/control check, published documentation and fresh CI. M08 workspace experiments excluded.",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "axes": ["sensoryFidelity", "physicalEcologicalCredibility", "continuityIdentity", "artisticFitness", "operationalFitness", "explanatoryIntegrity"],
+  "aggregateScores": ["U", 2, "U", 2, 3, 3],
+  "aggregation": "Minimum applicable assessment across films/live/docs. Required unknown auditory components remain U; scores are not averaged.",
+  "provisionalVisualOnlyScore": 2,
+  "provisionalVisualContinuityScore": 3,
+  "provisionalFilmVisualContinuityScore": 3,
+  "provisionalLiveVisualContinuityScore": 3,
+  "audioPerceptuallyAuditioned": false,
+  "allDimensionsFour": false,
+  "qualityAcceptancePassed": false,
+  "artifactDeliveryComplete": true,
+  "eligibleForCompletedCandidatePlateauCount": true,
+  "substantiveRefinementAttemptVerified": true,
+  "isCompleteCandidateBaseline": false,
+  "isNonImprovingRefinementIteration": true,
+  "recommendedPlateauCountAfterThisReview": 1,
+  "plateauEligibilityReason": "M07 changes a dominant visible water defect, rerenders and publishes both full films plus the shared live shader, and adds matched comparisons, equations and current source. The attempt is substantive. Less parallel combing is a qualitative improvement within visual grade2; remaining readily visible card geometry, simplified animals and artificial winter snow prevent artifact visual3. No aggregate or per-artifact scored facet rises above the corrected M06 baseline. Counter advances from M06 reset0 to1; this is not an exceptional-quality certification.",
+  "comparisonWithM06": {
+    "previousScores": ["U", 2, "U", 2, 3, 3],
+    "currentScores": ["U", 2, "U", 2, 3, 3],
+    "improvedAggregateAxes": [],
+    "improvedAssessedFacets": [],
+    "regressedAggregateAxes": [],
+    "qualitativeWithinGradeImprovements": ["The matched five-second summer image replaces long parallel foam streaks with shorter broken patches.", "Clear reflected water remains between the obstacle-local white patches.", "Current water equations and source are now distinguished from the historical original shader."],
+    "historicalAdjudicationRetained": "M06's independently demonstrated live pause recovery1to3 and plateau reset0 remain valid. M07 does not reverse that correction."
+  },
+  "perArtifact": {
+    "summerFilm": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U"},
+    "seasonalFilm": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U"},
+    "liveWorld": {"scores": ["U", 2, "U", 2, 3, 3], "visualFidelity": 2, "visualContinuity": 3, "auditoryFidelity": "U", "audioContinuity": "U", "evidenceLimit": "Directly checked public scene readiness, new shader coordinates, visible water and native Pause. Unchanged actor/clock code and M06 review support retained continuity3; no new full free-navigation/LOD/contact or device sweep."},
+    "documentation": {"applicableScores": {"operationalFitness": 3, "explanatoryIntegrity": 3}, "evidence": "Served bytes equal frozen17-equation document with14 matching source excerpts and1footer. CI independently confirmed canonical provenance before npmci/verify/build. No independent full film rerender or unfamiliar-reader learning study."}
+  },
+  "observations": {
+    "sensoryFidelity": "Matched native1080p before/after images and public film views confirm less combed whitewater. New patches look softer and less directional, with clear canopy reflection gaps; they still read as a flat animated surface treatment rather than fully resolved shallow turbulent water. Alpha foliage cards, simplified smooth animal shapes and strongly constructed/faceted winter snow remain conspicuous. These are noticeable compromises, so each artifact visual2 remains appropriate rather than3(minor defects only). Audio was enabled during playback but not perceptually auditioned; combinedU.",
+    "physicalEcologicalCredibility": "New rock-normalized elliptical masks place stronger foam near upstream rims and widening downstream wakes. Shader dimensions/time and documented approximations match code. This improves local suggestion of current around obstacles but does not transport foam mass, solve elevation/velocity or enforce fluid boundaries. Existing fixed-support animal stance lacks anatomical limits/forces/full collision coverage. Regional species interpretation and contact evidence unchanged;2.",
+    "continuityIdentity": "Both public movies ran to ended with288/960browserframes. Stable landmarks, camera and seasonal clocks are unchanged in frozen source; no new scene swap or discontinuous time function was introduced. Public live new shader loaded and Pause toggled successfully. Visual3 retained using these checks and M06's unchanged actor idempotence evidence. No new exhaustive final-pose derivative or furLOD sweep; acoustic continuity unassessed, so combinedU.",
+    "artisticFitness": "The calmer patch structure improves the river's focal treatment while retaining Altja framing and atmosphere. Both animals remain peripheral and small, particularly fox; their discoverability and convincing form are not materially changed. Winter's bare repeated trunks, broad snow sheets and low-detail animal silhouettes still weaken the natural scene.2.",
+    "operationalFitness": "Summer and seasonal public1080p players completed without media errors. Seasonal browser reported3droppedframes during this uncontrolled desktop run, not an encoded frame-loss claim or a portable performance regression. Complete served file hashes match audits and both endpoints return206/1024bytes. Native live Pause and new shader present. Declared device coverage and independent reproduction remain limited;3.",
+    "explanatoryIntegrity": "Section7a correctly links elliptical obstacle coordinates, spatial diversion, time-advection, bounded downstream wake modulation and fwidth-based detail attenuation to src/water.js. It explicitly says procedural shading rather than Navier-Stokes simulation and does not claim mass transport or calibrated physics. The original journey labels its older foam equations historical. All14embedded excerpts match frozen source, served document matches exactly, and fresh CI checks canonical bytes before rebuilding. Useful explanation remains3 without independent full reconstruction or unfamiliar-reader validation."
+  },
+  "independentEvidence": {
+    "browser": "Chrome extension browser1 temporary tab990473600; closed after checks. No remaining test-page modifications.",
+    "summerPlayback": {"ended": true, "time": 12, "duration": 12, "totalFrames": 288, "droppedFrames": 0, "waitingObserved": 0, "stalledObserved": 0, "errorEventsObserved": 0, "mediaError": null, "muted": false, "instrumentationLimit": "Event listeners were installed around10.02seconds; event counters do not cover the first10seconds. Complete playback/end state and total-frame count were observed."},
+    "seasonalPlayback": {"ended": true, "time": 40, "duration": 40, "totalFrames": 960, "droppedFrames": 3, "waiting": 0, "stalled": 0, "errorEvents": 0, "mediaError": null, "muted": false, "instrumentation": "Listeners installed before Play."},
+    "liveScene": {"ready": true, "newPatchShaderCoordinatesPresent": true, "nativePauseToggledTrue": true, "performanceBenchmark": false},
+    "nativeImagesInspected": ["artifacts/wildlife/m07/water-before.jpg", "artifacts/wildlife/m07/water-after.jpg", "artifacts/wildlife/m07/winter.jpg"],
+    "integrity": "artifacts/wildlife/m07/review-integrity.json; both complete public files streamed and SHA256/bytes compared,206range checked, all14source excerpts and published document compared with frozencommit.",
+    "freshCheckoutCI": {"run": 47138705550, "headSha": "baad2f10553c0d95df7dd89ae7cd8e85e6e1c7f6", "conclusion": "success", "canonicalProvenanceBeforeBuild": true, "npmCiVerifyBuild": true},
+    "suppliedNotRepeated": ["Full explicit-time capture manifests and FFmpeg decode/audio audit", "M06 repeated-time skeletal matrix tests and contact sweeps", "Full controlled live camera/season/performance diagnostics from earlier milestones"]
+  },
+  "findings": [
+    {"severity": "high", "primaryDimension": "sensoryFidelity", "title": "Dominant natural forms still show substantial synthetic compromises", "recommendation": "Retain less-combed water, then address readable animal anatomy/fur and foliage/snow structure with matched-camera images and encoded motion. Do not infer photographic fidelity from map size or shader complexity."},
+    {"severity": "high", "primaryDimension": "physicalEcologicalCredibility", "title": "Foot planting still lacks anatomical pose constraints", "recommendation": "Compare final skinned joint/sole/body behavior against authored motion while regularizing bend directions; preserve actual contact evidence and inspect close views."},
+    {"severity": "medium", "primaryDimension": "artisticFitness", "title": "Small peripheral wildlife remains easy to overlook", "recommendation": "Use an unfamiliar-viewer discoverability test; improve readable encounters while retaining landmarks, native scale and restrained pacing."},
+    {"severity": "medium", "primaryDimension": "continuityIdentity", "title": "Perceptual audio and complete LOD/derivative behavior remain unassessed", "recommendation": "Keep required auditory componentsU; audition the actual mix and inspect camera passes across furLOD and final blended skinning seams before claiming4."}
+  ],
+  "noNewReleaseBlockingFunctionalBugFoundInDocumentedDefaultWorkflow": true,
+  "limitations": ["No perceptual audio audition or blinded human assessment.", "No independent fresh-checkout full52-second render; public full-film delivery and source integrity checked.", "No new controlled GPU/device benchmark, physical phone or complete navigation/LOD sweep.", "Full browser playback completion does not prove every frame seam-free; visual checks sampled the public views and native comparison images.", "Summer event instrumentation began late; only its end state/quality totals cover full playback.", "Public URLs may advance; frozen commits define the reviewed candidate."],
+  "nextMilestonePriority": "Preserve the water improvement and pause correction; refine the visibly awkward animal stance or another dominant perceptual limitation. Plateau1 of5; neither stopping condition is met."
+}
