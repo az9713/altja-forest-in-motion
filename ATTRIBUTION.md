@@ -47,3 +47,7 @@ imagegen tool. Exact prompts are in `artifacts/generation-prompts.md`. The six
 `artifacts/generated-originals/`; the scene consumes 2048 × 2048 WebP delivery
 maps. `artifacts/asset-manifest.json` records the dimensions and conversion
 settings, and `artifacts/provenance.json` records SHA-256 file hashes.
+
+## Wildlife additions
+
+Native Roe Deer v1 and Red Fox v1 models are by [tevy](https://tevy.dev/), released under CC0 1.0. Their original binaries and embedded maps retain that status as an exception to the reference-derived media policy. The deer is adapted at runtime to a doe by removing its antlers. Poses, leg supports, seasonal fur color, placement and sound design are project additions. [Wildlife provenance](docs/wildlife/SOURCES.md) records sources and limitations. Composite forest films and screenshots retain the project's CC BY-SA 4.0 policy and Margus Opp credit.

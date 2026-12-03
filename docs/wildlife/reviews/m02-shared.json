@@ -1,0 +1,57 @@
+{
+  "milestone": "M02",
+  "name": "Shared wildlife behavior, supports, coat and sound prototype",
+  "reviewDate": "2026-12-03",
+  "reviewer": "Independent Codex reviewer agent /root/review_m02",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "scope": "Frozen 18-second summer proof, M02 source snapshots, saved close/seasonal views, contact aggregate, capture manifest and current wildlife provenance. Not a review of completed films, deployed players, the complete live world, or final documentation.",
+  "notAHumanExpertReview": true,
+  "eligibleForCompletedCandidatePlateauCount": false,
+  "plateauEligibilityReason": "M02 is a prototype. Both complete updated films and a fully documented, operationally verified delivery candidate do not exist in this evidence set.",
+  "axes": ["sensoryFidelity", "physicalEcologicalCredibility", "continuityIdentity", "artisticFitness", "operationalFitness", "explanatoryIntegrity"],
+  "prototypeScores": ["U", 2, "U", 2, 2, 2],
+  "provisionalVisualOnlyScore": 2,
+  "audioPerceptuallyAuditioned": false,
+  "allDimensionsFour": false,
+  "releaseReady": false,
+  "observations": {
+    "sensoryFidelity": "Independently decoded native MP4 frames were examined in a six-time overview and enlarged diagnostic crops. The doe now exposes readable head/torso during much of the movie, but foreground timber conceals feet and a trunk masks its rear. The fox is identifiable but very small. The off-path fox-close image shows smooth, saturated orange surfaces with a toy-like appearance rather than detailed fur. The supplied doe close view is largely occluded by trunk/leaves and cannot establish anatomy or material quality. Foliage cards and long water streaks remain visible. Visual-only score2. The AAC signal was decoded/measured, but natural timbre, audible loop seams and rustle balance were not perceptually auditioned: combined sensory scoreU.",
+    "physicalEcologicalCredibility": "The source documents two regionally plausible species, native metre scale, a doe adaptation, restrained bank behavior and no asserted species calls. Both actors keep fixed world-space supports rather than sliding a locomotion clip over terrain. Saved aggregate reports worst joint-target error0.000757844m, minimum sampled sole clearance-0.000473861m and maximum0.009750782m. These improve materially on M01 evidence, but compare selected skinned sole vertices to analytic groundY, not the actual triangulated visible terrain or snow. This aggregate does not establish whole-body clearance from timber/roots, joint-limit validity or contact at all times. Feet are partly hidden in the movie. Score2.",
+    "continuityIdentity": "Six decoded times spanning18seconds show stable identities and landmarks, with changed head poses and no coarse teleport evident. This duration exceeds two idle cycles at both authored rates. Independent Meshopt/accessor decoding found first/last idle and graze translations identical and normalized quaternion endpoint differences below6e-8rad for both species: useful C0 pose-loop evidence. It does not test endpoint velocities, blended IK continuity, uninterrupted normal-speed motion, audio seams, interrupted live seasons or a complete four-season output. The non-summer seasonal JPGs predate the corrected summer/contact evidence. Full required continuity remainsU.",
+    "artisticFitness": "Both animals can now be identified in the wide film once their bank positions are noticed, and the doe clearly changes browsing/head pose. This improves M01's concealed brown patch. The forest remains dominant. The fox is still a tiny detail, the deer loses readable lower limbs to timber, and the close doe view is unusable as an encounter view. Small placement/occlusion changes need to make wildlife discoverable at normal viewing size without enlarging animals or replacing the established composition. Score2.",
+    "operationalFitness": "Independent FFprobe and full FFmpeg decode confirm18.000seconds,432frames,1280x720,24fps,H.264/yuv420p,AAC48kHz stereo. A valid encoded prototype is present. Its manifest records69.70seconds of explicit-time capture and162calls/3675391pass-counted triangles; this is neither real-time frame-rate evidence nor a portable device benchmark. README playback of both updated films, reliable live controls, actual input response, load/frame-time distributions and off-path runtime operation were not independently verified here. Prototype delivery score2; full operational fitnessU.",
+    "explanatoryIntegrity": "SOURCES.md distinguishes imported native models from imagegen textures, explains the antler-free doe, lists original and adapted triangle counts, accurately separates2K color/1K normal/512roughness maps, records CC0 sources and decoder licensing, labels sound as synthetic and identifies kinematic rather than force simulation. Frozen source connects these claims to implementation. The contact aggregate lacks a preserved sample/time log or standalone reproducer, source snapshots are not a self-contained build, and complete equations/export instructions/current seasonal evidence/final publication are still pending. Score2."
+  },
+  "deliveryEvidence": {
+    "file": "artifacts/wildlife/m02/probe.mp4",
+    "sha256": "f1d4baf376190896f83450a2479117ce0c4543a74aebfa2201a0b2ce77426e5f",
+    "bytes": 12476396,
+    "durationSeconds": 18,
+    "width": 1280,
+    "height": 720,
+    "fps": "24/1",
+    "decodedVideoFrames": 432,
+    "audioSampleRate": 48000,
+    "audioChannels": 2,
+    "audioPeakDb": -6.8,
+    "signalMeasurementIsNotPerceptualAudition": true,
+    "decodedOverviewSampleTimesApproxSeconds": [0, 3, 6, 9, 12, 15],
+    "diagnosticCropsAreEnlargedAndNotExtraNativeDetail": true
+  },
+  "independentClipEndpointCheck": {
+    "method": "Parsed original GLB JSON/BIN; decoded EXT_meshopt_compression; read float and normalized integer animation accessors with their byte strides; compared first/last translation vectors and normalized rotation quaternions for idle/graze.",
+    "idleDurationSeconds": 6.0333333015441895,
+    "grazeDurationSeconds": 5.0333333015441895,
+    "maximumEndpointTranslationDifferenceM": 0,
+    "maximumEndpointQuaternionAngleRadians": 5.960464477539063e-8,
+    "certifiesVelocityOrAudioContinuity": false
+  },
+  "findings": [
+    {"severity": "high", "dimension": 4, "title": "Encounter readability remains constrained by timber and scale in frame", "recommendation": "Expose head, torso and a meaningful support silhouette across the original camera path. Inspect off-path views and all head-down poses. Keep native animal scale; use a genuine gap rather than scaling animals or moving established landmarks."},
+    {"severity": "high", "dimension": 1, "title": "Native texture resolution does not yield convincing fur", "recommendation": "Improve grazing-angle fur/silhouette and subtle color/roughness variation, then inspect close views and the encoded films. Preserve temporal antialiasing/stability; procedural noise alone is not proof of realistic fur."},
+    {"severity": "medium", "dimension": 2, "title": "Submillimetre analytic contact is narrower than visible-world contact", "recommendation": "Compare skinned sole points to the actual sampled terrain mesh and visible winter support surface, retain sweep times/method, and check body/limb clearance from roots and timber."},
+    {"severity": "medium", "dimension": 3, "title": "Loop endpoint agreement is only a partial continuity test", "recommendation": "Check final blended/IK pose displacement around native loop boundaries, then review normal-speed output with sound and interrupted seasonal controls. Preserve the distinction between C0 and C1 evidence."},
+    {"severity": "medium", "dimension": 6, "title": "Evidence versions and reproduction remain incomplete", "recommendation": "Regenerate seasonal/close diagnostic views from the final source, attach a source hash manifest and repeatable audit/capture commands, and retain candidate-specific review evidence."}
+  ],
+  "nextMilestonePriority": "Finish a complete pair of films/live-world/documentation candidate after the highest-impact fur/readability and actual-terrain support fixes; do not count prototype reviews toward a five-iteration plateau."
+}

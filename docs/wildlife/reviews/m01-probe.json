@@ -1,0 +1,109 @@
+{
+  "milestone": "M01",
+  "name": "First native 3D wildlife proof",
+  "reviewDate": "2026-12-03",
+  "timezone": "America/Los_Angeles",
+  "reviewer": "Independent Codex reviewer agent /root/review_m01",
+  "rubric": "public/wildlife-brief-and-rubric.html#rubric",
+  "scope": "Frozen five-second proof, frozen implementation snapshots, diagnostics and source/provenance documentation. This is not the completed pair of films or a complete live-world assessment.",
+  "notAHumanExpertReview": true,
+  "eligibleForCompletedCandidatePlateauCount": false,
+  "plateauEligibilityReason": "This is a single-animal short prototype, not a complete wildlife delivery candidate or a substantive complete-candidate refinement iteration.",
+  "axes": [
+    "sensoryFidelity",
+    "physicalEcologicalCredibility",
+    "continuityIdentity",
+    "artisticFitness",
+    "operationalFitness",
+    "explanatoryIntegrity"
+  ],
+  "prototypeScores": ["U", 2, "U", 1, 2, 2],
+  "provisionalVisualOnlyScore": 2,
+  "observations": {
+    "sensoryFidelity": "The native-resolution final JPEG and independently decoded MP4 frames at 0, 2.5 and 4.8 seconds were viewed. A small brown deer is visible on the far left, roughly a 50-by-40-pixel region, with much of its head/antlers and some legs concealed by the trunk and understory. The model's texture/anatomical detail cannot be fairly certified from this framing. Global forest images retain flat foliage cards and very streaked water. Visual-only quality is provisionally 2/4. Audio signal exists, but timbre was not perceptually auditioned; the combined sensory axis is U.",
+    "physicalEcologicalCredibility": "Park and species references support roe-deer regional plausibility and woodland behavior. The probe uses an idle buck, not a translating animal, so it avoids an unsupported walk-speed claim. The snapshot has no terrain-aware contact correction, and the reported hoof-joint heights are 0.0428 to 0.0867 m above terrain. Those are joint positions, not soles: they prove neither floating nor correct contact. Small idle motion and occlusion prevent visual verification of all planted feet. Seasonal coat/antler behavior is explicitly unfinished. Functional but compromised: 2/4.",
+    "continuityIdentity": "The deer remains a consistent brown animal beside the same left-bank trunk in the three decoded frames, and frozen code samples AnimationMixer at explicit absolute times. These are useful continuity indications. The five-second proof is shorter than the 6.033-second idle clip, so it does not test the clip's loop seam. Full normal-speed audio-inclusive playback, interruptions, off-path behavior and cross-season continuity were not independently assessed; U.",
+    "artisticFitness": "The encounter exists, improving on an empty scene, but it is not yet reliably readable. Its small size and head/trunk silhouette merger make it easy to miss or interpret as a brown patch. The forest remains dominant, but restraint has become concealment. A user should not need to be told where the only animal is. Major visible framing defect: 1/4.",
+    "operationalFitness": "Fresh FFprobe decode confirms a 5.000-second 1280x720 24-fps H.264/yuv420p proof with 120 decoded video frames and AAC stereo 48 kHz. Full decode/extraction succeeded. This supports functional video delivery, not browser seeking, UI accessibility, live input response or a cross-device performance claim; 2/4 for the proof. Live runtime/off-path operational fitness remains U.",
+    "explanatoryIntegrity": "SOURCES.md distinguishes regional plausibility from a witnessed visit to this river, records pinned asset URLs and CC0 declarations, identifies original idle clips, explains permanent understory editing, and explicitly labels contact/seasonal gaps. Independent GLB inspection matched the vendor SHA-256, 1,215,616 bytes, 12,400 triangles, one 29-joint skin, 2048-square color map, 1024-square normal map and 512-square roughness map. The asset is native skinned geometry, not a photo billboard. The mathematical behavior/contact methods, exact reproducible wildlife export recipe, full candidate evidence, updated distribution attribution and new README delivery are still incomplete. 2/4 at prototype scope."
+  },
+  "deliveryEvidence": {
+    "file": "artifacts/wildlife/m01/probe.mp4",
+    "sha256": "513d62a654d9ba8d5f6d3c24b97bc427ebba0e5b205f118d8113c1e993eae9fb",
+    "durationSeconds": 5,
+    "width": 1280,
+    "height": 720,
+    "fps": "24/1",
+    "decodedVideoFrames": 120,
+    "bytes": 5472971,
+    "audioMeanDb": -21,
+    "audioPeakDb": -7.1,
+    "audioMeasurementsAreNotAPerceptualAudition": true
+  },
+  "globalDeliveryStatus": {
+    "completeUpdatedSummerFilm": false,
+    "completeUpdatedSeasonalFilm": false,
+    "sharedWildlifePresentInSource": true,
+    "independentOffPathRuntimeCheck": false,
+    "seasonalWildlifeTreatment": false,
+    "completeDocumentationAndPublication": false,
+    "globalAggregateScores": null,
+    "globalAggregateReason": "No complete-candidate review was performed at M01. Prototype scores must not be substituted for the full delivered films/live-world aggregate.",
+    "allDimensionsFour": false,
+    "releaseReady": false
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "dimension": 4,
+      "title": "The only wildlife encounter is too concealed to carry the brief",
+      "evidence": "Final JPEG and decoded MP4 frames at 0, 2.5 and 4.8 seconds: small left-edge deer, head/antlers merging with foreground trunk silhouette.",
+      "recommendation": "Move or orient the encounter into a gap that exposes head, torso and some feet across the entire existing camera path. Check a projected silhouette/visibility contract at multiple times. Preserve believable native scale rather than enlarging the animal to compensate."
+    },
+    {
+      "severity": "medium",
+      "dimension": 2,
+      "title": "Joint heights are not contact validation",
+      "evidence": "diagnostics.json reports hoof-bone origins and source update() only advances the imported mixer.",
+      "recommendation": "Define skinned sole/contact proxies, measure signed terrain distance and planted-foot drift over time, and apply constrained contact correction or choose a demonstrably suitable support surface. Inspect the result from an additional camera angle."
+    },
+    {
+      "severity": "medium",
+      "dimension": 3,
+      "title": "The proof does not exercise the imported animation loop seam",
+      "evidence": "Proof length 5.000 seconds; idle clip duration 6.0333333015441895 seconds in the frozen diagnostics.",
+      "recommendation": "Review at least two full idle cycles, then transitions to any new actions, alongside the full 12/40-second export timelines. Keep absolute-time sampling deterministic."
+    },
+    {
+      "severity": "medium",
+      "dimension": 2,
+      "title": "Buck seasonal appearance is intentionally unfinished",
+      "evidence": "SOURCES.md explicitly flags the summer-colored, antlered buck as an M01 limitation; the frozen wildlife update receives no seasonal state.",
+      "recommendation": "Choose a well-supported annual coat/antler treatment or a suitable female asset/construction. Preserve the animal's identity and motion phase as appearance changes. Do not label static summer appearance as completed seasonal ecology."
+    }
+  ],
+  "highestValueNextSteps": [
+    "Make one entire animal silhouette readable at native scale across the full camera path before expanding the cast.",
+    "Validate actual stance/contact and an off-path view; do not convert hoof-joint heights into unsupported contact claims.",
+    "Exercise two idle loops and action transitions with deterministic time sampling.",
+    "Integrate season-appropriate appearance/behavior, then render both full films and review their sound perceptually.",
+    "Extend provenance into the final distribution notices, mathematical documentation, reproducible exports and README players."
+  ],
+  "evidencePaths": [
+    "artifacts/wildlife/m01/probe.mp4",
+    "artifacts/wildlife/m01/forest-probe-final.jpg",
+    "artifacts/wildlife/m01/diagnostics.json",
+    "artifacts/wildlife/m01/source/wildlife.js",
+    "artifacts/wildlife/m01/source/main.js",
+    "artifacts/wildlife/m01/source/preview-export.js",
+    "docs/wildlife/SOURCES.md",
+    "docs/wildlife/sources/roe-deer-v1.json",
+    "public/assets/wildlife/roe-deer.glb"
+  ],
+  "limitations": [
+    "This is an independent execution by the same model family, not a human wildlife expert or human perceptual panel.",
+    "No full normal-speed audio-inclusive audition or independent live browser/off-path performance test was completed in this review.",
+    "Three decoded frames and code inspection cannot certify all temporal behavior.",
+    "The M01 snapshots isolate the reviewed prototype from concurrent M02 source edits."
+  ]
+}
