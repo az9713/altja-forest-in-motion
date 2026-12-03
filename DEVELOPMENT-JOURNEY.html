@@ -1791,7 +1791,7 @@ export class RiverAudio {
     return this.on;
   }
 }
-</code></pre></details><details class="source"><summary>src/preview-export.js <span>89 lines</span></summary><p class="hash">SHA-256 135c5f6b7a4b4ddbc9b30c3dbd5e8bd005ae39cca360925b5f575c4a6df21218</p><pre><code>import { createRiverSource } from &quot;./audio.js&quot;;
+</code></pre></details><details class="source"><summary>src/preview-export.js <span>89 lines</span></summary><p class="hash">SHA-256 1b1485d91291bc906634adbe60173272efc559897f893e8401ca11c9331e9a31</p><pre><code>import { createRiverSource } from &quot;./audio.js&quot;;
 
 // Available only on a temporary ?capture=1 page. Times are explicit so browser
 // background requestAnimationFrame throttling cannot slow the exported movie.
@@ -1805,12 +1805,12 @@ export function createPreviewExport({
   air,
 }) {
   return {
-    frame(seconds, duration = 12) {
+    frame(seconds, duration = 12, { width = 1280, height = 720 } = {}) {
       renderer.setPixelRatio(1);
-      renderer.setSize(1280, 720, false);
+      renderer.setSize(width, height, false);
       composer.setPixelRatio(1);
-      composer.setSize(1280, 720);
-      camera.aspect = 1280 / 720;
+      composer.setSize(width, height);
+      camera.aspect = width / height;
       camera.updateProjectionMatrix();
       controls.enableDamping = false;
       const u = Math.max(0, Math.min(1, seconds / duration));
@@ -1879,7 +1879,7 @@ export function createPreviewExport({
     },
   };
 }
-</code></pre></details><details class="source"><summary>src/main.js <span>268 lines</span></summary><p class="hash">SHA-256 2cc3e9ea7297b31113db58febf217059cc8fbb0636f9117cec6e4b888e020e20</p><pre><code>import * as THREE from &quot;three&quot;;
+</code></pre></details><details class="source"><summary>src/main.js <span>296 lines</span></summary><p class="hash">SHA-256 282df0884b30c9b86db6d7f5eebaf35a234c6a12905c9819eced4a0621f61069</p><pre><code>import * as THREE from &quot;three&quot;;
 import { OrbitControls } from &quot;three/addons/controls/OrbitControls.js&quot;;
 import { EffectComposer } from &quot;three/addons/postprocessing/EffectComposer.js&quot;;
 import { RenderPass } from &quot;three/addons/postprocessing/RenderPass.js&quot;;
@@ -1928,7 +1928,8 @@ async function init() {
   controls.zoomSpeed = 0.65;
   controls.rotateSpeed = 0.4;
   controls.panSpeed = 0.7;
-  scene.add(new THREE.HemisphereLight(0xd6e8d1, 0x3b4231, 2.7));
+  const hemi = new THREE.HemisphereLight(0xd6e8d1, 0x3b4231, 2.7);
+  scene.add(hemi);
   const sun = new THREE.DirectionalLight(0xf1f0d5, 2.8);
   sun.position.set(16, 29, -18);
   sun.target.position.set(-4, 0, -6);
@@ -2126,7 +2127,7 @@ async function init() {
       };
     },
   };
-  if (captureMode)
+  if (captureMode) {
     window.__ALTJA__.preview = createPreviewExport({
       renderer,
       composer,
@@ -2136,6 +2137,33 @@ async function init() {
       water,
       air,
     });
+    if (new URLSearchParams(location.search).has(&quot;seasons&quot;)) {
+      const { createSeasons, seasonalAudio, SEASON_DURATION } =
+        await import(&quot;./seasons.js&quot;);
+      const seasons = createSeasons({
+        scene,
+        world,
+        water,
+        air,
+        sun,
+        fill,
+        hemi,
+        renderer,
+        bloom,
+      });
+      window.__ALTJA__.seasons = {
+        duration: SEASON_DURATION,
+        frame(seconds, width = 1920, height = 1080) {
+          seasons.update(seconds);
+          return window.__ALTJA__.preview.frame(seconds, SEASON_DURATION, {
+            width,
+            height,
+          });
+        },
+        audio: seasonalAudio,
+      };
+    }
+  }
   animate();
 }
 init().catch((err) =&gt; {

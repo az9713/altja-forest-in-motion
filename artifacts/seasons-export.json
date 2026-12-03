@@ -1,0 +1,103 @@
+{
+  "poster": {
+    "sha256": "48438c258a24f53f7f5f25ebc444a2e7568f1b49a0063d23cbb2c64a48f4331a",
+    "sourceFrame": 528,
+    "file": "public/media/forest-four-seasons-poster.jpg"
+  },
+  "transitions": {
+    "cuts": 0,
+    "autumnToWinter": [
+      26,
+      31
+    ],
+    "summerToAutumn": [
+      16,
+      20
+    ],
+    "springToSummer": [
+      6,
+      10
+    ]
+  },
+  "delivery": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "24/1",
+        "nb_read_frames": "960"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "nb_read_frames": "1875"
+      }
+    ],
+    "format": {
+      "duration": "40.000000",
+      "size": "37373362"
+    }
+  },
+  "audio": {
+    "source": "locally synthesized river, filtered wind and bird-like chirps",
+    "peakDb": -4.2,
+    "meanVolumeDb": -21.2,
+    "music": false
+  },
+  "capture": {
+    "frames": 960,
+    "fps": 24,
+    "width": 1920,
+    "height": 1080,
+    "staticGeometryHashes": [
+      "6681fc8848056b7457533046416fd02b41f985b22edcf8a5754dae9969f5bb4a",
+      "6681fc8848056b7457533046416fd02b41f985b22edcf8a5754dae9969f5bb4a",
+      "6681fc8848056b7457533046416fd02b41f985b22edcf8a5754dae9969f5bb4a",
+      "6681fc8848056b7457533046416fd02b41f985b22edcf8a5754dae9969f5bb4a",
+      "6681fc8848056b7457533046416fd02b41f985b22edcf8a5754dae9969f5bb4a"
+    ],
+    "staticGeometryIdentical": true,
+    "browserErrors": []
+  },
+  "file": "public/media/forest-four-seasons.mp4",
+  "sha256": "4a81187e5d7f4a85468ab3c9f15b5b726ffe0d04bb039964b4b1e3158d9f4cd2",
+  "frameDifferences": {
+    "method": "Adjacent grayscale mean absolute difference, 96x54, 8-bit values; this is supporting evidence, not perceptual certification",
+    "frames": 960,
+    "median": 0.47608024691358025,
+    "maximum": 2.4207175925925926,
+    "maximumAtFrame": 731,
+    "boundaries": {
+      "6s": 0.45177469135802467,
+      "10s": 0.4645061728395062,
+      "16s": 0.47723765432098764,
+      "20s": 0.486304012345679,
+      "26s": 0.5108024691358025,
+      "31s": 0.3931327160493827
+    }
+  },
+  "format": 1,
+  "browserPlayback": {
+    "readyState": 4,
+    "paused": false,
+    "width": 1920,
+    "error": null,
+    "height": 1080,
+    "muted": false,
+    "duration": 40,
+    "url": "http://127.0.0.1:5173/seasons.html",
+    "observedTime": 11.594214
+  }
+}

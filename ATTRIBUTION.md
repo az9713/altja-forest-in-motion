@@ -26,6 +26,11 @@ every AI-generated output is independently copyrightable.
 The code and original explanatory documentation use the ISC license specified
 by the project's package metadata. Embedded media retain the media license.
 
+The four-season film and its poster extend the same procedural scene with
+seasonal material colors, foliage loss, leaf litter, snow, lighting, and
+synthesized ambience. They are artistic adaptations under the same media policy,
+not photographs or recorded yearly observations of the real Altja River.
+
 ## Creative inspiration
 
 [The YouTube video supplied by the project author](https://www.youtube.com/watch?v=NXDwvNO4_HI)

@@ -6,6 +6,8 @@ A navigable Three.js woodland stream inspired by a still photograph: mossy rocks
 
 **[Play the 12-second video with sound](https://az9713.github.io/altja-forest-in-motion/preview.html)** · **[Explore the live 3D scene](https://az9713.github.io/altja-forest-in-motion/)**
 
+**[Watch Altja through four seasons — 40 seconds, 1080p](https://az9713.github.io/altja-forest-in-motion/seasons.html)** — one continuous camera move through the same forest, with gradual foliage, lighting, reflection, leaf-fall, and snow transitions. River, wind, and synthesized bird-like sounds blend continuously. There are no cuts or music splices. [Seasonal development journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-2.html) · [Models and reproduction](docs/FOUR-SEASONS.md).
+
 The thumbnail is a still image linked to the video player. Opening the JPG file itself shows only that screenshot.
 
 **[Read the development journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY.html)** ([HTML source](DEVELOPMENT-JOURNEY.html)) — a dark-mode HTML explanation with equations, four interactive labs, eleven embedded source files, exact prompts, source snapshots, failures, and an evidence/limitations audit. After starting the app, open **[the journey locally](http://127.0.0.1:5173/DEVELOPMENT-JOURNEY.html)**. GitHub displays HTML as source; download/open it or serve the project to read the designed page.

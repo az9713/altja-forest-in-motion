@@ -1,0 +1,19 @@
+[Script Info]
+Title: Altja — Four Seasons
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Georgia,54,&H00E9F1ED,&H00FFFFFF,&H90101B17,&H90101B17,0,0,0,0,100,100,5,0,1,1,1,7,85,85,70,1
+Style: Caption,Georgia,43,&H00E9F1ED,&H00FFFFFF,&H90101B17,&H90101B17,0,0,0,0,100,100,1,0,1,1,1,1,85,85,75,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.00,Title,,0,0,0,,{\fad(1200,1200)}ALTJA{\fs23\fsp2}\NA year beside the river
+Dialogue: 0,0:00:01.00,0:00:07.00,Caption,,0,0,0,,{\fad(1200,1200)}Spring
+Dialogue: 0,0:00:10.00,0:00:15.00,Caption,,0,0,0,,{\fad(1200,1200)}Summer
+Dialogue: 0,0:00:20.00,0:00:25.00,Caption,,0,0,0,,{\fad(1200,1200)}Autumn
+Dialogue: 0,0:00:31.00,0:00:39.50,Caption,,0,0,0,,{\fad(1200,1200)}Winter

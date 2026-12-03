@@ -11,24 +11,24 @@
       "sha256": "3f7ba6fa333426d7ac6a4d220c0a423ba906a04a2574cb288e954c55889c1f10"
     },
     "ATTRIBUTION.md": {
-      "bytes": 2553,
-      "sha256": "88184809bddbe310a037213a6662221f655496f7bdae55b6138f0e80170e7b0e"
+      "bytes": 2855,
+      "sha256": "a75bd0dc8fcbf75eb7e3b135938e2009ed90f86671c96002d9b894dc362c618d"
     },
     "Altja_jõgi_Lahemaal.jpg": {
       "bytes": 4986765,
       "sha256": "bc054816952b69de834457c88a80c5c23e909544a4533c9b2a783d84affda71c"
     },
     "DEVELOPMENT-JOURNEY.html": {
-      "bytes": 934183,
-      "sha256": "29f456a6b8cd670828ea0608ce1b315b304aaab0c2472d15233da2eecb2c7a35"
+      "bytes": 934968,
+      "sha256": "a8c7069eca43fa8cf60697c9334004d7231e3f42a993dbe10d31be52c3c5b6c2"
     },
     "LICENSE": {
       "bytes": 1090,
       "sha256": "bc510608253712a61cff80f3a27e4066e7cd7201706d6b54a56724482f79d798"
     },
     "README.md": {
-      "bytes": 9044,
-      "sha256": "28bcf288099193a7ec1f5a0e93de73f793790b52cd29d43c399c00c4a82e6671"
+      "bytes": 9562,
+      "sha256": "d6e65933775e9b39c769ccb9f9fb6582c9eb685b4bcb913e0ae258f6448ba55d"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 1148,
@@ -94,6 +94,10 @@
       "bytes": 3097,
       "sha256": "3d6447d32a0de57d4884de18a351e14f91d1f8e600adb85c2984d887fc85769b"
     },
+    "artifacts/seasons-export.json": {
+      "bytes": 2814,
+      "sha256": "42bf3288ced20142455e7958dd60e8e9122cb4f8d690fed8fa1ecd7c8fb44011"
+    },
     "artifacts/verification.md": {
       "bytes": 5854,
       "sha256": "4e663176f43cd69f44f0383bcfcc2134e084b1eac0adf27573c7e57bdb2b07ef"
@@ -105,6 +109,10 @@
     "artifacts/visual-target.png": {
       "bytes": 3572368,
       "sha256": "414bb916f5585852c0e77f45816baf1505269e4fe6ad256a4cb4b9c75d8fb988"
+    },
+    "docs/FOUR-SEASONS.md": {
+      "bytes": 4559,
+      "sha256": "869d5457400818ce256552934ac7843fb9b84d5f0e3fd6cea234457623711153"
     },
     "docs/VIDEO-PREVIEW.md": {
       "bytes": 2956,
@@ -131,12 +139,16 @@
       "sha256": "ffc9aa6421abf6b8eac31bdb982d13669d7001ad96bb797a70a93a13932410cf"
     },
     "package.json": {
-      "bytes": 1041,
-      "sha256": "c9313aa10629197b00b7845a6dd5ee14433b083b0ec223caf50372aeb59594f8"
+      "bytes": 1075,
+      "sha256": "82b1cc74254094eb77d4c4634bede783316a3f2982d96b5dc29495127f00f575"
     },
     "public/.nojekyll": {
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public/DEVELOPMENT-JOURNEY-2.html": {
+      "bytes": 20673,
+      "sha256": "8148ac282555dc8b3333e25f9f7afad4cc54160b461aaa0165f1ef69c6ae7429"
     },
     "public/assets/bark.webp": {
       "bytes": 1585682,
@@ -410,13 +422,29 @@
       "bytes": 24793,
       "sha256": "00e0b094171b07f58422075f469b4feac2b2f7bce1aeec943c08da4d697f4dcf"
     },
+    "public/media/forest-four-seasons-poster.jpg": {
+      "bytes": 925221,
+      "sha256": "48438c258a24f53f7f5f25ebc444a2e7568f1b49a0063d23cbb2c64a48f4331a"
+    },
+    "public/media/forest-four-seasons.mp4": {
+      "bytes": 37373362,
+      "sha256": "4a81187e5d7f4a85468ab3c9f15b5b726ffe0d04bb039964b4b1e3158d9f4cd2"
+    },
     "public/media/forest-preview.mp4": {
       "bytes": 8451327,
       "sha256": "9d02f43faeefd298db258cb12acd3476973b3f1423e705be6a6345e13ccbca2f"
     },
     "public/preview.html": {
-      "bytes": 3702,
-      "sha256": "0299555e1ec6a4deebbaa873616df876d817f1d2be3eb03e4c094b951011bb0c"
+      "bytes": 3758,
+      "sha256": "073a515bda6c1dcfbbdeb7b638d7b9e3628737c53e31a7165010dc08158231ca"
+    },
+    "public/seasons.html": {
+      "bytes": 4580,
+      "sha256": "03717f8cb82aac693863545cc58c71544dd34cee006cff52c88e417faa6d9519"
+    },
+    "scripts/analyze-season-frames.mjs": {
+      "bytes": 1323,
+      "sha256": "cb4c236103a76ca2b5d312c9e42f214b6c15c73e4a57c94cf00fe35fc320bbab"
     },
     "scripts/build-journey.mjs": {
       "bytes": 3831,
@@ -430,6 +458,14 @@
       "bytes": 2865,
       "sha256": "073c681b82fc0f5ea781d786910d60b579ed347c63056109ab362bf19387f0d9"
     },
+    "scripts/check-seasons.mjs": {
+      "bytes": 1086,
+      "sha256": "0abb39b0c996c602fbe4023d4a60da38769812c4596f078781281cebd5205b0e"
+    },
+    "scripts/encode-seasons.ps1": {
+      "bytes": 1358,
+      "sha256": "ac0fc11cc77c89921713925bb5a9f8202c5071dc587d0ea37a3c977e1c5c2360"
+    },
     "scripts/prepare-assets.mjs": {
       "bytes": 1548,
       "sha256": "5b7a66a67a2b502163df3bd6be16bae612f3196cc5898dabf71e4e4c6045d426"
@@ -437,6 +473,10 @@
     "scripts/provenance.mjs": {
       "bytes": 1641,
       "sha256": "df1595e646ed70284dd3ea7d9b6d38cb0f9c19bad64577a0cdd6bd0e96504c9f"
+    },
+    "scripts/seasons-titles.ass": {
+      "bytes": 1082,
+      "sha256": "34e1ad26d73307de0ec7ce03a3bfccc0d7a9e05d21f9992c6cc337bdc2eda935"
     },
     "src/atmosphere.js": {
       "bytes": 2247,
@@ -447,16 +487,20 @@
       "sha256": "ce8a18721336ca7e04448bf5314b8601bfae44057d8732ca80ddac7eedd851de"
     },
     "src/main.js": {
-      "bytes": 9159,
-      "sha256": "2cc3e9ea7297b31113db58febf217059cc8fbb0636f9117cec6e4b888e020e20"
+      "bytes": 9875,
+      "sha256": "282df0884b30c9b86db6d7f5eebaf35a234c6a12905c9819eced4a0621f61069"
     },
     "src/math.js": {
       "bytes": 1727,
       "sha256": "23604b8ae6a611521853fd36ac379e4d808c409d246d03194148877e019532f0"
     },
     "src/preview-export.js": {
-      "bytes": 2903,
-      "sha256": "135c5f6b7a4b4ddbc9b30c3dbd5e8bd005ae39cca360925b5f575c4a6df21218"
+      "bytes": 2952,
+      "sha256": "1b1485d91291bc906634adbe60173272efc559897f893e8401ca11c9331e9a31"
+    },
+    "src/seasons.js": {
+      "bytes": 14801,
+      "sha256": "b116f940f6582bc268ce4a40047180de6bcbdc2a747d8ddefc8decc8f4834128"
     },
     "src/style.css": {
       "bytes": 4969,

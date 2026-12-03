@@ -47,7 +47,8 @@ async function init() {
   controls.zoomSpeed = 0.65;
   controls.rotateSpeed = 0.4;
   controls.panSpeed = 0.7;
-  scene.add(new THREE.HemisphereLight(0xd6e8d1, 0x3b4231, 2.7));
+  const hemi = new THREE.HemisphereLight(0xd6e8d1, 0x3b4231, 2.7);
+  scene.add(hemi);
   const sun = new THREE.DirectionalLight(0xf1f0d5, 2.8);
   sun.position.set(16, 29, -18);
   sun.target.position.set(-4, 0, -6);
@@ -245,7 +246,7 @@ async function init() {
       };
     },
   };
-  if (captureMode)
+  if (captureMode) {
     window.__ALTJA__.preview = createPreviewExport({
       renderer,
       composer,
@@ -255,6 +256,33 @@ async function init() {
       water,
       air,
     });
+    if (new URLSearchParams(location.search).has("seasons")) {
+      const { createSeasons, seasonalAudio, SEASON_DURATION } =
+        await import("./seasons.js");
+      const seasons = createSeasons({
+        scene,
+        world,
+        water,
+        air,
+        sun,
+        fill,
+        hemi,
+        renderer,
+        bloom,
+      });
+      window.__ALTJA__.seasons = {
+        duration: SEASON_DURATION,
+        frame(seconds, width = 1920, height = 1080) {
+          seasons.update(seconds);
+          return window.__ALTJA__.preview.frame(seconds, SEASON_DURATION, {
+            width,
+            height,
+          });
+        },
+        audio: seasonalAudio,
+      };
+    }
+  }
   animate();
 }
 init().catch((err) => {

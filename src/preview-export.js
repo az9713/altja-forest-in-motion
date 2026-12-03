@@ -12,12 +12,12 @@ export function createPreviewExport({
   air,
 }) {
   return {
-    frame(seconds, duration = 12) {
+    frame(seconds, duration = 12, { width = 1280, height = 720 } = {}) {
       renderer.setPixelRatio(1);
-      renderer.setSize(1280, 720, false);
+      renderer.setSize(width, height, false);
       composer.setPixelRatio(1);
-      composer.setSize(1280, 720);
-      camera.aspect = 1280 / 720;
+      composer.setSize(width, height);
+      camera.aspect = width / height;
       camera.updateProjectionMatrix();
       controls.enableDamping = false;
       const u = Math.max(0, Math.min(1, seconds / duration));
