@@ -5,6 +5,7 @@
 <main>
 <div class="hero"><img src="./assets/forest-desktop-PFXlEcux.jpg" alt="The browser-rendered Altja forest stream, with a diagonal fallen trunk, ferns and reflective water"><div><p>CODEX × IMAGEGEN × WEBGL</p><h1>From a still photograph<br>to a living forest.</h1><p class="dek">The complete development journey: the geometry, texture generation, shaders, sound, mistakes, and limits behind Altja — Forest in Motion.</p></div></div>
 <div class="opening"><p>The forest was authored from the photograph’s visual cues. Its hidden geometry, material response, water motion, and sound were constructed through code. A still image supplied constraints and inspiration; it did not contain a recoverable, unique world.</p><p>This document demystifies the actual implementation. It also marks the gap between a convincing real-time rendering and a fully photorealistic reconstruction. The build aimed for the latter’s appearance; the delivered scene remains visibly procedural in several places.</p></div>
+<p>This chapter records the original development. Its source appendix is regenerated from the current checkout. <a href="./DEVELOPMENT-JOURNEY-3.html">Development Journey 3</a> explains later changes to wildlife, water, curved foliage and matching seasonal shadows; historical construction descriptions here should be read with that follow-up.</p>
 
 <section id="brief"><h2><span>01</span>The brief — a scene you can enter</h2>
 <p><strong>Date:</strong> 2 December 2026, America/Los_Angeles. <strong>Deliverable:</strong> a browser application and this HTML development record. <strong>Final visual evidence:</strong> <a href="./artifacts/forest-desktop.jpg">desktop</a>, <a href="./artifacts/forest-mobile.jpg">phone viewport</a>, and <a href="./artifacts/forest-chrome.jpg">Chrome</a>.</p>
@@ -413,7 +414,8 @@ export function segment(a, b, r1, r2, items) {
     s: [r1, d.length(), r2],
   });
 }
-</code></pre></details><details class="source"><summary>src/world.js <span>473 lines</span></summary><p class="hash">SHA-256 4ad569254a0eb746b32efb842455ae3662adca2c81ec109900069b2865c30307</p><pre><code>import * as THREE from &quot;three&quot;;
+</code></pre></details><details class="source"><summary>src/world.js <span>480 lines</span></summary><p class="hash">SHA-256 559c2c6394f3b0369caeec4741cf6fa010ac64b8feea3b1a66e72c10226febc3</p><pre><code>import * as THREE from &quot;three&quot;;
+import { curvedSprayGeometry, foldFernGeometry } from &quot;./foliage-geometry.js&quot;;
 import {
   rng,
   riverCenter,
@@ -615,6 +617,7 @@ export async function buildWorld(scene, renderer) {
     });
   }
   const leafMat = foliageMaterial(leaves, 0xc0c9a8);
+  const leafGeometry = curvedSprayGeometry();
   const spruceSprays = canopies.filter((c, i) =&gt; c.p[0] &gt; 0 &amp;&amp; i % 2 === 0);
   for (let i = 0; i &lt; 110; i++) {
     const x = R(5, 14),
@@ -629,14 +632,14 @@ export async function buildWorld(scene, renderer) {
   }
   instances(
     scene,
-    new THREE.PlaneGeometry(1, 1, 2, 2),
+    leafGeometry,
     leafMat,
     canopies.filter((c, i) =&gt; c.p[0] &lt;= 0 || i % 2 !== 0),
     { shadow: false },
   );
   instances(
     scene,
-    new THREE.PlaneGeometry(1, 1, 3, 3),
+    curvedSprayGeometry(true),
     foliageMaterial(spruce, 0xb9c2a4),
     spruceSprays,
     { shadow: false },
@@ -652,13 +655,18 @@ export async function buildWorld(scene, renderer) {
     )
     .filter((_, i) =&gt; i % 3 === 0)
     .slice(0, 64);
-  const casters = instances(
-    scene,
-    new THREE.PlaneGeometry(1, 1),
-    shadowLeaves,
-    nearbyCasters,
-  );
+  const casters = instances(scene, leafGeometry, shadowLeaves, nearbyCasters);
   casters.receiveShadow = false;
+  casters.customDepthMaterial = new THREE.MeshDepthMaterial({
+    map: leaves,
+    alphaTest: 0.42,
+    side: THREE.DoubleSide,
+    depthPacking: THREE.RGBADepthPacking,
+  });
+  // The shadow vertices use the same wind function and shared clock.
+  casters.customDepthMaterial.onBeforeCompile = leafMat.onBeforeCompile;
+  casters.customDepthMaterial.customProgramCacheKey = () =&gt;
+    &quot;altja-foliage-depth-wind&quot;;
   // Shrub clusters sit low on both banks and form a dense, layered understory.
   for (let i = 0; i &lt; 830; i++) {
     const z = R(-85, 21),
@@ -674,7 +682,7 @@ export async function buildWorld(scene, renderer) {
         c: new THREE.Color().setHSL(0.26, R(0.15, 0.3), R(0.6, 0.95)),
       });
   }
-  instances(scene, new THREE.PlaneGeometry(1, 1, 2, 2), leafMat, shrubs, {
+  instances(scene, leafGeometry, leafMat, shrubs, {
     shadow: false,
   });
   // Each fern is a rosette of bent, textured fronds rather than a single billboard.
@@ -689,7 +697,7 @@ export async function buildWorld(scene, renderer) {
       Math.pow(t, 1.6) * 0.84,
     );
   }
-  fernGeo.computeVertexNormals();
+  foldFernGeometry(fernGeo);
   const fronds = [];
   for (let i = 0; i &lt; 1120; i++) {
     const z = R(-88, 23),
