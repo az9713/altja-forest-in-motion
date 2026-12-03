@@ -42,6 +42,10 @@
       "bytes": 3124,
       "sha256": "2633381ce6298c24a7fc93faada30142983ebe5b9349e62621f951c529f7d8e2"
     },
+    "artifacts/final-publication.json": {
+      "bytes": 2224,
+      "sha256": "c03782819e0a50e807c110694156615ee2847a9a72ac2ee0e74552bd808fd017"
+    },
     "artifacts/forest-chrome.jpg": {
       "bytes": 365927,
       "sha256": "0bf56bb2a712fd963c36ba1dce4233a3dda3c354a133013d15d56ff1a996b4b1"

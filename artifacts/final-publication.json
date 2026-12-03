@@ -1,0 +1,80 @@
+{
+  "checked": "2026-12-03T17:47:41.225Z",
+  "sourceCommit": "a535dc1620aaf840dc31e3eac2d30a58deb41f03",
+  "pagesCommit": "408f08ca9f0e59645cb2e1ea34b50696459ab388",
+  "freshCheckoutCI": {
+    "run": 47166167814,
+    "conclusion": "success"
+  },
+  "films": [
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/media/forest-preview.mp4?v=wildlife-8",
+      "status": 200,
+      "bytes": 14002035,
+      "sha256": "a6956a2a87b2745585212b1a9a315bcf89c4b9932e1143d891575c46987c4214",
+      "matchesLocal": true,
+      "rangeStatus": 206,
+      "contentRange": "bytes 0-1023/14002035"
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/media/forest-four-seasons.mp4?v=wildlife-8",
+      "status": 200,
+      "bytes": 42257775,
+      "sha256": "ab7d1f1e55124823947d4c3926a11d79e92446c3dc1acb944dbddc19ef2883a2",
+      "matchesLocal": true,
+      "rangeStatus": 206,
+      "contentRange": "bytes 0-1023/42257775"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/preview.html",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/seasons.html",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/wildlife-brief-and-rubric.html",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/assets/wildlife/roe-deer.glb",
+      "status": 200
+    },
+    {
+      "url": "https://az9713.github.io/altja-forest-in-motion/assets/wildlife/red-fox.glb",
+      "status": 200
+    }
+  ],
+  "finalDocument": {
+    "status": 200,
+    "sha256": "4ebe6cc25acb250c17ba2e51aac7340f4b19c1d3e2abbc614f115b21e2410c15",
+    "matchesLocal": true,
+    "sourceExcerpts": 22,
+    "equations": 24
+  },
+  "finalQualityState": {
+    "plateauCount": 5,
+    "reason": "five-iteration-plateau",
+    "currentScores": [
+      "U",
+      2,
+      "U",
+      2,
+      3,
+      3
+    ],
+    "exceptionalQualityEstablished": false,
+    "servedFinalReview": true
+  },
+  "pagesCI": {
+    "run": 47166262270,
+    "conclusion": "success"
+  }
+}
