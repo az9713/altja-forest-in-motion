@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0c1411" />
+    <title>Development Journey 2 — Altja through four seasons</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #e0e8dc;
+        --muted: #a8baaa;
+        --line: #304136;
+        background: #0c1411;
+        color: var(--ink);
+        font:
+          16px/1.85 system-ui,
+          sans-serif;
+      }
+      body {
+        max-width: 940px;
+        margin: auto;
+        padding: 60px 26px 100px;
+      }
+      a {
+        color: #c2d9a1;
+        text-underline-offset: 4px;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: Georgia, serif;
+        font-weight: 400;
+        line-height: 1.25;
+      }
+      h1 {
+        font-size: clamp(36px, 6vw, 65px);
+        max-width: 800px;
+      }
+      h2 {
+        font-size: 30px;
+        margin: 55px 0 22px;
+        border-top: 1px solid var(--line);
+        padding-top: 30px;
+      }
+      h3 {
+        font-size: 23px;
+        margin-top: 30px;
+      }
+      p,
+      li {
+        color: var(--muted);
+      }
+      strong {
+        color: var(--ink);
+      }
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        background: #131f18;
+        border-left: 2px solid #a7bd83;
+        padding: 20px;
+        font:
+          14px/1.85 ui-monospace,
+          monospace;
+      }
+      code {
+        font-size: 0.9em;
+        color: #d4ddc7;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 14px;
+      }
+      td,
+      th {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid var(--line);
+      }
+      blockquote {
+        border-left: 2px solid #8ca773;
+        padding-left: 22px;
+        margin: 30px 0;
+      }
+      .eyebrow {
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        font-size: 12px;
+        color: #bed39f;
+      }
+      nav {
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;
+        font-size: 13px;
+      }
+      .note {
+        font-size: 13px;
+      }
+      img {
+        width: 100%;
+        border: 1px solid var(--line);
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="./seasons.html">Watch the 40-second film</a
+      ><a href="./DEVELOPMENT-JOURNEY.html">Original development journey</a
+      ><a href="https://github.com/az9713/altja-forest-in-motion">Repository</a>
+    </nav>
+    <p class="eyebrow">Development journey · 2 December 2026 · Pacific time</p>
+    <h1>One forest.<br />Four seasons.<br />No cuts.</h1>
+    <p>
+      A follow-up to the original procedural Altja scene. Written from this
+      build conversation and its source/capture record, using the project
+      author's <code>/dev-journey</code> skill. The original journey remains a
+      separate document.
+    </p>
+    <p>
+      <strong>Deliverable:</strong>
+      <a href="./seasons.html">Four Seasons player</a> ·
+      <a href="./media/forest-four-seasons.mp4">1080p MP4</a><br /><strong
+        >Duration:</strong
+      >
+      40 seconds · 960 frames · 24 fps · synthesized stereo ambience.
+    </p>
+    <a href="./seasons.html"
+      ><img
+        src="./media/forest-four-seasons-poster.jpg"
+        alt="Autumn in the same procedural Altja forest; open the video player"
+    /></a>
+    <h2>1. The brief — a year without scene changes</h2>
+    <blockquote>
+      <p>
+        “would it be possible to make another video showing the Altja forest in
+        4 seasons”
+      </p>
+    </blockquote>
+    <p>
+      The request was treated as permission to build a second film beside the
+      existing summer preview, using the same project and publication
+      destination. The user then supplied the central constraint:
+    </p>
+    <blockquote>
+      <p>
+        “the scenery must be consistent across seasons. seasonal transitions
+        must be smooth. no jumps or cut. same for musical transitions if any.”
+      </p>
+    </blockquote>
+    <p>
+      That correction ruled out four independently generated images or clips. A
+      plausible-looking winter generated separately could move a boulder, bend a
+      trunk differently, or invent another riverbank. Here, the existing scene
+      is instantiated once. Seasonal rendering changes its materials and adds
+      leaves or snow. Static landmarks retain their transforms. One camera
+      trajectory covers the entire film.
+    </p>
+    <h2>2. Setup — reuse the forest, extend the exporter</h2>
+    <p>
+      The starting repository was at <code>5fa3e2f</code> on main. Vite was
+      already serving on port 5173. The project already contained Three.js r187,
+      six 2048² delivery textures, the original 1254² generated material images,
+      explicit-time capture, offline river audio, FFmpeg 7.1.1, and a published
+      GitHub Pages branch. No new image generation was needed. Existing
+      generated bark, moss, leaves, ferns, spruce, and wood maps remain in use.
+    </p>
+    <p>
+      <code>src/main.js</code> now recognizes
+      <code>?capture=1&amp;seasons=1</code>. It dynamically imports
+      <code>src/seasons.js</code> and exposes
+      <code>window.__ALTJA__.seasons</code>. Ordinary interactive playback
+      retains its original summer scene.
+      <code>src/preview-export.js</code> accepts optional dimensions, allowing
+      the second video to render at 1920 × 1080 instead of the original
+      preview's 1280 × 720.
+    </p>
+    <p>
+      All work was done inline by Codex. No subagents, external sound service,
+      photo-to-video model, or new paid generation job was used.
+    </p>
+    <h2>3. Design decisions</h2>
+    <p>
+      <strong>Keep geometry fixed.</strong> Material-space changes preserve
+      correspondence better than a dissolve between independently created
+      scenes. Spring is a fresh green tint with bright mist; summer retains the
+      existing deep greens; autumn shifts deciduous foliage and ferns to
+      variable amber/rust and adds litter and tumbling leaves; winter removes
+      deciduous foliage, preserves evergreen sprays, and adds snow and cold
+      lighting.
+    </p>
+    <p>
+      <strong>Use forty seconds.</strong> An initial 32-second model used
+      two/three-second transitions. The explicit smoothness requirement led to
+      four/five-second transitions and longer holds. Seasonal labels fade in and
+      out over 1.2 seconds. Labels are an editing overlay; the underlying forest
+      never cuts.
+    </p>
+    <p>
+      <strong>Use natural ambience without music.</strong> This avoids an
+      unrelated musical narrative and keeps the sound process inspectable. A
+      single river source runs throughout. Wind rises toward winter, and
+      synthesized bird-like chirps become rarer and quieter. No YouTube
+      soundtrack or recorded wildlife is used.
+    </p>
+    <p>
+      <strong>Keep an open river.</strong> Winter changes water color, mirrored
+      surroundings, and distortion, while snow gathers on banks and rocks. This
+      film does not claim to reproduce the actual river's ice regime. Ice
+      thermodynamics, a climate model, and botanical growth simulation were
+      deliberately outside the scope.
+    </p>
+    <h2>4. The core problem — continuous appearance on fixed geometry</h2>
+    <h3>A partition of unity for the seasons</h3>
+    <p>
+      Let t be film time in seconds. The clamp saturates outside [0,1]. A cubic
+      smoothstep has zero first derivative at each endpoint:
+    </p>
+    <pre>
+q(x) = clamp(x, 0, 1)
+S(x) = q(x)² [3 − 2q(x)]
+
+a(t) = S((t − 6)/4)
+b(t) = S((t − 16)/4)
+c(t) = S((t − 26)/5)
+
+wSpring = 1 − a
+wSummer = a − b
+wAutumn = b − c
+wWinter = c
+
+Σ w = 1;  0 ≤ w ≤ 1.
+P(t) = Σ wᵢ(t) Pᵢ</pre>
+    <p>
+      The timeline blends spring → summer from 6–10 s, summer → autumn from
+      16–20 s, and autumn → winter from 26–31 s. The same weights drive fog,
+      background, illumination, exposure, atmospheric strength, snow, leaf
+      litter, water parameters, and audio. Continuous values and first
+      derivatives at the boundaries prevent a global seasonal snap. This does
+      not make the process a physical simulation: it is a continuous
+      art-directed parameter field.
+    </p>
+    <h3>A single camera trajectory</h3>
+    <pre>
+u = S(t/40)
+camera(t) = (0.4 + 0.6u, 3.56 − 0.1u, 14.4 − 1.8u)
+target = (0, 2.4, −13)</pre>
+    <p>
+      No camera reset occurs at a season boundary. Water, foliage wind, dust,
+      falling leaves, and snow receive the same explicit clock. Reflection
+      rendering therefore sees the currently transformed forest in each frame;
+      reflections are not a separate seasonal backdrop.
+    </p>
+    <h3>Texture detail, leaf color, and snow</h3>
+    <p>
+      Original maps still supply fine visual structure, approximate bump relief,
+      and alpha masks. Autumn recoloring starts with linear-light luminance Y =
+      0.2126R + 0.7152G + 0.0722B, then blends toward amber/rust RGB vectors
+      chosen by a stable per-instance seed. The senescence amount is wAutumn +
+      wWinter, so remaining leaves do not turn green again during snowfall.
+    </p>
+    <p>
+      Deciduous leaves and ferns disappear through a fine, world-anchored
+      stochastic mask: a hash of quantized world position is compared with
+      wWinter. This progressively removes small fragments instead of switching
+      entire foliage cards off. At full winter all deciduous fragments are gone.
+      It is a screen-visible approximation to thinning, with possible fine-grain
+      aliasing; it is not an abscission simulation.
+    </p>
+    <pre>
+U = smoothstep(0.12, 0.78, worldNormal.y)
+N = 0.24 noise(2.4 worldXZ) + 0.06 noise(11 worldXZ)
+coverage = smoothstep(0.04, 0.34,
+                      wWinter U − N(1 − 0.65 wWinter))
+surfaceColor = mix(originalColor, snowColor, 0.97 coverage)</pre>
+    <p>
+      The upward normal favors deposition on horizontal surfaces over trunk
+      sides. Spruce uses a broader slope threshold. High-frequency noise breaks
+      up the snow color while original bump mapping remains. Additional
+      perturbed hemispherical caps give exposed rocks a raised snow silhouette;
+      their opacity follows the winter weight. Caps approximate coverage and may
+      intersect the irregular underlying rock. Ground snow is predominantly a
+      material layer, not a growing volumetric snowpack.
+    </p>
+    <p>
+      Autumn litter uses 5,500 instanced leaf shapes placed on the same bank
+      height function as the forest. Another 140 leaves tumble along
+      deterministic trajectories. Their size fades near lifecycle endpoints to
+      conceal recycling. Winter snow uses 1,500 shader-animated points. These
+      details are procedural assets; the six original texture files were not
+      regenerated for each season.
+    </p>
+    <h3>Continuous sound rather than four clips</h3>
+    <p>
+      <code>seasonalAudio()</code> renders one 40-second, 48 kHz stereo buffer
+      with OfflineAudioContext. It reuses <code>createRiverSource()</code>:
+      independent stereo leaky noise plus white noise, high-pass filtering at
+      160 Hz, and an initial low-pass at 4100 Hz. A second low-pass follows 4200
+      − 2400 wWinter Hz. River amplitude blends spring/summer/autumn/winter
+      targets of 0.69/0.55/0.48/0.30.
+    </p>
+    <p>
+      A separate seeded, looped noise source passes through a 520 Hz band-pass
+      filter with Q = 0.65 for wind. Its amplitude rises in autumn and winter
+      and varies slowly in time. Bird-like sounds are short sine chirps with
+      exponential frequency sweeps, three notes per event, gentle envelopes, and
+      stereo panning. They are illustrative synthesis, not identified species
+      calls.
+    </p>
+    <p>
+      Parameter targets are evaluated every 0.125 s and connected with
+      AudioParam linear ramps, avoiding stepped gain changes. The river and wind
+      sources are not restarted at season boundaries. Beginning/end gain
+      envelopes prevent abrupt audio starts/stops. There is no music track to
+      splice.
+    </p>
+    <h2>5. Tools and features used</h2>
+    <table>
+      <tr>
+        <th>Tool</th>
+        <th>Use in this session</th>
+      </tr>
+      <tr>
+        <td>PowerShell, ripgrep, Git</td>
+        <td>
+          Inspect source, isolate tracked changes, encode, verify, and publish.
+        </td>
+      </tr>
+      <tr>
+        <td>Three.js, GLSL</td>
+        <td>
+          Seasonal material hooks, snow caps, instanced litter, airborne leaves,
+          and snow.
+        </td>
+      </tr>
+      <tr>
+        <td>CUA browser + CDP</td>
+        <td>
+          Render review, explicit-time canvas capture, geometry invariance
+          checks, and player testing.
+        </td>
+      </tr>
+      <tr>
+        <td>Web Audio OfflineAudioContext</td>
+        <td>Render seeded stereo river, wind, and chirp synthesis.</td>
+      </tr>
+      <tr>
+        <td>FFmpeg + libass</td>
+        <td>
+          Encode H.264/AAC, burn fading text, set BT.709 metadata, and move MP4
+          metadata to the front.
+        </td>
+      </tr>
+      <tr>
+        <td>Node.js checks</td>
+        <td>
+          Verify seasonal weights and boundary derivatives, frame analysis, and
+          provenance hashes.
+        </td>
+      </tr>
+      <tr>
+        <td>/dev-journey</td>
+        <td>
+          Preserve decisions, failures, mathematical construction, and
+          verification in this separate follow-up.
+        </td>
+      </tr>
+    </table>
+    <p>
+      Frame capture took roughly five minutes, excluding setup and review. The
+      output cadence is exactly 24 fps because frames are evaluated at n/24, not
+      because the browser necessarily renders in real time at that speed. No new
+      generation credits were consumed; local compute and hosting costs were not
+      metered.
+    </p>
+    <h2>6. What went wrong, and the fixes</h2>
+    <p>
+      <strong>1. GLSL rejected a seemingly ordinary variable name.</strong> The
+      initial seasonal materials failed with
+      <code>ERROR: 0:1604: 'patch' : Illegal use of reserved word</code> and
+      <code>'patch' : syntax error</code>. The forest disappeared while the
+      independent water shader still rendered. Renaming the variable to
+      <code>snowPatch</code> fixed compilation. A rendered water plane alone was
+      not evidence that the whole scene had loaded.
+    </p>
+    <p>
+      <strong>2. Winter bloomed into white glare.</strong> Reusing summer bloom
+      settings made the new snow surfaces trigger widespread bloom. The winter
+      revision lowers exposure from 1.10 to 0.97, lowers hemisphere intensity,
+      reduces bloom strength to 0.16, raises its threshold to 1.27, and uses a
+      less bright snow base. This preserves bark, snow shading, and river
+      contrast.
+    </p>
+    <p>
+      <strong>3. Whole-card leaf removal would pop.</strong> The first approach
+      removed complete foliage instances by their random seed as winter
+      advanced. The user explicitly ruled out jumps. A fine spatial dissolve
+      replaced that approach, and the transition windows were lengthened. Amber
+      coloration now persists into winter while foliage disappears.
+    </p>
+    <p>
+      <strong
+        >4. Smooth control curves still needed smooth audio automation.</strong
+      >
+      Initial code assigned gain targets at 8 Hz. Even a smooth mathematical
+      curve can produce stepped audio if applied with discrete assignments.
+      Linear ramps now connect those targets.
+    </p>
+    <p>
+      <strong>5. Logs survive navigation.</strong> The browser's console log
+      buffer retained the earlier shader errors after a corrected reload. A
+      fresh final capture tab reported no errors, and the GPU check returned
+      <code>glError: 0</code> with no unrunnable programs. Old log text was not
+      treated as a fresh regression.
+    </p>
+    <p>
+      <strong>6. Browser tooling required recovery.</strong> The CUA kernel had
+      expired after inactivity and returned “Kernel state was reset after
+      inactivity. This code was not executed.” The capture tab and handles were
+      initialized again. Rendered frames were persisted to the workspace, so
+      progress did not depend on a transient browser object.
+    </p>
+    <p>
+      <strong>7. Requested color tags were not all present.</strong> The first
+      encode's FFprobe output showed BT.709 matrix coefficients but unknown
+      transfer and primaries despite the requested flags. A lossless remux with
+      the H.264 metadata bitstream filter explicitly set all three color fields
+      and limited range. FFprobe then confirmed all fields as BT.709. The
+      portable encoder now includes that filter. Checking the delivered
+      bitstream matters more than checking the command line.
+    </p>
+    <h2>7. Verification</h2>
+    <p>
+      <code>scripts/check-seasons.mjs</code> checks 4,001 timeline samples: all
+      weights stay bounded, sum to one, change continuously, and have matching
+      numerical first derivatives at 6, 10, 16, 20, 26, and 31 seconds.
+    </p>
+    <p>
+      The capture pass hashed the IDs, local matrices, and instance matrices of
+      the existing textured world meshes at t = 0, 8, 18, 28, and 39.9. All five
+      hashes matched:
+      <code
+        >6681fc8848056b7457533046416fd02b41f985b22edcf8a5754dae9969f5bb4a</code
+      >. This establishes unchanged static mesh transforms in the sampled
+      browser session. It does not prove correct phenology, identical pixels, or
+      every aspect of botanical realism.
+    </p>
+    <p>
+      All 960 frames were saved from the real WebGL canvas and encoded with
+      their continuous synthesized soundtrack. The final capture tab reported no
+      browser errors. The evidence record in
+      <code>artifacts/seasons-export.json</code> includes dimensions, codecs,
+      frame count, capture checks, and integrity hashes. Encoding reproduction
+      details are in <code>docs/FOUR-SEASONS.md</code>.
+    </p>
+    <p>
+      Visual review covered the four seasonal holds and intermediate
+      transitions. Frame differences are checked for isolated spikes around
+      transition boundaries; changing water, moving particles, title fades, and
+      camera motion legitimately change pixels. Such checks can reveal a cut but
+      cannot certify subjective perceptual perfection on every display. Browser
+      playback is verified separately after encoding.
+    </p>
+    <h2>8. Where things stand — limits and useful next experiments</h2>
+    <p>
+      The film, player, source, reproduction notes, and this journey are
+      published alongside the original scene. The original photograph remains
+      credited to Margus Opp under CC BY-SA 4.0. The film is an explicitly
+      identified seasonal adaptation, not a year-long observation of the real
+      Altja River.
+    </p>
+    <p>
+      A single photograph cannot determine hidden geometry, species-specific
+      seasonal behavior, real snowfall, discharge, ice, or the acoustic field.
+      Photorealism would improve through measured material normal/roughness
+      maps, species-specific branching and leaf loss, genuine snow displacement,
+      physical river geometry, and location recordings. The strongest next
+      experiment is to keep the exact geometry/camera invariant and compare one
+      added cue at a time. That separates a useful realism improvement from an
+      attractive change that quietly breaks correspondence.
+    </p>
+    <p>
+      Snow/leaf particles recycle; snow accumulation is procedural; depth
+      shadows use the existing approximate foliage system; sound is synthetic
+      and has not been validated as an ecological recording. No new runtime AI
+      inference is involved. The browser executes authored geometry, shaders,
+      and signal-processing code. No personal memory files were updated; the
+      durable record is the repository.
+    </p>
+    <p class="note">
+      Reference:
+      <a
+        href="https://commons.wikimedia.org/wiki/File:Altja_j%C3%B5gi_Lahemaal.jpg"
+        >Margus Opp, “Altja jõgi Lahemaal.jpg”</a
+      >,
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a
+      >. Creative inspiration:
+      <a href="https://www.youtube.com/watch?v=NXDwvNO4_HI"
+        >the project author's supplied YouTube video</a
+      >. No footage or audio from that video is redistributed.
+    </p>
+  </body>
+</html>
