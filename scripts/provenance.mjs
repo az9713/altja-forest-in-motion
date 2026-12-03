@@ -9,6 +9,7 @@ const excluded = new Set([
   "node_modules",
   "dist",
   "README.txt",
+  "HANDOFF.md",
   "transcript.txt",
 ]);
 async function walk(dir = "") {

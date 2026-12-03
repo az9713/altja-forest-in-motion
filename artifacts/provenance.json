@@ -11,8 +11,8 @@
       "sha256": "d19f6780c69d9c9ce876b7c0a6631e98c72c382b60656413adcd4d69ecefa4cd"
     },
     ".gitignore": {
-      "bytes": 179,
-      "sha256": "3f7ba6fa333426d7ac6a4d220c0a423ba906a04a2574cb288e954c55889c1f10"
+      "bytes": 190,
+      "sha256": "bbe3d02fddf61384c0a9318d139243323288460c6525c7492481f4ed56dde2b6"
     },
     "ATTRIBUTION.md": {
       "bytes": 3434,
@@ -25,10 +25,6 @@
     "DEVELOPMENT-JOURNEY.html": {
       "bytes": 946475,
       "sha256": "1dd8eca29608bb5c27d51edc002fcb1ee69a6557ce58e2f70c3659f38448d108"
-    },
-    "HANDOFF.md": {
-      "bytes": 6903,
-      "sha256": "550a7b9b290022f214e19372e23dcfdeffb4dfac7a69bccadd29ff58beeee035"
     },
     "LICENSE": {
       "bytes": 1090,
@@ -1219,8 +1215,8 @@
       "sha256": "7e87f2f646e45b26fb34b46212d0b7f33d4af428ab06b3b0168f35174c4e5b3e"
     },
     "scripts/provenance.mjs": {
-      "bytes": 1641,
-      "sha256": "df1595e646ed70284dd3ea7d9b6d38cb0f9c19bad64577a0cdd6bd0e96504c9f"
+      "bytes": 1657,
+      "sha256": "09a5bbe9bf9985853b26d7f243fea917fa40f0c0c966ce9cb2f0feccd7f3ccab"
     },
     "scripts/seasons-titles.ass": {
       "bytes": 1082,

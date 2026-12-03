@@ -1,6 +1,7 @@
 node_modules/
 dist/
 artifacts/qa/
+HANDOFF.md
 # Original local notes and the supplied third-party video transcript are not published.
 /README.txt
 /transcript.txt
