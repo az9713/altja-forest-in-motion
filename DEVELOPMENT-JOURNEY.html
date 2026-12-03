@@ -2124,7 +2124,7 @@ for (const [name, entry] of Object.entries(manifest.textures)) {
 console.log(
   &quot;Preserved historical metadata. Run npm run provenance after intentional asset changes.&quot;,
 );
-</code></pre></details><details class="source"><summary>vite.config.js <span>66 lines</span></summary><p class="hash">SHA-256 cee4a4d504c209d71b71bc43e4c112c08fac6917c65844d19fbcbba6f34a79d1</p><pre><code>import { defineConfig } from &quot;vite&quot;;
+</code></pre></details><details class="source"><summary>vite.config.js <span>67 lines</span></summary><p class="hash">SHA-256 20736d121d693b3fdcdde50477bc94b778ed8d230ea29d900bc26fb8bf9800c3</p><pre><code>import { defineConfig } from &quot;vite&quot;;
 import { resolve } from &quot;node:path&quot;;
 import fs from &quot;node:fs/promises&quot;;
 import { captureMiddleware } from &quot;./scripts/capture-middleware.mjs&quot;;
@@ -2156,6 +2156,7 @@ export default defineConfig(({ mode }) =&gt; ({
           &quot;ATTRIBUTION.md&quot;,
           &quot;LICENSE&quot;,
           &quot;THIRD_PARTY_NOTICES.md&quot;,
+          &quot;.gitattributes&quot;,
         ])
           await fs.copyFile(resolve(name), resolve(&quot;dist&quot;, name));
         await fs.mkdir(resolve(&quot;dist/docs/wildlife&quot;), { recursive: true });

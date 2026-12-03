@@ -28,3 +28,5 @@ Sound combines existing synthetic river/wind/bird-like ambience with quiet filte
 ## Milestone record
 
 M01: five-second single-buck idle probe, poor visibility and incomplete contact checks. M02: both species, antler-free doe, continuous seasonal coat treatment, blended behavior, fixed supports and shared sound synthesis. Preserved M01 source/evidence describe that earlier state. Reviews and the quality ledger distinguish prototypes from complete candidates.
+
+M04 is the first complete published baseline, independently reviewed at [U,2,U,2,3,3]. M05 tests revised upper-bank anchors and terrain-aligned foot orientation after a conservative capsule/sight-line audit. The final deer anchor is x=-8.65,z=-0.25; fox x=8.55,z=-1. A 401-time sweep found maximum joint errors 0.114mm/0.0316mm and minimum sole heights -0.113mm/+0.153mm for deer/fox. These are sampled support metrics, not proof of anatomical realism or a whole-body collision certificate. Source and candidate-specific evidence remain under artifacts/wildlife/m05.
