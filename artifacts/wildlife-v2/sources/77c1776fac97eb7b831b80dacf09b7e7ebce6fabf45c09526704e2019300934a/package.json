@@ -1,0 +1,38 @@
+{
+  "name": "altja-woodland-stream",
+  "version": "1.0.0",
+  "description": "Interactive 3D forest stream inspired by the Altja River",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "capture": "vite --host 127.0.0.1 --port 5174 --strictPort --mode capture",
+    "build": "npm run docs && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "check": "node scripts/check-assets.mjs",
+    "docs": "node scripts/build-journey.mjs && node scripts/build-wildlife-journey.mjs && node scripts/build-wildlife-reflections.mjs && node scripts/build-wildlife-v2.mjs && node scripts/build-wildlife-v2-review.mjs && node scripts/build-wildlife-v2-journey.mjs",
+    "provenance": "node scripts/provenance.mjs",
+    "verify": "npm run docs && npm run check && node scripts/check-docs.mjs && node scripts/check-seasons.mjs && node scripts/check-wildlife.mjs && node scripts/check-preview-camera.mjs && node scripts/check-wildlife-v2.mjs && node scripts/check-wildlife-v2-acceptance.mjs && node scripts/check-wildlife-v2-store.mjs",
+    "format": "prettier --write src scripts docs/journey.js docs/journey.css index.html vite.config.js package.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.187.0",
+    "vite": "^8.4.1"
+  },
+  "devDependencies": {
+    "katex": "^0.19.1",
+    "marked": "18.4.0",
+    "prettier": "^3.10.1",
+    "sharp": "^0.35.6"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/az9713/altja-forest-in-motion.git"
+  }
+}

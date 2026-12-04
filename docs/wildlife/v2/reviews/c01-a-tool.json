@@ -1,0 +1,104 @@
+{
+  "candidateId": "v2-c01-a",
+  "conceptId": "C01",
+  "sourceHash": "7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920",
+  "at": "2026-12-04T03:40:53.280Z",
+  "reviewer": {
+    "id": "root-trace-audit",
+    "type": "tool"
+  },
+  "scope": "192 captured frames; source-bound root/camera trace and encoded media verification",
+  "viewingConditions": "1280x720,24fps,8seconds,silent; numerical analysis only",
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "c04c188bf727721d3561c5a2f666551ff8a91f061d70c228cf43ab31b905f5db",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "unassessed"
+        },
+        "continuity": {
+          "state": "unassessed"
+        },
+        "engagement": {
+          "state": "unassessed"
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed"
+        },
+        "locomotion": {
+          "state": "pass",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-a/motion-audit.json"
+          ],
+          "measurements": {
+            "rootTravelMeters": 3.0594117081556718,
+            "maxStanceSlipMeters": 0.40140309153304016,
+            "maxSolePenetrationMeters": 0.012680043775092131,
+            "maxTargetError": 0.21469599502515327,
+            "phases": [
+              "notice",
+              "approach",
+              "inspect"
+            ],
+            "hasWalkClip": true,
+            "completeAction": true
+          }
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "unassessed"
+        },
+        "coupling": {
+          "state": "fail",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-a/motion-audit.json"
+          ],
+          "measurements": {
+            "rootTravelMeters": 3.0594117081556718,
+            "maxStanceSlipMeters": 0.40140309153304016,
+            "maxSolePenetrationMeters": 0.012680043775092131,
+            "maxTargetError": 0.21469599502515327,
+            "phases": [
+              "notice",
+              "approach",
+              "inspect"
+            ],
+            "hasWalkClip": true,
+            "completeAction": true
+          }
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "findings": [
+    {
+      "blockerId": "coupling",
+      "methodId": "native-distance-ik",
+      "failure": "Sampled stance slip reaches 0.401m.",
+      "hypothesis": "Targets following native feet and a crouched flat body do not preserve planted support on the bank.",
+      "change": "Use phase-locked support targets and a terrain-aligned body frame.",
+      "prediction": "Reduce measured stance slip below the declared 0.05m guard while retaining readable travel.",
+      "test": "Re-render same concept and audit trace plus visible contacts.",
+      "result": "Failed 0.05m guard; 0.401m recorded.",
+      "nextAction": "Change the motion representation and review the revised footage.",
+      "resolved": false
+    }
+  ]
+}

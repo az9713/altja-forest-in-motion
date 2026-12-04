@@ -17,7 +17,12 @@ async function walk(dir = "") {
   for (const item of await fs.readdir(path.join(root, dir), {
     withFileTypes: true,
   })) {
-    if (excluded.has(item.name) || item.name.startsWith(".env")) continue;
+    if (
+      excluded.has(item.name) ||
+      item.name.startsWith(".env") ||
+      item.name.startsWith("altja-wildlife-v2-observations")
+    )
+      continue;
     const rel = (dir ? dir + "/" : "") + item.name;
     if (rel === "artifacts/provenance.json" || rel === "artifacts/qa") continue;
     if (item.isDirectory()) out.push(...(await walk(rel)));

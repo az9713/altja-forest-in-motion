@@ -5,6 +5,7 @@ HANDOFF.md
 # Original local notes and the supplied third-party video transcript are not published.
 /README.txt
 /transcript.txt
+/altja-wildlife-v2-observations*.json
 /.env
 /.env.*
 !/.env.example

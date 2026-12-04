@@ -1,0 +1,3503 @@
+{
+  "version": 2,
+  "contract": "docs/wildlife/v2/contract.json",
+  "status": "stopped_unresolved",
+  "captures": [
+    {
+      "version": 2,
+      "conceptId": "C01",
+      "methodId": "native-distance-ik",
+      "stage": "preview",
+      "duration": 8,
+      "film": "summer",
+      "id": "v2-c01-a",
+      "sourceHash": "7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920",
+      "files": {
+        "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "804eb6746f41b04e17671353fa063357186f33ddad8803dc7ef10fcbb4c227fe",
+        "scripts/lib/wildlife-v2-policy.mjs": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-motion.js": "6722e7a714e218bc8e4b848b470f2bdb2f6db242bc63f56ea2930f03d135fc23",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "reservedAt": "2026-12-04T03:24:03.408Z",
+      "updatedAt": "2026-12-04T03:24:31.292Z",
+      "encodedAt": "2026-12-04T03:25:14.175Z",
+      "output": "public/media/wildlife-v2/v2-c01-a.mp4",
+      "sha256": "c04c188bf727721d3561c5a2f666551ff8a91f061d70c228cf43ab31b905f5db"
+    },
+    {
+      "version": 2,
+      "conceptId": "C01",
+      "methodId": "phase-locked-terrain-ik",
+      "blockerId": "coupling",
+      "methodChange": {
+        "description": "Replace native-following hoof targets with stance/swing anchors and a terrain-aligned body frame; retain species-specific root calibration.",
+        "addresses": [
+          "coupling",
+          "pose_continuity"
+        ],
+        "evidence": "artifacts/wildlife-v2/phase-lock-probe-C01.json"
+      },
+      "stage": "preview",
+      "duration": 8,
+      "film": "summer",
+      "id": "v2-c01-b",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "files": {
+        "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "bd0d175fd640b04ab629ad5c2596f2f67f840731c3c4020fbacea9c720a2e598",
+        "scripts/lib/wildlife-v2-policy.mjs": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "9eec2f8008314f18d4e9becb3bd274e0f1b86e5afd765c4632dcecba52525a13",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "reservedAt": "2026-12-04T03:42:23.242Z",
+      "updatedAt": "2026-12-04T03:42:49.614Z",
+      "encodedAt": "2026-12-04T03:43:54.674Z",
+      "output": "public/media/wildlife-v2/v2-c01-b.mp4",
+      "sha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431"
+    },
+    {
+      "version": 2,
+      "conceptId": "C02",
+      "methodId": "phase-locked-terrain-ik",
+      "stage": "preview",
+      "duration": 8,
+      "film": "summer",
+      "id": "v2-c02-a",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "files": {
+        "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "bd0d175fd640b04ab629ad5c2596f2f67f840731c3c4020fbacea9c720a2e598",
+        "scripts/lib/wildlife-v2-policy.mjs": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "9eec2f8008314f18d4e9becb3bd274e0f1b86e5afd765c4632dcecba52525a13",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "reservedAt": "2026-12-04T03:46:01.755Z",
+      "updatedAt": "2026-12-04T03:46:38.753Z",
+      "encodedAt": "2026-12-04T03:48:25.460Z",
+      "output": "public/media/wildlife-v2/v2-c02-a.mp4",
+      "sha256": "3c060aafdf3ebd2468f7948904e978bc33609ab05e16c66ece0109cafe39c7c3"
+    },
+    {
+      "version": 2,
+      "conceptId": "C03",
+      "methodId": "phase-locked-terrain-ik",
+      "stage": "preview",
+      "duration": 8,
+      "film": "summer",
+      "id": "v2-c03-a",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "files": {
+        "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "bd0d175fd640b04ab629ad5c2596f2f67f840731c3c4020fbacea9c720a2e598",
+        "scripts/lib/wildlife-v2-policy.mjs": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "9eec2f8008314f18d4e9becb3bd274e0f1b86e5afd765c4632dcecba52525a13",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "reservedAt": "2026-12-04T03:48:50.759Z",
+      "updatedAt": "2026-12-04T03:49:36.250Z",
+      "encodedAt": "2026-12-04T03:50:29.457Z",
+      "output": "public/media/wildlife-v2/v2-c03-a.mp4",
+      "sha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf"
+    },
+    {
+      "version": 2,
+      "conceptId": "C03",
+      "methodId": "level-bank-settle-ik",
+      "blockerId": "coupling",
+      "methodChange": {
+        "description": "Shallow visible routes, twelve-degree torso cap, finite sequential settling steps and bidirectional sole-height correction.",
+        "addresses": [
+          "coupling",
+          "readability",
+          "posture"
+        ],
+        "evidence": [
+          "docs/wildlife/v2/reviews/c03-a-rest-tool.json",
+          "artifacts/wildlife-v2/phase-lock-probe-C03.json"
+        ]
+      },
+      "stage": "preview",
+      "duration": 8,
+      "film": "summer",
+      "id": "v2-c03-b",
+      "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+      "files": {
+        "docs/wildlife/v2/contract.json": "efd76d662c77dbaf1410e8bed454786563c71f40c86e8ed506822eaf0f13610a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "1ed0403f66dd74c9878a96128d8623fe99627f81a12d84d92c1c2dfa0624b21c",
+        "scripts/lib/wildlife-v2-policy.mjs": "2c76926b620389b29a3f61a5f276a98056eecda4618ccccd7804dcadae02dc7b",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "04b305c8f0ef8b8a417647a76c63680292817bbc673849da4f246e5c42d29224",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "ccfcad93127452ab6d36c6651c4b8f608e1dfbba00d88f6af6071bd64cee5340",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "7a75c1bf834a81d1f42ff2f8ae2cc4e167da0ca1ff17f8f0eef11c87e33dadd3",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "reservedAt": "2026-12-04T04:38:39.939Z",
+      "updatedAt": "2026-12-04T04:39:09.834Z",
+      "encodedAt": "2026-12-04T04:39:24.965Z",
+      "output": "public/media/wildlife-v2/v2-c03-b.mp4",
+      "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436"
+    },
+    {
+      "version": 2,
+      "conceptId": "C03",
+      "methodId": "level-bank-settle-ik",
+      "blockerId": "staging",
+      "methodChange": {
+        "description": "Reverse deer approach into view and use a lateral fox route on shallow banks; lower fox root by20mm for reach. Matched shell-on/off diagnostics identify stretched near-view shell triangles; disable unstable optional shells in v2.",
+        "addresses": [
+          "staging",
+          "coupling"
+        ],
+        "evidence": [
+          "docs/wildlife/v2/reviews/c03-b-staging.json",
+          "docs/wildlife/v2/reviews/c03-b-support-recheck.json"
+        ]
+      },
+      "stage": "preview",
+      "duration": 8,
+      "film": "summer",
+      "id": "v2-c03-c",
+      "sourceHash": "77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a",
+      "files": {
+        "docs/wildlife/v2/contract.json": "efd76d662c77dbaf1410e8bed454786563c71f40c86e8ed506822eaf0f13610a",
+        "index.html": "be647cce3cc43538e543e1f826cc6edc0d8bdf3467d81f4826f1be9d92aea652",
+        "package-lock.json": "beb5bac77278294dab722a991aa65bfcb3b148c650039648e82bb1881e96d00c",
+        "package.json": "2c719da3686c9d0fa88006c30f2e8e4ee19a3e89e7fb3f6e5f450ae9beeaaad3",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "9c2ee3b16ef36bdbab180788186c722a3902988f29094fd29360108b0c5372b3",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "96529e88352a29afae3627c8181cce816ec31d982de7ef1d79977be4726cb22f",
+        "scripts/lib/wildlife-v2-policy.mjs": "80393ec636815bf292873967b2dcd7eb0c6b8a6f7a092177abfe7717e8a9effc",
+        "scripts/lib/wildlife-v2-store.mjs": "a83c7ed860b2d2ae6480b69f26ee5e00416d8d39cccad3933a7d2fdaeaf710e4",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "0caf4db4304682302b91566aefe6f282c0e9408f0e6656c587538d09ffbb6e82",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "83c75695c11e91227791865d0036e9a7fc3a034266fb5bd8121f75863b60455e",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "369d8d62e310e38724da1585fe259e567b49167f523473fa8a175f49bbc31fef",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "917973cc49cd57b7c4859d3744034e096a0193e0fd32b1f965997501e12e0f6a",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406",
+        "vite.config.js": "20736d121d693b3fdcdde50477bc94b778ed8d230ea29d900bc26fb8bf9800c3"
+      },
+      "state": "complete",
+      "reservedAt": "2026-12-04T04:54:25.132Z",
+      "updatedAt": "2026-12-04T04:54:52.228Z",
+      "encodedAt": "2026-12-04T04:55:09.883Z",
+      "output": "public/media/wildlife-v2/v2-c03-c.mp4",
+      "sha256": "eadb79d1bf14a0737b5fa082651fbf3e1460322b5123eda00a1fbc22fdaa8ae4"
+    }
+  ],
+  "reviews": [
+    {
+      "version": 2,
+      "candidateId": "v2-c01-a",
+      "conceptId": "C01",
+      "methodId": "native-distance-ik",
+      "sourceHash": "7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920",
+      "at": "2026-12-04T03:32:35.146Z",
+      "reviewer": {
+        "type": "model",
+        "id": "/root/review_v2_c01_a"
+      },
+      "scope": "Frozen C01-a preview only. Independent full decode, twelve timestamp samples, adjacent-frame/crop inspection, frozen rig repeat/seek reconstruction and raw-trace recomputation. No full seasonal film, off-path live world or human pilot.",
+      "viewingConditions": "Native1280x720 decoded JPEGs and native crops; some2x crops used to inspect limb changes without claiming extra source detail. Browser normal-speed playback could not be opened because the shared Chrome profile was already in use. No uninterrupted perceptual playback or listening assessment is claimed.",
+      "humanAssessment": null,
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "c04c188bf727721d3561c5a2f666551ff8a91f061d70c228cf43ab31b905f5db",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "scored",
+              "value": 1,
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-a/capture.json: hind_hoof_L grounded-band displacement0.401403092m from0.000 to1.666667s; much of this interval is visually occluded",
+                "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L target error0.214695995m at5.166667s; decoded crops at5.000/5.167/5.333s show pronounced foreleg splay while head lowers",
+                "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected"
+              ]
+            },
+            "continuity": {
+              "state": "unassessed",
+              "facets": {
+                "visual": {
+                  "state": "scored",
+                  "value": 2,
+                  "evidence": [
+                    "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected",
+                    "27 frozen source/asset hashes and media SHA independently verified; source root/camera formulas match the registered source; no identity/scenery swap in inspected timeline",
+                    "Independent frozen untextured-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 give identical Float32 bone matrices(maxdelta0)"
+                  ]
+                },
+                "auditory": {
+                  "state": "unassessed",
+                  "reason": "Silent motion study; no perceptual auditory assessment."
+                }
+              }
+            },
+            "engagement": {
+              "state": "unassessed",
+              "reason": "Unfamiliar human pilot absent. Provisional model observations are separate."
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed",
+              "reason": "Requires declared unfamiliar-viewer pilot; a model cannot certify it."
+            },
+            "locomotion": {
+              "state": "pass",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-a/capture.json: root trace notice→approach→inspect; deer travel 3.059411708m",
+                "Native decoded frames at0,.5,1,1.5,2,2.5,3,3.5,4,4.5,5.5,7.5s: deer initially concealed by trunk/understory; readable emergence around2s; wide-shot animal remains small and peripheral"
+              ],
+              "scope": "A translating approach and lowered-head inspection are present; physical support fails separately under coupling."
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "fail",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected"
+              ],
+              "scope": "Identity/root/camera coherence holds in the checked preview, but visible articulated pose continuity fails at the front-foot transition."
+            },
+            "coupling": {
+              "state": "fail",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-a/capture.json: hind_hoof_L grounded-band displacement0.401403092m from0.000 to1.666667s; much of this interval is visually occluded",
+                "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L target error0.214695995m at5.166667s; decoded crops at5.000/5.167/5.333s show pronounced foreleg splay while head lowers",
+                "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected"
+              ]
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "provisionalModelObservations": {
+        "engagement": {
+          "value": 2,
+          "evidence": [
+            "Native decoded frames at0,.5,1,1.5,2,2.5,3,3.5,4,4.5,5.5,7.5s: deer initially concealed by trunk/understory; readable emergence around2s; wide-shot animal remains small and peripheral",
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: root trace notice→approach→inspect; deer travel 3.059411708m"
+          ],
+          "notAHumanGrade": true
+        },
+        "visualFidelity": {
+          "value": 2,
+          "reason": "Smooth simplified anatomy/coating and forest cards remain; preview sensory dimension is N/A by contract."
+        },
+        "visualContinuity": {
+          "value": 2,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected"
+          ],
+          "notACombinedGrade": true
+        }
+      },
+      "findings": [
+        {
+          "severity": "high",
+          "blockerId": "coupling",
+          "methodId": "native-distance-ik",
+          "failure": "Grounded-foot support does not remain planted through travel and the browse transition; the pose reaches a21.5cm target mismatch.",
+          "hypothesis": "Recomputing horizontal targets from the already moving/blended native pose does not preserve touchdown anchors, while the stationary stance solver cannot consistently absorb the pose/root transition.",
+          "change": "Introduce explicit stance/swing ownership and world-space touchdown anchors evaluated from the distance-driven gait; blend to the stopping/browse stance without changing planted targets abruptly.",
+          "prediction": "The same approach has sampled stance slip at most0.05m and no pronounced foreleg splay at5.0–5.5s; target error is reported rather than hidden.",
+          "test": "Repeat the complete frozen192-frame trace audit, inspect the actual encoded approach and browse transition, and compare contact-band displacement and adjacent foot motion.",
+          "result": "C01-a fails:0.401403092m sampled stance displacement;0.214695995m target error at5.166667s. The worst early slip interval is occluded, so its magnitude is numerical evidence, not a claimed clear visual observation.",
+          "nextAction": "Revise the gait/support method before expanding this concept or polishing its surface.",
+          "resolved": false
+        },
+        {
+          "severity": "high",
+          "blockerId": "continuity",
+          "methodId": "native-distance-ik",
+          "failure": "A front hoof changes position by23.7cm in one24fps step during the stationary-root inspection transition.",
+          "hypothesis": "The blend/contact-target selection admits a discontinuous target or correction branch near the browse pose.",
+          "change": "Make contact-state transitions and planted target interpolation continuous; retain the repeated-time restoration already verified.",
+          "prediction": "The5.292→5.333s transition no longer produces the current abrupt foot displacement or corresponding splay change.",
+          "test": "Inspect every adjacent frame over4.8–5.6s, compute joint displacement with a stationary root, and repeat frozen seeking checks.",
+          "result": "Independent raw-trace recomputation found0.236682375m front_hoof_L displacement from5.291667 to5.333333s; adjacent decoded crops confirm a changed foot placement. Repeated-time and nonmonotonic seeking themselves remain deterministic.",
+          "nextAction": "Treat the articulated transition as a blocking defect even though scenery/camera and repeatability pass their narrower checks.",
+          "resolved": false
+        },
+        {
+          "severity": "medium",
+          "blockerId": "readability",
+          "methodId": "native-distance-ik",
+          "failure": "The moving animal is initially concealed and remains peripheral in the unchanged wide camera.",
+          "hypothesis": "A viewer concentrating on the stream may miss the approach and only see its final head-down pose.",
+          "change": "Use a route/reveal timing that exposes head, torso and meaningful support silhouette in an existing bank gap, then collect unlabelled unfamiliar-viewer observations.",
+          "prediction": "The viewer can locate and describe the approach without a cue about the left bank; no extra tree/rock/camera change is needed.",
+          "test": "Declared human pilot plus matched normal-speed footage; review native-size wide frames rather than only enlarged crops.",
+          "result": "Model inspection locates the deer reliably around2s; the0–1.5s approach is substantially occluded. This is a discoverability risk, not a certified human failure or pass.",
+          "nextAction": "Keep human readability U and assess after the contact correction; do not infer engagement from3.06m root travel.",
+          "resolved": false
+        }
+      ],
+      "independentChecks": {
+        "mediaSha256": "c04c188bf727721d3561c5a2f666551ff8a91f061d70c228cf43ab31b905f5db",
+        "frozenSourceFilesVerified": 27,
+        "fullDecode": true,
+        "durationSeconds": 8,
+        "frames": 192,
+        "audioStreams": 0,
+        "rawTraceRecomputed": {
+          "maxStanceSlipMeters": 0.40140309153304016,
+          "worstSlipInterval": [
+            0,
+            1.6666666666666667
+          ],
+          "maxTargetErrorMeters": 0.21469599502515327,
+          "worstTargetTime": 5.166666666666667,
+          "maxAdjacentFootDisplacementMeters": 0.23668237549305593,
+          "worstAdjacentTimes": [
+            5.291666666666667,
+            5.333333333333333
+          ]
+        },
+        "frozenRigRepeat": {
+          "repetitions": 100,
+          "time": 3,
+          "maxMatrixDelta": 0,
+          "nonMonotonicSeek": [
+            1,
+            7,
+            3
+          ],
+          "seekMaxMatrixDelta": 0
+        },
+        "temporaryInspectionEvidence": "artifacts/qa/c01-a-independent-review (ignored diagnostic extracts, reproducible from retained MP4; not a publication dependency)"
+      },
+      "limitations": [
+        "Separate model execution is not independent human or ecological-expert validation.",
+        "No uninterrupted normal-speed browser playback: shared Chrome profile was already in use; no attempt was made to stop the parent browser.",
+        "No human engagement/readability pilot and no perceptual audio assessment.",
+        "Twelve timeline samples plus targeted adjacent frames do not establish every visual transition or complete collision freedom.",
+        "Stance-band joint displacement is a sampled heuristic; its worst early interval is occluded in the picture.",
+        "The8-second preview cannot certify seasonal development,18-second live loop,off-path behavior or final summer/seasonal artifacts."
+      ],
+      "recommendation": "Do not select C01-a for full production. Correct support and the articulated transition, retain the approach as a meaningful change from v1, and keep human readability/engagement unassessed."
+    },
+    {
+      "candidateId": "v2-c01-a",
+      "conceptId": "C01",
+      "sourceHash": "7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920",
+      "at": "2026-12-04T03:40:53.280Z",
+      "reviewer": {
+        "id": "root-trace-audit",
+        "type": "tool"
+      },
+      "scope": "192 captured frames; source-bound root/camera trace and encoded media verification",
+      "viewingConditions": "1280x720,24fps,8seconds,silent; numerical analysis only",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "c04c188bf727721d3561c5a2f666551ff8a91f061d70c228cf43ab31b905f5db",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "unassessed"
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "engagement": {
+              "state": "unassessed"
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed"
+            },
+            "locomotion": {
+              "state": "pass",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-a/motion-audit.json"
+              ],
+              "measurements": {
+                "rootTravelMeters": 3.0594117081556718,
+                "maxStanceSlipMeters": 0.40140309153304016,
+                "maxSolePenetrationMeters": 0.012680043775092131,
+                "maxTargetError": 0.21469599502515327,
+                "phases": [
+                  "notice",
+                  "approach",
+                  "inspect"
+                ],
+                "hasWalkClip": true,
+                "completeAction": true
+              }
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "coupling": {
+              "state": "fail",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-a/motion-audit.json"
+              ],
+              "measurements": {
+                "rootTravelMeters": 3.0594117081556718,
+                "maxStanceSlipMeters": 0.40140309153304016,
+                "maxSolePenetrationMeters": 0.012680043775092131,
+                "maxTargetError": 0.21469599502515327,
+                "phases": [
+                  "notice",
+                  "approach",
+                  "inspect"
+                ],
+                "hasWalkClip": true,
+                "completeAction": true
+              }
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "findings": [
+        {
+          "blockerId": "coupling",
+          "methodId": "native-distance-ik",
+          "failure": "Sampled stance slip reaches 0.401m.",
+          "hypothesis": "Targets following native feet and a crouched flat body do not preserve planted support on the bank.",
+          "change": "Use phase-locked support targets and a terrain-aligned body frame.",
+          "prediction": "Reduce measured stance slip below the declared 0.05m guard while retaining readable travel.",
+          "test": "Re-render same concept and audit trace plus visible contacts.",
+          "result": "Failed 0.05m guard; 0.401m recorded.",
+          "nextAction": "Change the motion representation and review the revised footage.",
+          "resolved": false
+        }
+      ]
+    },
+    {
+      "version": 2,
+      "candidateId": "v2-c01-b",
+      "conceptId": "C01",
+      "methodId": "phase-locked-terrain-ik",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "at": "2026-12-04T03:51:18.869Z",
+      "reviewDate": "2026-12-03",
+      "timezone": "America/Los_Angeles",
+      "reviewer": {
+        "type": "model",
+        "id": "/root/review_v2_c01_b"
+      },
+      "scope": "Frozen C01-b preview only, compared with C01-a retained evidence. Independent full decode, eight wide timeline samples, targeted adjacent crops, raw-trace recomputation, frozen-source/asset hash verification and frozen-rig repeat/seek reconstruction. No full seasonal film or off-path live assessment.",
+      "viewingConditions": "Native1280x720 decoded JPEGs and native-size crops. Offline inspection only as requested while root captured other concepts. No uninterrupted normal-speed perceptual viewing and no listening claim.",
+      "humanAssessment": null,
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "scored",
+              "value": 2,
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection.",
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: independently recomputed grounded-band displacement0.047341104m, minimum-sole penetration0.003548998m and maximum joint-target error0.000316530m. These are sampled kinematic results, not a visual or anatomical certificate.",
+                "Rendered3–7.5s pose follows the steep bank normal strongly; anatomy/posture remains visibly constructed and has not been reference-calibrated. The support improvement does not certify balance, forces or anatomical ranges."
+              ]
+            },
+            "continuity": {
+              "state": "unassessed",
+              "facets": {
+                "visual": {
+                  "state": "scored",
+                  "value": 3,
+                  "evidence": [
+                    "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+                    "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay.",
+                    "28 frozen source/asset hashes and registered MP4 hash independently verified; all192 frames decode, camera/landmark identities remain coherent in inspected timeline.",
+                    "Independent frozen-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 yield exactly equal Float32 bone matrices. Four captured-time joint comparisons have maximum difference3.14e−11m."
+                  ]
+                },
+                "auditory": {
+                  "state": "unassessed",
+                  "reason": "Silent motion study; no auditory assessment."
+                }
+              }
+            },
+            "engagement": {
+              "state": "unassessed",
+              "reason": "Unfamiliar human pilot absent; provisional model opinion retained separately."
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed",
+              "reason": "Requires declared unfamiliar-human pilot."
+            },
+            "locomotion": {
+              "state": "pass",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection."
+              ],
+              "scope": "A complete translating approach and inspection are present; support and engagement have separate verdicts."
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "pass",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay.",
+                "28 frozen source/asset hashes and registered MP4 hash independently verified; all192 frames decode, camera/landmark identities remain coherent in inspected timeline.",
+                "Independent frozen-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 yield exactly equal Float32 bone matrices. Four captured-time joint comparisons have maximum difference3.14e−11m."
+              ],
+              "scope": "Sampled visual/articulated continuity and deterministic source behavior only. No audiovisual or18-second/live/seasonal certification."
+            },
+            "coupling": {
+              "state": "unassessed",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: independently recomputed grounded-band displacement0.047341104m, minimum-sole penetration0.003548998m and maximum joint-target error0.000316530m. These are sampled kinematic results, not a visual or anatomical certificate.",
+                "Decoded native wide frames at0,1,2,3,4,5,6,7.5s: early deer movement is substantially concealed by trunk/understory; later head/torso are readable when sought, while meaningful support remains partly masked by the diagonal timber/vegetation."
+              ],
+              "reason": "The numerical guard passes, but default wide footage conceals too much of the feet to independently establish the complete visual support claim through travel. No clear new planted-foot failure was identified in inspected visible segments. A matched off-path contact diagnostic would resolve this evidence gap."
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "provisionalModelObservations": {
+        "engagement": {
+          "value": 2,
+          "notAHumanGrade": true,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection.",
+            "Decoded native wide frames at0,1,2,3,4,5,6,7.5s: early deer movement is substantially concealed by trunk/understory; later head/torso are readable when sought, while meaningful support remains partly masked by the diagonal timber/vegetation."
+          ],
+          "reason": "A real encounter develops, but it remains small/peripheral and partly hidden. No audience interest is certified."
+        },
+        "visualFidelity": {
+          "value": 2,
+          "notAnApplicableCombinedGrade": true,
+          "reason": "Simplified anatomy/coating and forest cards remain visible; sensory isN/A for preview under this contract."
+        },
+        "visualContinuity": {
+          "value": 3,
+          "notACombinedGrade": true,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay."
+          ]
+        }
+      },
+      "findings": [
+        {
+          "severity": "medium",
+          "blockerId": "coupling-evidence",
+          "methodId": "phase-locked-terrain-ik",
+          "failure": "Complete visible contact cannot be assessed from the occluded wide-shot supports, despite materially improved sampled support metrics.",
+          "hypothesis": "The apparent support uncertainty is now primarily a visibility/evidence gap rather than the former permanent-target defect.",
+          "change": "Render matched off-path foot-level diagnostics from the frozen candidate at stance, swing and browse times; retain the final movie camera and show both views as distinct evidence.",
+          "prediction": "Visible contact/swing and limb shape can be compared against the measured intervals without inferring a pass from the numeric threshold.",
+          "test": "Inspect all four feet in matched diagnostic views at1.5–2.5s and4.8–5.6s, then keep the final wide-view unlabelled human test separate.",
+          "result": "Numerical slip guard passes at0.04734m and target error is0.000317m; the wide film partially masks the supports, so the model coupling verdict remainsU.",
+          "nextAction": "Resolve the support-evidence gap before selection; do not spend a revision solely to suppress the benign airborne-swing maximum.",
+          "resolved": false
+        },
+        {
+          "severity": "medium",
+          "blockerId": "readability",
+          "methodId": "phase-locked-terrain-ik",
+          "failure": "The early approach remains concealed and the encounter remains peripheral in the unchanged wide composition.",
+          "hypothesis": "An unfamiliar viewer following the stream may notice the animal only after most of its travel has occurred.",
+          "change": "Collect the declared unlabelled pilot and, if it fails, retime the route/reveal through an existing gap rather than add surface detail.",
+          "prediction": "Viewer descriptions distinguish the arrival from the final browsing pose without location cues.",
+          "test": "Three unfamiliar-viewer observations under the declared protocol; inspect native wide footage rather than only enlarged crops.",
+          "result": "Model can locate the later encounter, but early travel is substantially occluded and no human evidence exists.",
+          "nextAction": "Keep readability and engagementU; test the encounter rather than treating3.06m travel as interest.",
+          "resolved": false
+        }
+      ],
+      "independentChecks": {
+        "frozenSourceFilesVerified": 28,
+        "mediaSha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+        "fullDecode": true,
+        "durationSeconds": 8,
+        "frames": 192,
+        "audioStreams": 0,
+        "rawTraceRecomputed": {
+          "roe-doe": {
+            "travel": 3.059411708155672,
+            "slip": 0.047341104317654044,
+            "penetration": 0.00354899775076456,
+            "error": 0.0003165295881576368,
+            "worstSlip": {
+              "start": 1.5,
+              "end": 2.1666666666666665,
+              "foot": "hind_hoof_R"
+            }
+          },
+          "red-fox": {
+            "travel": 0,
+            "slip": 0.0011385485487862901,
+            "penetration": 0,
+            "error": 0.000009993018554473056,
+            "worstSlip": {
+              "start": 0,
+              "end": 6.875,
+              "foot": "hind_hoof_R"
+            }
+          }
+        },
+        "frozenRigRepeat": {
+          "repetitions": 100,
+          "time": 3,
+          "maxMatrixDelta": 0,
+          "nonMonotonicSeek": [
+            1,
+            7,
+            3
+          ],
+          "seekMaxMatrixDelta": 0,
+          "maxCapturedJointDelta": 3.131339632034269e-11,
+          "largestAfterStop": [
+            {
+              "time": 5.166666666666667,
+              "foot": "front_hoof_L",
+              "distance": 0.015991851846763196
+            },
+            {
+              "time": 5.5,
+              "foot": "front_hoof_L",
+              "distance": 0.012120227466168396
+            },
+            {
+              "time": 5.541666666666667,
+              "foot": "front_hoof_L",
+              "distance": 0.0048347762916172024
+            },
+            {
+              "time": 5.333333333333333,
+              "foot": "front_hoof_R",
+              "distance": 0.004429872249545947
+            },
+            {
+              "time": 5.291666666666667,
+              "foot": "front_hoof_R",
+              "distance": 0.003972004501602511
+            }
+          ]
+        },
+        "maximumAdjacentFootDisplacement": {
+          "time": 2.375,
+          "previousTime": 2.3333333333333335,
+          "name": "roe-doe",
+          "foot": "hind_hoof_R",
+          "delta": [
+            0.029305855708377848,
+            -0.007709379151637941,
+            0.14509450361222864
+          ],
+          "distance": 0.14822510814360368,
+          "rootDelta": [
+            0.008885220203602273,
+            -0.002718101471905876,
+            0.04442610101800826
+          ],
+          "min": 0.07245341082342227,
+          "max": 0.10279134428900372,
+          "error": 0.00000843050120388614
+        },
+        "temporaryInspectionEvidence": "artifacts/qa/c01-b-independent-review (ignored, reproducible extracts)"
+      },
+      "comparisonWithC01a": {
+        "sampledStanceSlipMeters": [
+          0.40140309153304016,
+          0.047341104317654044
+        ],
+        "maxTargetErrorMeters": [
+          0.21469599502515327,
+          0.0003165295881576368
+        ],
+        "largestPostStopAdjacentFootDisplacementMeters": [
+          0.23668237549305593,
+          0.015991851846763196
+        ],
+        "credibilityGrades": [
+          1,
+          2
+        ],
+        "provisionalVisualContinuityGrades": [
+          2,
+          3
+        ],
+        "staging": "The same root path and wide camera retain the original early occlusion/readability risk."
+      },
+      "limitations": [
+        "Separate model execution is not independent human or ecological-expert validation.",
+        "Offline sampling and numerical reconstruction are not uninterrupted normal-speed audiovisual assessment.",
+        "The0.148m maximum is an airborne swing peak with smooth neighboring magnitudes; maximum displacement alone is not a discontinuity detector.",
+        "Sampled joint/sole-band metrics do not establish sole friction, force balance, anatomical limits or complete collision freedom.",
+        "Partly concealed feet prevent a strong visual support verdict; an off-path diagnostic is still needed.",
+        "The8-second preview does not certify18-second live behavior, interrupted seasons, or complete summer/seasonal deliverables."
+      ],
+      "recommendation": "C01-b is a substantial mechanical improvement over C01-a. Do not reject it merely for the0.148m airborne-swing peak, and do not select it solely because numerical guards pass. Resolve contact-visibility evidence and the declared human readability pilot before full production."
+    },
+    {
+      "version": 2,
+      "candidateId": "v2-c01-b",
+      "conceptId": "C01",
+      "methodId": "phase-locked-terrain-ik",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "at": "2026-12-04T04:03:45.879Z",
+      "reviewDate": "2026-12-03",
+      "timezone": "America/Los_Angeles",
+      "reviewer": {
+        "type": "model",
+        "id": "/root/review_v2_c01_b"
+      },
+      "scope": "Twelve supplementary off-path stills at1.5,2,2.5,4.8,5.2,5.6s from the same frozen C01-b source and unchanged encoded movie. Independent still/movie hashes and frozen-rig posture/foot-coordinate reconstruction. Original film grades retained; only the coupling gate receives new evidence.",
+      "viewingConditions": "Offline twelve-view contact sheet plus native-size diagnostic views00,04,07,09,11. No shared browser, uninterrupted video replay, human pilot or listening assessment.",
+      "humanAssessment": null,
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "scored",
+              "value": 2,
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection.",
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: independently recomputed grounded-band displacement0.047341104m, minimum-sole penetration0.003548998m and maximum joint-target error0.000316530m. These are sampled kinematic results, not a visual or anatomical certificate.",
+                "Rendered3–7.5s pose follows the steep bank normal strongly; anatomy/posture remains visibly constructed and has not been reference-calibrated. The support improvement does not certify balance, forces or anatomical ranges."
+              ]
+            },
+            "continuity": {
+              "state": "unassessed",
+              "facets": {
+                "visual": {
+                  "state": "scored",
+                  "value": 3,
+                  "evidence": [
+                    "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+                    "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay.",
+                    "28 frozen source/asset hashes and registered MP4 hash independently verified; all192 frames decode, camera/landmark identities remain coherent in inspected timeline.",
+                    "Independent frozen-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 yield exactly equal Float32 bone matrices. Four captured-time joint comparisons have maximum difference3.14e−11m."
+                  ]
+                },
+                "auditory": {
+                  "state": "unassessed",
+                  "reason": "Silent motion study; no auditory assessment."
+                }
+              }
+            },
+            "engagement": {
+              "state": "unassessed",
+              "reason": "Unfamiliar human pilot absent; provisional model opinion retained separately."
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed",
+              "reason": "Requires declared unfamiliar-human pilot."
+            },
+            "locomotion": {
+              "state": "pass",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection."
+              ],
+              "scope": "A complete translating approach and inspection are present; support and engagement have separate verdicts."
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "pass",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay.",
+                "28 frozen source/asset hashes and registered MP4 hash independently verified; all192 frames decode, camera/landmark identities remain coherent in inspected timeline.",
+                "Independent frozen-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 yield exactly equal Float32 bone matrices. Four captured-time joint comparisons have maximum difference3.14e−11m."
+              ],
+              "scope": "Sampled visual/articulated continuity and deterministic source behavior only. No audiovisual or18-second/live/seasonal certification."
+            },
+            "coupling": {
+              "state": "fail",
+              "evidence": [
+                "public/media/wildlife-v2/diagnostics/c01-b-foot-00.jpg",
+                "public/media/wildlife-v2/diagnostics/c01-b-foot-04.jpg",
+                "public/media/wildlife-v2/diagnostics/c01-b-foot-07.jpg",
+                "public/media/wildlife-v2/diagnostics/c01-b-foot-09.jpg",
+                "public/media/wildlife-v2/diagnostics/c01-b-foot-11.jpg",
+                "Frozen src/wildlife-v2-motion.js: bodyTilt defaults to1; root body-up is aligned to the terrain normal rather than a gravity/support constraint.",
+                "Frozen-rig reconstruction at4.8/5.2/5.6s: body-up leans39.14686degrees from world vertical. The hips/chest midpoint proxy is0.3284/0.3127/0.2709m downhill beyond the maximum hoof-joint x coordinate; this is not a calibrated center of mass.",
+                "artifacts/wildlife-v2/v2-c01-b/support-views.json: at5.2s front_hoof_L sole band remains0.0230–0.0589m above terrain while the root is stationary; this is supporting pose evidence, not a newly invented numeric failure threshold."
+              ],
+              "scope": "Model visual physical-coupling verdict: close views reveal a strongly terrain-normal, hillside-clinging torso and stretched/splayed supports during the stationary inspection. Low target errors do not establish a plausible weight-bearing pose. Some contacts remain occluded; no force/anatomical certificate is claimed."
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "provisionalModelObservations": {
+        "engagement": {
+          "value": 2,
+          "notAHumanGrade": true,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection.",
+            "Decoded native wide frames at0,1,2,3,4,5,6,7.5s: early deer movement is substantially concealed by trunk/understory; later head/torso are readable when sought, while meaningful support remains partly masked by the diagonal timber/vegetation."
+          ],
+          "reason": "A real encounter develops, but it remains small/peripheral and partly hidden. No audience interest is certified."
+        },
+        "visualFidelity": {
+          "value": 2,
+          "notAnApplicableCombinedGrade": true,
+          "reason": "Simplified anatomy/coating and forest cards remain visible; sensory isN/A for preview under this contract."
+        },
+        "visualContinuity": {
+          "value": 3,
+          "notACombinedGrade": true,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay."
+          ]
+        }
+      },
+      "findings": [
+        {
+          "severity": "high",
+          "blockerId": "coupling",
+          "methodId": "phase-locked-terrain-ik",
+          "failure": "Close diagnostic views reveal a mechanically hillside-aligned body and stretched supports rather than a convincing weight-bearing deer pose; the support concern is no longer only an evidence gap.",
+          "hypothesis": "Fully aligning the torso up-axis to the steep bank normal reduces foot-target mismatch by tilting the whole animal downhill, while omitting gravity-oriented body/support control.",
+          "change": "Retain stance/swing ownership but test a shallower existing route or a gravity-constrained torso with jointly solved body height and foot placement. Keep the final camera/geography invariant unless a requirement change is explicit.",
+          "prediction": "Matched off-path views show a plausible supported torso and limb configuration while stance slip/penetration remain within guards; low contact error is not obtained through a strong downhill body roll.",
+          "test": "Compare the same stance, swing and stationary-browse times from both wide and foot-level views; inspect body-up, torso/hoof geometry and all relevant contacts alongside the numerical trace. Treat the torso midpoint only as a diagnostic proxy.",
+          "result": "The numerical support guard remains improved, but views00/04/07/09/11 expose the constructed hillside-clinging posture. Frozen body-up is38.17–39.15degrees from vertical; at the stationary4.8–5.6s poses the torso midpoint proxy lies0.27–0.33m downhill beyond all hoof-joint x coordinates.",
+          "nextAction": "Do not select on contact numbers alone. Resolve the torso/route/support tradeoff before full production; additional texture or fur polish will not address it.",
+          "resolved": false
+        }
+      ],
+      "independentChecks": {
+        "frozenSourceFilesVerified": 28,
+        "mediaSha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+        "fullDecode": true,
+        "durationSeconds": 8,
+        "frames": 192,
+        "audioStreams": 0,
+        "rawTraceRecomputed": {
+          "roe-doe": {
+            "travel": 3.059411708155672,
+            "slip": 0.047341104317654044,
+            "penetration": 0.00354899775076456,
+            "error": 0.0003165295881576368,
+            "worstSlip": {
+              "start": 1.5,
+              "end": 2.1666666666666665,
+              "foot": "hind_hoof_R"
+            }
+          },
+          "red-fox": {
+            "travel": 0,
+            "slip": 0.0011385485487862901,
+            "penetration": 0,
+            "error": 0.000009993018554473056,
+            "worstSlip": {
+              "start": 0,
+              "end": 6.875,
+              "foot": "hind_hoof_R"
+            }
+          }
+        },
+        "frozenRigRepeat": {
+          "repetitions": 100,
+          "time": 3,
+          "maxMatrixDelta": 0,
+          "nonMonotonicSeek": [
+            1,
+            7,
+            3
+          ],
+          "seekMaxMatrixDelta": 0,
+          "maxCapturedJointDelta": 3.131339632034269e-11,
+          "largestAfterStop": [
+            {
+              "time": 5.166666666666667,
+              "foot": "front_hoof_L",
+              "distance": 0.015991851846763196
+            },
+            {
+              "time": 5.5,
+              "foot": "front_hoof_L",
+              "distance": 0.012120227466168396
+            },
+            {
+              "time": 5.541666666666667,
+              "foot": "front_hoof_L",
+              "distance": 0.0048347762916172024
+            },
+            {
+              "time": 5.333333333333333,
+              "foot": "front_hoof_R",
+              "distance": 0.004429872249545947
+            },
+            {
+              "time": 5.291666666666667,
+              "foot": "front_hoof_R",
+              "distance": 0.003972004501602511
+            }
+          ]
+        },
+        "maximumAdjacentFootDisplacement": {
+          "time": 2.375,
+          "previousTime": 2.3333333333333335,
+          "name": "roe-doe",
+          "foot": "hind_hoof_R",
+          "delta": [
+            0.029305855708377848,
+            -0.007709379151637941,
+            0.14509450361222864
+          ],
+          "distance": 0.14822510814360368,
+          "rootDelta": [
+            0.008885220203602273,
+            -0.002718101471905876,
+            0.04442610101800826
+          ],
+          "min": 0.07245341082342227,
+          "max": 0.10279134428900372,
+          "error": 0.00000843050120388614
+        },
+        "temporaryInspectionEvidence": "artifacts/qa/c01-b-independent-review (ignored, reproducible extracts)"
+      },
+      "comparisonWithC01a": {
+        "sampledStanceSlipMeters": [
+          0.40140309153304016,
+          0.047341104317654044
+        ],
+        "maxTargetErrorMeters": [
+          0.21469599502515327,
+          0.0003165295881576368
+        ],
+        "largestPostStopAdjacentFootDisplacementMeters": [
+          0.23668237549305593,
+          0.015991851846763196
+        ],
+        "credibilityGrades": [
+          1,
+          2
+        ],
+        "provisionalVisualContinuityGrades": [
+          2,
+          3
+        ],
+        "staging": "The same root path and wide camera retain the original early occlusion/readability risk."
+      },
+      "limitations": [
+        "Some supports remain partly concealed by foliage or timber; stills do not demonstrate every contact through time.",
+        "The visual posture judgment is by a separate model, not a human wildlife/biomechanics expert.",
+        "The torso midpoint diagnostic is not a mass-distribution, balance or force simulation.",
+        "No new film grades, human readability/engagement result, listening result or seasonal/live acceptance is assigned.",
+        "The original0.148m airborne swing maximum remains a smooth neighboring-motion peak; the new failure concerns whole-body support/posture, not a newly alleged teleport."
+      ],
+      "recommendation": "Retain the substantial stance/continuity improvement, but coupling now fails on close visual posture evidence. Change the body/route/support method rather than loosen guards or polish surfaces. Human readability/engagement remainU.",
+      "reviewType": "support-evidence-recheck",
+      "gradingPolicy": "All first-review film grades/facets and provisional opinions are retained verbatim. This addendum changes only the model coupling gate fromU tofail on new diagnostic evidence.",
+      "supersedesGateAssessment": {
+        "review": "docs/wildlife/v2/reviews/c01-b-model.json",
+        "gate": "coupling",
+        "previous": "unassessed",
+        "current": "fail",
+        "reason": "Supplementary off-path stills expose a qualitative body/support counterexample."
+      },
+      "supportChecks": {
+        "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+        "unchangedMovieSha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+        "stillHashesVerified": [
+          {
+            "index": 0,
+            "time": 1.5,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-00.jpg",
+            "sha256": "76620d74990fd03540bcdfb01a9f165b4ee8866754b6c795dbe4f5166bef48ff"
+          },
+          {
+            "index": 1,
+            "time": 1.5,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-01.jpg",
+            "sha256": "a321b6971e143f91b2860664c9bfa97537f2ec8c1138590de47c5904dec516dd"
+          },
+          {
+            "index": 2,
+            "time": 2,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-02.jpg",
+            "sha256": "c3dec6aa75617b06bca8b33987d472f50aba5e83ce94e661a176d9b98dc2bf68"
+          },
+          {
+            "index": 3,
+            "time": 2,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-03.jpg",
+            "sha256": "9f106379b60a3f79fb06be320c90601b76de848ec6e1325d75a7f0bf81ef28bc"
+          },
+          {
+            "index": 4,
+            "time": 2.5,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-04.jpg",
+            "sha256": "8a20f084df2c5887a84c784a5622d9bb684ab94177df85c688b8627a6e5d1824"
+          },
+          {
+            "index": 5,
+            "time": 2.5,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-05.jpg",
+            "sha256": "1bf41f5ded1cdded072168e0c4f0a3a44e49a7640d9aceb3e282d1430c9f5471"
+          },
+          {
+            "index": 6,
+            "time": 4.8,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-06.jpg",
+            "sha256": "7d98fafb1e28149129ceb02516daa80e648ebcd6fdf8ce24dfcf69b85c8bb570"
+          },
+          {
+            "index": 7,
+            "time": 4.8,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-07.jpg",
+            "sha256": "97c5b893f89cdc91302e4e15344155354fe7491fce75f5f5aca958d1f40b3dee"
+          },
+          {
+            "index": 8,
+            "time": 5.2,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-08.jpg",
+            "sha256": "93ccf1211ddedaa24edbfeed74e7ea3462abc82c5bde05550dbc925df28237cf"
+          },
+          {
+            "index": 9,
+            "time": 5.2,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-09.jpg",
+            "sha256": "6f7c7a1484a243ed428dc6d23dae7b455081bd2defd4066895cbd6e110172dfa"
+          },
+          {
+            "index": 10,
+            "time": 5.6,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-10.jpg",
+            "sha256": "bbd88749162c843b3c7344ba7a6bb1e44da6dc565ecc587379f1866442c2e1c6"
+          },
+          {
+            "index": 11,
+            "time": 5.6,
+            "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-11.jpg",
+            "sha256": "762f3492c669a908cba87476163becd6c05cd80bd864ccc3504fd44aaa0783e8"
+          }
+        ],
+        "maxFrozenFootJointDifferenceMeters": 2.2040591574068458e-11,
+        "postureReconstruction": {
+          "method": "Frozen rig body-up and hips/chest midpoint proxy, not calibrated center of mass or force simulation.",
+          "samples": [
+            {
+              "time": 1.5,
+              "bodyLeanDegrees": 38.17422667585008,
+              "bodyUp": [
+                0.6087878287233628,
+                0.7861349919145078,
+                -0.10662623544827243
+              ],
+              "torsoMidpointProxy": [
+                -6.513483292048351,
+                1.2196430382047785,
+                0.386508018679397
+              ],
+              "hoofJointXRange": [
+                -6.931300552198194,
+                -6.73238890799578
+              ],
+              "proxyDownhillBeyondHoofXMaxMeters": 0.2189056159474294,
+              "feet": [
+                {
+                  "name": "front_hoof_L",
+                  "joint": [
+                    -6.73238890799578,
+                    0.7326154615437523,
+                    0.8386634183176895
+                  ],
+                  "min": -6.98017945777174e-7,
+                  "max": 0.006715082767251523
+                },
+                {
+                  "name": "front_hoof_R",
+                  "joint": [
+                    -6.909877116042728,
+                    0.9115108927312704,
+                    0.5981672495519328
+                  ],
+                  "min": 0.056166235366296835,
+                  "max": 0.10491967379689227
+                },
+                {
+                  "name": "hind_hoof_L",
+                  "joint": [
+                    -6.901731252839123,
+                    0.7511447590253795,
+                    -0.01896884752322502
+                  ],
+                  "min": 0.000004606358484093853,
+                  "max": 0.012255806973141325
+                },
+                {
+                  "name": "hind_hoof_R",
+                  "joint": [
+                    -6.931300552198194,
+                    0.8438030422953653,
+                    0.4722571318293223
+                  ],
+                  "min": 0.006034797062247965,
+                  "max": 0.012992753110091959
+                }
+              ]
+            },
+            {
+              "time": 2,
+              "bodyLeanDegrees": 38.43340497140101,
+              "bodyUp": [
+                0.6141160578369337,
+                0.7833311783859211,
+                -0.09619632256665664
+              ],
+              "torsoMidpointProxy": [
+                -6.413555859677213,
+                1.2067316274614748,
+                0.8574447874113234
+              ],
+              "hoofJointXRange": [
+                -6.926431776609131,
+                -6.688005923828885
+              ],
+              "proxyDownhillBeyondHoofXMaxMeters": 0.2744500641516723,
+              "feet": [
+                {
+                  "name": "front_hoof_L",
+                  "joint": [
+                    -6.688005923828885,
+                    0.7943855231747223,
+                    1.0703044905740442
+                  ],
+                  "min": 0.05097835664421635,
+                  "max": 0.09737444707976994
+                },
+                {
+                  "name": "front_hoof_R",
+                  "joint": [
+                    -6.761236938647831,
+                    0.8177904240498142,
+                    1.3555883960875887
+                  ],
+                  "min": -0.00008321452016779585,
+                  "max": 0.00756133620227617
+                },
+                {
+                  "name": "hind_hoof_L",
+                  "joint": [
+                    -6.713071269182158,
+                    0.7483107713272776,
+                    0.9215732848967967
+                  ],
+                  "min": 0.01990117568384553,
+                  "max": 0.027566958621948245
+                },
+                {
+                  "name": "hind_hoof_R",
+                  "joint": [
+                    -6.926431776609131,
+                    0.8393264544408932,
+                    0.49638376536762924
+                  ],
+                  "min": 0.000014472548889976622,
+                  "max": 0.006839217231984884
+                }
+              ]
+            },
+            {
+              "time": 2.5,
+              "bodyLeanDegrees": 38.663725213666154,
+              "bodyUp": [
+                0.6197739667890966,
+                0.7808261010652505,
+                -0.07868182754452935
+              ],
+              "torsoMidpointProxy": [
+                -6.305090922961954,
+                1.1821660978343846,
+                1.3945717660666912
+              ],
+              "hoofJointXRange": [
+                -6.733395334384641,
+                -6.5363998337903855
+              ],
+              "proxyDownhillBeyondHoofXMaxMeters": 0.23130891082843164,
+              "feet": [
+                {
+                  "name": "front_hoof_L",
+                  "joint": [
+                    -6.5363998337903855,
+                    0.6843502110948122,
+                    1.8616127785069683
+                  ],
+                  "min": -0.000030559041978128754,
+                  "max": 0.006713092321932623
+                },
+                {
+                  "name": "front_hoof_R",
+                  "joint": [
+                    -6.722459249770528,
+                    0.8694434702647977,
+                    1.5597356438590275
+                  ],
+                  "min": 0.046082484081740205,
+                  "max": 0.09359578613449548
+                },
+                {
+                  "name": "hind_hoof_L",
+                  "joint": [
+                    -6.696915539193704,
+                    0.7260568126016461,
+                    1.0021117011796936
+                  ],
+                  "min": 0.000004744494018549261,
+                  "max": 0.008250285603054297
+                },
+                {
+                  "name": "hind_hoof_R",
+                  "joint": [
+                    -6.733395334384641,
+                    0.8224728136460404,
+                    1.4521469262701832
+                  ],
+                  "min": 0.016289323173315107,
+                  "max": 0.023243434504340854
+                }
+              ]
+            },
+            {
+              "time": 4.8,
+              "bodyLeanDegrees": 39.14685991617013,
+              "bodyUp": [
+                0.6311497666084847,
+                0.7755303431722975,
+                -0.014235832575368229
+              ],
+              "torsoMidpointProxy": [
+                -5.995726781869813,
+                1.0385012666902869,
+                2.937625869790539
+              ],
+              "hoofJointXRange": [
+                -6.513794407082108,
+                -6.324144950545032
+              ],
+              "proxyDownhillBeyondHoofXMaxMeters": 0.3284181686752188,
+              "feet": [
+                {
+                  "name": "front_hoof_L",
+                  "joint": [
+                    -6.324144950545032,
+                    0.5666132163202311,
+                    2.9931511345305006
+                  ],
+                  "min": -0.0006590323165988066,
+                  "max": 0.005998204648808736
+                },
+                {
+                  "name": "front_hoof_R",
+                  "joint": [
+                    -6.374193051421183,
+                    0.6124988089196994,
+                    3.4021245114572496
+                  ],
+                  "min": -0.000006605846013307826,
+                  "max": 0.007632559116491744
+                },
+                {
+                  "name": "hind_hoof_L",
+                  "joint": [
+                    -6.325725245661306,
+                    0.5655306987048131,
+                    2.8487697187318526
+                  ],
+                  "min": 0.000018544789432528574,
+                  "max": 0.007076241246406156
+                },
+                {
+                  "name": "hind_hoof_R",
+                  "joint": [
+                    -6.513794407082108,
+                    0.7083595012181029,
+                    2.5400395836603322
+                  ],
+                  "min": 5.28275574285253e-7,
+                  "max": 0.007053623047965862
+                }
+              ]
+            },
+            {
+              "time": 5.2,
+              "bodyLeanDegrees": 39.14685991617013,
+              "bodyUp": [
+                0.6311497666084847,
+                0.7755303431722975,
+                -0.014235832575368229
+              ],
+              "torsoMidpointProxy": [
+                -6.011530728383031,
+                1.0156992974946988,
+                2.9386702442832937
+              ],
+              "hoofJointXRange": [
+                -6.513794451369593,
+                -6.324263448791494
+              ],
+              "proxyDownhillBeyondHoofXMaxMeters": 0.3127327204084631,
+              "feet": [
+                {
+                  "name": "front_hoof_L",
+                  "joint": [
+                    -6.324263448791494,
+                    0.5491810086795502,
+                    2.993097867294159
+                  ],
+                  "min": 0.02301582445890271,
+                  "max": 0.05889581780615061
+                },
+                {
+                  "name": "front_hoof_R",
+                  "joint": [
+                    -6.37419304144633,
+                    0.6229444876866997,
+                    3.402124667049974
+                  ],
+                  "min": -0.0000017522579416340278,
+                  "max": 0.020565109244438773
+                },
+                {
+                  "name": "hind_hoof_L",
+                  "joint": [
+                    -6.32572535353138,
+                    0.5655378107396601,
+                    2.848769865493314
+                  ],
+                  "min": 0.00003710778596099917,
+                  "max": 0.007095155980772483
+                },
+                {
+                  "name": "hind_hoof_R",
+                  "joint": [
+                    -6.513794451369593,
+                    0.7083832540292833,
+                    2.540039576271491
+                  ],
+                  "min": 0.0000011788037618254421,
+                  "max": 0.00703330795962942
+                }
+              ]
+            },
+            {
+              "time": 5.6,
+              "bodyLeanDegrees": 39.14685991617013,
+              "bodyUp": [
+                0.6311497666084847,
+                0.7755303431722975,
+                -0.014235832575368229
+              ],
+              "torsoMidpointProxy": [
+                -6.053359278130077,
+                0.9559210167410844,
+                2.9372089398621104
+              ],
+              "hoofJointXRange": [
+                -6.513793722219712,
+                -6.324263685467535
+              ],
+              "proxyDownhillBeyondHoofXMaxMeters": 0.2709044073374587,
+              "feet": [
+                {
+                  "name": "front_hoof_L",
+                  "joint": [
+                    -6.324263685467535,
+                    0.5670428904873438,
+                    2.993098353461749
+                  ],
+                  "min": 0.00002790096760729721,
+                  "max": 0.0065481783730703125
+                },
+                {
+                  "name": "front_hoof_R",
+                  "joint": [
+                    -6.374181947844896,
+                    0.6125557442031723,
+                    3.4021181029188927
+                  ],
+                  "min": 0.00001967353568965713,
+                  "max": 0.0077404806156972095
+                },
+                {
+                  "name": "hind_hoof_L",
+                  "joint": [
+                    -6.325725747173717,
+                    0.5655559984759218,
+                    2.8487703457213183
+                  ],
+                  "min": 0.000027976112631278305,
+                  "max": 0.007108079705388626
+                },
+                {
+                  "name": "hind_hoof_R",
+                  "joint": [
+                    -6.513793722219712,
+                    0.7083734319959073,
+                    2.540039889043481
+                  ],
+                  "min": 0.000003100688360735404,
+                  "max": 0.007044351833782492
+                }
+              ]
+            }
+          ]
+        },
+        "interpretationLimit": "Hips/chest midpoint is a geometric torso proxy, not a calibrated center of mass. No numeric tipping/force claim is made."
+      }
+    },
+    {
+      "version": 2,
+      "candidateId": "v2-c02-a",
+      "conceptId": "C02",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "at": "2026-12-04T03:55:31.071Z",
+      "reviewDate": "2026-12-03",
+      "reviewer": {
+        "id": "/root/review_v2_c02_a",
+        "type": "model"
+      },
+      "scope": "Actual frozen8-second C02-a preview only: independently verified source/asset/media identities, complete decode,16 timeline samples and12 targeted exact-frame crops, raw trace recomputation and headless frozen-rig repeat/seek checks. No shared browser use or uninterrupted normal-speed viewing.",
+      "viewingConditions": "1280x720 H.26424fps,192frames,8seconds,silent. Native-resolution frames and enlarged right-bank crops inspected; crops aid diagnosis but do not establish unprompted wide-film readability.",
+      "notAHumanReview": true,
+      "humanAssessment": null,
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "3c060aafdf3ebd2468f7948904e978bc33609ab05e16c66ece0109cafe39c7c3",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "scored",
+              "value": 2,
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c02-a/capture.json",
+                "artifacts/wildlife-v2/v2-c02-a/motion-audit.json",
+                "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-v2-motion.js",
+                "public/media/wildlife-v2/v2-c02-a.mp4"
+              ]
+            },
+            "continuity": {
+              "state": "unassessed",
+              "facets": {
+                "visual": {
+                  "state": "scored",
+                  "value": 3,
+                  "evidence": [
+                    "artifacts/wildlife-v2/v2-c02-a/capture.json",
+                    "public/media/wildlife-v2/v2-c02-a.mp4"
+                  ]
+                },
+                "auditory": {
+                  "state": "unassessed"
+                }
+              }
+            },
+            "engagement": {
+              "state": "unassessed"
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed",
+              "reason": "Declared three-unfamiliar-viewer evidence is absent; model inspection cannot certify it."
+            },
+            "locomotion": {
+              "state": "pass",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c02-a/capture.json",
+                "public/media/wildlife-v2/v2-c02-a.mp4"
+              ],
+              "reason": "Model sees an approach, lowered-head inspection, turn and ongoing departure; independent trace has3.535m travel and a completed approach-to-stop episode. The withdrawal itself continues past the8-second crop."
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "pass",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c02-a/capture.json",
+                "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-v2-motion.js",
+                "public/media/wildlife-v2/v2-c02-a.mp4"
+              ],
+              "reason": "Scoped model visual pass: coherent fox/scenery identity and root/camera trajectory across inspected8seconds, plus exact frozen-rig repeat/nonmonotonic seek. No audible or full-live/seasonal certification. The largest14.86cm hoof step is raised swing motion with a moving root, and is not by itself proof of a discontinuity."
+            },
+            "coupling": {
+              "state": "fail",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c02-a/capture.json",
+                "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-v2-motion.js",
+                "public/media/wildlife-v2/v2-c02-a.mp4"
+              ],
+              "reason": "During stationary inspection and zero walk weight, the intended grounded right hind foot remains3.96–4.03cm above terrain over29samples from3.2083 to4.375s, with up to7.17cm target error. Guard passes for slip/penetration do not establish a reachable planted stop pose."
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "provisionalModelOpinion": {
+        "engagement": 2,
+        "visualFidelity": 2,
+        "visualContinuity": 3,
+        "notFormalHumanGrades": true,
+        "reason": "There is an observable approach/inspection/turn arc, but the fox stays a small peripheral orange silhouette; early supports are hidden by bank timber and the turn is strongly foreshortened. More action than a fixed-root loop is not a demonstrated audience preference."
+      },
+      "observations": {
+        "motion": "Fox root travels from roughly(8.1,-1) toward(7.5,1), pauses and lowers its head, turns, then begins returning. Native timeline samples show a changing situation rather than only an idle loop. At8seconds it has not completed the planned9.1second withdrawal.",
+        "physical": "The minimum-clearance/target-error mismatch during inspect is a support defect in the frozen solved rig. The affected rear foot is partly concealed in the wide picture, so the4cm value is numerical geometric evidence, not a claimed clearly visible ruler measurement. Smooth native anatomy/coating and compressed/foreshortened legs remain noticeable in enlarged crops.",
+        "continuity": "Camera, landmarks and actor identity stay coherent in sampled footage. Frozen-rig repeated time and nonmonotonic seeks are exact. Largest adjacent hoof displacement occurs during swing: its1.5833–1.625s sole minima are4.45cm and3.95cm, with0.0445m root travel, so treating that scalar alone as an unexplained jump would overstate the evidence.",
+        "readability": "Fox moves into a clearer bank gap by about2–3seconds, but its native-scale wide-frame size remains small and bank logs conceal support. Unprompted human discovery and engagement remainU."
+      },
+      "findings": [
+        {
+          "severity": "high",
+          "blockerId": "coupling",
+          "methodId": "phase-locked-terrain-ik",
+          "failure": "The right hind foot remains above its intended grounded target throughout the stationary inspection interval.",
+          "hypothesis": "Distance-driven gait stops mid-step, then zero walk weight removes the swing lift without completing a reachable settling step. The short-legged fox cannot reach the resulting frozen anchor under current pose constraints.",
+          "change": "Finish and settle the pending footstep into a reachable resting support pose before holding the inspection state; explicitly distinguish intended stance from swing and evaluate positive clearance as well as penetration. Retain source-pose bounds and deterministic seeking.",
+          "prediction": "After a smooth settling interval, intended planted-foot clearance is at most0.01m and target error at most0.01m during the inspection hold, without introducing a visible snap or increasing sliding. These are proposed blocker-specific test targets, not retroactive global score thresholds.",
+          "test": "Re-render C02 within the existing camera, recompute every stationary inspect sample, inspect the actual encoded support/turn transition and repeat frozen seek checks. Report desired contact state so an intentional raised paw is not misclassified.",
+          "result": "Independent recomputation found29/29 stationary-inspection samples with hind_hoof_R minimum clearance0.039566–0.040338m from3.208333 to4.375s; maximum rest target error0.071659m. The supplied slip/penetration guards pass but do not detect this sustained positive clearance.",
+          "nextAction": "Correct the stopping/support method before selecting C02 for full production; keep human readability and engagement unassessed.",
+          "resolved": false
+        }
+      ],
+      "independentChecks": {
+        "mediaSha256": "3c060aafdf3ebd2468f7948904e978bc33609ab05e16c66ece0109cafe39c7c3",
+        "mediaBytes": 10274399,
+        "frozenSourceFilesVerified": 28,
+        "sourceFingerprintVerified": true,
+        "completeDecode": true,
+        "durationSeconds": 8,
+        "frames": 192,
+        "audioStreams": 0,
+        "rawTraceRecomputed": {
+          "rootTravelMeters": 3.5351084028076096,
+          "maxStanceSlipMeters": 0.049596906563347955,
+          "maxSolePenetrationMeters": 0.007920272078307256,
+          "maxTargetError": 0.07165873757070151,
+          "phases": [
+            "notice",
+            "approach",
+            "inspect",
+            "depart"
+          ],
+          "hasWalkClip": true,
+          "maxFootFrameJumpMeters": 0.14862118098846336,
+          "maxFootFrameJumpAt": {
+            "time": 1.625,
+            "foot": "hind_hoof_R"
+          },
+          "maximumSlipAt": {
+            "time": 1.75,
+            "foot": "hind_hoof_L",
+            "phase": "approach"
+          },
+          "completeAction": true
+        },
+        "cameraMaximumMatrixDifference": 7.105427357601002e-15,
+        "frozenRigRepeat": {
+          "time": 4.25,
+          "repetitions": 100,
+          "maxMatrixDelta": 0,
+          "nonMonotonicSeek": [
+            1,
+            7,
+            4.25
+          ],
+          "seekMaxMatrixDelta": 0
+        },
+        "stationaryInspection": {
+          "samples": 29,
+          "hoverSamples": 29,
+          "interval": [
+            3.2083333333333335,
+            4.375
+          ],
+          "minimumHoverMeters": 0.03956612443387053,
+          "maximumHoverMeters": 0.04033784950705788,
+          "maximumTargetErrorMeters": 0.07165873757070151
+        },
+        "temporaryInspectionEvidence": "artifacts/qa/c02-a-independent-review; ignored diagnostic extracts, reproducible from retained MP4, not a public dependency"
+      },
+      "limitations": [
+        "Same-model separate execution is not blinded human or field-expert validation.",
+        "No shared browser use, uninterrupted normal-speed perceptual viewing, physical-device test or human interest pilot.",
+        "The silent clip provides no auditory-fidelity/continuity assessment.",
+        "Sixteen timeline samples and twelve targeted exact frames plus the full numeric trace do not establish every pixel transition, full collision freedom or natural balance.",
+        "Stance-band clearance/slip is a geometric heuristic; coupling failure here is supported by the authored zero-lift inspection intent and unresolved target, not a force model.",
+        "This preview cannot pass seasonal development, complete withdrawal beyond8seconds, final summer/seasons delivery or off-path live behavior."
+      ],
+      "recommendation": "Do not select C02-a yet. Correct the inspection stop/support, preserve its useful action arc, collect the declared human observations separately, and do not reject ordinary swing movement solely because its adjacent displacement is large."
+    },
+    {
+      "version": 2,
+      "candidateId": "v2-c03-a",
+      "conceptId": "C03",
+      "methodId": "phase-locked-terrain-ik",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "at": "2026-12-04T03:59:33.059Z",
+      "reviewDate": "2026-12-03",
+      "reviewer": {
+        "type": "model",
+        "id": "/root/review_v2_c03_a"
+      },
+      "scope": "Frozen C03-a eight-second preview only. Independent full decode, native timestamp frames/crops, all-frame raw-trace recomputation, and frozen untextured-rig repeat/seek checks. No human pilot, listening, full seasonal film or off-path live assessment.",
+      "viewingConditions": "1280×720 native decoded frames at0,.5,1,1.75,1.792,1.833,2,2.5,3,3.5,4,4.708,4.75,4.792,5,5.5,6,6.5,7,7.5s. Wide contact sheets and enlarged native crops inspected. No shared browser used and no uninterrupted normal-speed perceptual playback is claimed.",
+      "humanAssessment": null,
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "scored",
+              "value": 2,
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c03-a/capture.json: deer2.418677324m and fox1.931320792m translating approaches reach inspection phases; native walk clips are used.",
+                "Decoded native frames: deer has a strongly slope-aligned posture and several legs are concealed by the foreground leaning log; fox travel/inspection is visible mainly as a small head/torso glimpse around5.5–7.5s.",
+                "artifacts/wildlife-v2/v2-c03-a/motion-audit.json independently recomputed: deer/fox grounded-band joint displacement0.043291786/0.044702264m; penetration0.006578327/0.001136733m; fox target error reaches0.068553431m. These narrow metrics do not certify whole-body support or anatomy."
+              ]
+            },
+            "continuity": {
+              "state": "unassessed",
+              "facets": {
+                "visual": {
+                  "state": "scored",
+                  "value": 3,
+                  "evidence": [
+                    "Sampled decoded sequence retains scenery, animal identities and a coherent staggered movement order; raw camera mismatch maximum7.1e-15.",
+                    "Independent frozen-rig100-repeat t3 and nonmonotonic1→7→3 checks give identical Float32 world bone matrices(maxdelta0).",
+                    "Maximum0.172055834m deer hoof displacement at1.75→1.791667s occurs during raised swing(min sole heights0.0720/0.0736m), with0.052707430m root movement; next swing sample continues coherently. Its magnitude alone is not evidence of a pose teleport."
+                  ]
+                },
+                "auditory": {
+                  "state": "unassessed",
+                  "reason": "Silent motion study, no perceptual audio assessment."
+                }
+              }
+            },
+            "engagement": {
+              "state": "unassessed",
+              "reason": "No declared unfamiliar-human pilot; provisional model observations remain separate."
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed",
+              "reason": "Requires three declared unfamiliar viewers and unprompted action descriptions."
+            },
+            "locomotion": {
+              "state": "pass",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c03-a/capture.json: both actors have notice→approach→inspect phases and actual path displacement; deer action precedes fox action.",
+                "Decoded native timeline shows changing actor positions rather than fixed-root idle loops. This pass concerns the translating action; support and audience discoverability have separate evidence limits."
+              ]
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "pass",
+              "evidence": [
+                "Checked preview scenery/identity/root paths remain coherent; independently decoded raised-swing neighborhoods at1.75/1.792/1.833 and4.708/4.750/4.792 show no proved teleport.",
+                "Frozen native-rig100 repeated t3 evaluations and1→7→3 seeking give max Float32 bone-matrix differences0.",
+                "Pass scope is the inspected eight-second visual preview; no full seasonal/live transition or audiovisual certificate."
+              ]
+            },
+            "coupling": {
+              "state": "unassessed",
+              "reason": "Numerical guards are satisfied but clear physical-support evidence is incomplete in the fixed wide camera.",
+              "evidence": [
+                "At1.75–2.5s the leaning foreground log hides substantial deer body/leg regions, including the largest raised-foot displacement neighborhood.",
+                "Fox at4.708–4.792s is substantially concealed by bank timber/vegetation; later5.5–7.5s views still do not expose a sustained four-foot support silhouette.",
+                "Frozen-source phase/swing targets and low sampled penetration are useful; no off-path frozen diagnostic images were supplied for the hidden supports."
+              ]
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "provisionalModelObservations": {
+        "engagement": {
+          "value": 2,
+          "notAHumanGrade": true,
+          "evidence": [
+            "Staggered movement gives more activity than the fixed-root baseline, but much of the action happens in small peripheral glimpses and the deer retreats behind the leaning log as the fox becomes noticeable.",
+            "The intended sequential-attention hypothesis remains unproven without the declared unlabelled human pilot."
+          ]
+        },
+        "visualFidelity": {
+          "value": 2,
+          "reason": "Simplified native anatomy/coating and card-like foliage remain; preview sensory dimension is N/A under this contract."
+        },
+        "visualContinuity": {
+          "value": 3,
+          "notACombinedGrade": true,
+          "reason": "Checked source/trace and sampled frames are coherent; no uninterrupted perceptual playback or audio assessment."
+        }
+      },
+      "findings": [
+        {
+          "severity": "medium",
+          "blockerId": "readability",
+          "methodId": "phase-locked-terrain-ik",
+          "failure": "The sequential encounter is repeatedly concealed: the deer moves into/behind the leaning foreground log while the later fox action is a small, partly hidden right-bank glimpse.",
+          "hypothesis": "Staggered timing alone does not direct attention when neither action has a sustained unobstructed head/torso/support silhouette.",
+          "change": "Keep the deer's inspection in an already visible foreground bank opening while the fox is revealed; adjust the fox route through an existing gap so the action remains legible without changing camera or forest landmarks.",
+          "prediction": "Native wide frames and an unlabelled viewing show a readable action progression rather than disconnected orange/brown glimpses.",
+          "test": "Compare a revised timed route at the same camera and resolution; ask the declared unfamiliar viewers where they first noticed an actor and what changed before opening diagnostic notes.",
+          "result": "Model inspection finds actual motion, but deer body/support is substantially hidden around1.75–3.5s and fox body/support around3.5–5s. This is a discoverability risk, not a fabricated human failure verdict.",
+          "nextAction": "Revise staging or obtain the declared pilot before treating the sequential-attention hypothesis as demonstrated.",
+          "resolved": false
+        },
+        {
+          "severity": "medium",
+          "blockerId": "coupling",
+          "methodId": "phase-locked-terrain-ik",
+          "failure": "The encoded wide preview does not supply enough clear support views to visually verify the hidden limbs and fox's larger target-error neighborhood.",
+          "hypothesis": "A numerical contact guard can pass while the intended viewing conceals an awkward or unsupported pose.",
+          "change": "Add source-bound off-path diagnostic views of complete animals/feet at the raised-step and stopping/inspection neighborhoods, keeping the actual candidate camera unchanged.",
+          "prediction": "The diagnostics expose all relevant supports and either confirm coherent placement or reveal a specific pose/clearance defect to repair.",
+          "test": "Inspect frozen-version off-path views near deer1.75–1.833s and3.5s, fox4.708–4.792s and6.5s; retain the native wide-view readability requirement separately.",
+          "result": "Sampled contact guards pass, but timber/vegetation conceal the supports in the inspected encoded neighborhoods. No clear visual failure or full visual pass is asserted for those hidden supports.",
+          "nextAction": "Keep model coupling unassessed until the missing source-bound views are inspected; do not promote numerical guard passes into a visual certificate.",
+          "resolved": false
+        }
+      ],
+      "independentChecks": {
+        "mediaSha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf",
+        "frozenSourceFilesVerified": 28,
+        "fullDecode": true,
+        "durationSeconds": 8,
+        "frames": 192,
+        "audioStreams": 0,
+        "video": "H264/yuv420p1280x72024fps",
+        "rawTraceRecomputed": {
+          "roe-doe": {
+            "travel": 2.418677324489564,
+            "slip": 0.04329178590642342,
+            "penetration": 0.0065783266395910145,
+            "targetError": 0.001749968528363504
+          },
+          "red-fox": {
+            "travel": 1.931320791582796,
+            "slip": 0.044702263819812633,
+            "penetration": 0.0011367331655914303,
+            "targetError": 0.0685534310869935
+          },
+          "maximumAdjacentFoot": {
+            "meters": 0.17205583411648398,
+            "actor": "roe-doe",
+            "foot": "hind_hoof_R",
+            "times": [
+              1.75,
+              1.7916666666666667
+            ],
+            "delta": [
+              0.021158180124670523,
+              -0.031917644629958386,
+              -0.16774029160761206
+            ],
+            "rootDelta": 0.052707430116278334,
+            "soleMinimums": [
+              0.07200725714982303,
+              0.07361075024423225
+            ],
+            "interpretation": "Raised swing, not established planted-foot teleport."
+          }
+        },
+        "frozenRig": {
+          "repetitions": 100,
+          "time": 3,
+          "maxFloat32WorldBoneMatrixDifference": 0,
+          "nonmonotonicSeek": [
+            1,
+            7,
+            3
+          ],
+          "maxSeekDifference": 0,
+          "texturesOmitted": true
+        }
+      },
+      "limitations": [
+        "This is a same-model separate execution, not independent human or ecology/biomechanics expert validation.",
+        "No shared browser was used; no uninterrupted normal-speed perceptual playback or listening assessment claimed.",
+        "Raw-trace recomputation repeats the sampled joint/sole-band metric, not an independently calibrated physical measurement model.",
+        "Occluded contacts, whole-body collisions/balance and off-path geometry were not visually established.",
+        "Short summer-like preview cannot pass seasonal or full-delivery gates."
+      ],
+      "finalDisposition": "Do not select C03-a yet. Translating staggered actions and inspected visual continuity are supported, but the coupling visual evidence and human readability/engagement remain incomplete. Investigate the staged visibility and source-bound off-path supports before expansion."
+    },
+    {
+      "candidateId": "v2-c03-a",
+      "conceptId": "C03",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "at": "2026-12-04T04:38:32.027Z",
+      "reviewer": {
+        "id": "root-rest-clearance-audit",
+        "type": "tool"
+      },
+      "scope": "Recheck original C03-a captured trace for raised soles during stationary walkWeight-zero periods; no current motion source replay.",
+      "viewingConditions": "1280x720,24fps,8seconds,silent; numerical analysis only",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "unassessed"
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "engagement": {
+              "state": "unassessed"
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed"
+            },
+            "locomotion": {
+              "state": "unassessed"
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "coupling": {
+              "state": "fail",
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c03-a/capture.json",
+                "{\"time\":3.7083333333333335,\"actor\":\"roe-doe\",\"foot\":\"front_hoof_L\"}"
+              ],
+              "measurements": {
+                "rootTravelMeters": 1.931320791582796,
+                "maxStanceSlipMeters": 0.044702263819812633,
+                "maxSolePenetrationMeters": 0.0011367331655914303,
+                "maxTargetError": 0.0685534310869935,
+                "phases": [
+                  "notice",
+                  "approach",
+                  "inspect"
+                ],
+                "hasWalkClip": true,
+                "maxFootFrameJumpMeters": 0.1461963941408445,
+                "maxFootFrameJumpAt": {
+                  "time": 4.75,
+                  "foot": "hind_hoof_R"
+                },
+                "maximumSlipAt": {
+                  "time": 4.583333333333333,
+                  "foot": "hind_hoof_R",
+                  "phase": "approach"
+                },
+                "completeAction": true,
+                "maxIntendedStanceClearanceMeters": 0.08231414885990929
+              }
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "findings": [
+        {
+          "blockerId": "coupling",
+          "methodId": "phase-locked-terrain-ik",
+          "failure": "Stationary sole clearance reaches 0.08231414885990929m at {\"time\":3.7083333333333335,\"actor\":\"roe-doe\",\"foot\":\"front_hoof_L\"}.",
+          "hypothesis": "A last walk footprint can remain outside the idle pose reachable set.",
+          "change": "Use shallow routes, bounded torso lean and settling steps into native idle footprints; check positive clearance.",
+          "prediction": "Reduce stationary sole clearance below the declared 0.015m guard.",
+          "test": "Capture revised C03 and inspect trace plus native frames.",
+          "result": "Prior candidate fails positive clearance guard.",
+          "nextAction": "Revise and review.",
+          "resolved": false
+        }
+      ],
+      "methodId": "phase-locked-terrain-ik"
+    },
+    {
+      "version": 2,
+      "candidateId": "v2-c03-b",
+      "conceptId": "C03",
+      "methodId": "level-bank-settle-ik",
+      "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+      "at": "2026-12-04T04:43:06.919Z",
+      "reviewDate": "2026-12-03",
+      "reviewer": {
+        "type": "model",
+        "id": "/root/review_v2_c03_b"
+      },
+      "scope": "Frozen C03-b eight-second preview only: full media decode, native frames/crops, independent all-frame trace recomputation, frozen native-rig repeat/seek checks. No shared browser, human pilot, listening or complete seasonal/live assessment.",
+      "viewingConditions": "1280x720 H264/yuv420p24fps silent; 16 wide frames at half-second intervals, 32 enlarged actor crops at quarter-second intervals, individual native frames2/5.5s and consecutive native frames41-44(1.708-1.833s). No uninterrupted normal-speed perceptual playback is claimed.",
+      "humanAssessment": null,
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "scored",
+              "value": 2,
+              "evidence": [
+                "Encoded preview and captured trace show deer2.433105m and fox1.264911m of staggered translating travel, followed by lowered-head inspection, rather than fixed-root idle loops.",
+                "Whole-body slope posture is less extreme than C03-a, and the shallow route avoids the previous full-bank inclination. Native frames still show small rear/front-facing silhouettes, with the deers head and front support repeatedly behind the large left trunk and the foxs limbs/torso obscured by right-bank timber/trunk.",
+                "Independent trace recomputation matches new phase-qualified stance slip0.000053534/0.011491097m and intended-stance sole clearance0.000044426/0.014307425m(deer/fox). Fox target error still reaches0.066091532m. These are sampled kinematic guards and cannot certify hidden limb anatomy, solid timber collisions or balance."
+              ]
+            },
+            "continuity": {
+              "state": "unassessed",
+              "facets": {
+                "visual": {
+                  "state": "scored",
+                  "value": 3,
+                  "evidence": [
+                    "Sampled decoded sequence retains scenery, actors and staggered path order without an established root or identity jump. Original camera mismatch remains7.1e-15.",
+                    "Independent frozen-source native-rig20 repeated t2 evaluations and seek2->7->1->2 produce identical Float32 bone quaternion states.",
+                    "Maximum0.170815274m adjacent hoof motion at1.75->1.791667s is a raised deer swing: sole minimums0.073326/0.072255m and intendedStance false/false, with0.052295m root motion. Consecutive native crops41-44 show continued stride, not a proved planted-foot teleport."
+                  ]
+                },
+                "auditory": {
+                  "state": "unassessed",
+                  "reason": "Silent motion study, no perceptual audio assessment."
+                }
+              }
+            },
+            "engagement": {
+              "state": "unassessed",
+              "reason": "No declared unfamiliar-human pilot; provisional model observations remain separate."
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed",
+              "reason": "Requires three declared unfamiliar viewers and unprompted action descriptions."
+            },
+            "locomotion": {
+              "state": "pass",
+              "evidence": [
+                "Captured trace and native quarter-second actor sequence show translating approaches that reach inspection phases; both use native walk clips. This pass covers purposeful travel progression, with physical support and discoverability judged separately."
+              ]
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "pass",
+              "evidence": [
+                "Sampled decoded sequence retains scenery, actors and staggered path order without an established root or identity jump. Original camera mismatch remains7.1e-15.",
+                "Independent frozen-source native-rig20 repeated t2 evaluations and seek2->7->1->2 produce identical Float32 bone quaternion states.",
+                "Maximum0.170815274m adjacent hoof motion at1.75->1.791667s is a raised deer swing: sole minimums0.073326/0.072255m and intendedStance false/false, with0.052295m root motion. Consecutive native crops41-44 show continued stride, not a proved planted-foot teleport."
+              ]
+            },
+            "coupling": {
+              "state": "unassessed",
+              "reason": "New sampled guards pass, but complete physical-support silhouettes remain concealed in the actual candidate camera.",
+              "evidence": [
+                "Deer native crops around1.75-3.5s expose rump/hind legs but hide head, forelimbs and supporting terrain behind the left trunk/vegetation/timber; later lowered-head inspection is substantially trunk-occluded.",
+                "Fox remains small and partly trunk/timber-occluded throughout its3.4-6.2s travel; the6.609cm target-error neighborhood cannot be visually certified from the wide encoded preview.",
+                "No source-bound off-path support images were provided to this review. A flattened route and positive-clearance guard are real improvements, but hidden supports remain unknown."
+              ]
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "provisionalModelObservations": {
+        "engagement": {
+          "value": 2,
+          "notAHumanGrade": true,
+          "evidence": [
+            "Two staggered travels replace idle-only motion, but there is no conspicuous new consequence or interaction; rear/front-facing tiny silhouettes and trunk occlusion weaken the intended attention handoff.",
+            "The later fox remains near the same right-trunk edge, so the wide film can still read as nearly static except for water. Human interest remains unassessed."
+          ]
+        },
+        "visualFidelity": {
+          "value": 2,
+          "reason": "Native animal coating/anatomy and alpha-card foliage remain visibly synthetic under enlarged inspection. Preview sensory dimension is N/A."
+        },
+        "visualContinuity": {
+          "value": 3,
+          "notACombinedGrade": true,
+          "reason": "Frozen-source seeking and sampled native frames are coherent; no uninterrupted playback or listening claim."
+        }
+      },
+      "findings": [
+        {
+          "severity": "medium",
+          "blockerId": "readability",
+          "methodId": "level-bank-settle-ik",
+          "failure": "The shallow route improves support metrics but still sends the deer head/forebody behind the large left trunk; fox motion remains a small trunk-edge glimpse across timber.",
+          "hypothesis": "The staging proxy measured static visibility at a fixed time/pose; it did not ensure the complete animated action stays readable across the moving camera.",
+          "change": "Validate the entire animated interval in actual RGB: require an unobstructed head/torso and key support view at several times, then route the inspection in an existing visible gap. Use the declared unprompted human pilot.",
+          "prediction": "Viewers can describe the action progression and handoff without notes; native wide views retain the meaningful action cue rather than only a rump or face.",
+          "test": "Contact sheet/normal-speed comparison of revised route across0-8s plus the three unfamiliar-viewer pilot.",
+          "result": "Actual translated actions are present, but actor silhouette/inspection occlusion remains. No human failure or pass is fabricated.",
+          "nextAction": "Revise staging or obtain the declared audience evidence before promotion.",
+          "resolved": false
+        },
+        {
+          "severity": "medium",
+          "blockerId": "coupling",
+          "methodId": "level-bank-settle-ik",
+          "failure": "The actual wide preview still conceals enough legs and timber contacts that the new numerical guards cannot establish whole-body physical support.",
+          "hypothesis": "A small positive sole clearance and bounded torso angle do not test solid wood intersections or anatomically credible hidden limbs.",
+          "change": "Add frozen-source off-path images of complete animals/feet around deer1.75-1.833/3.5s and fox4.125/6-7s; retain actual wide camera for readability.",
+          "prediction": "The complete support views expose either plausible placement or specific penetration/unreachable limb defects.",
+          "test": "Inspect source-bound support views and the6.6cm fox-target-error neighborhood; do not infer photorealism or balance from the contact metric.",
+          "result": "Guard values independently recomputed, but missing support views keep visual coupling unassessed.",
+          "nextAction": "Keep coupling U until clear source-bound support evidence is reviewed.",
+          "resolved": false
+        }
+      ],
+      "independentChecks": {
+        "mediaSha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+        "frozenSourceFilesVerified": 28,
+        "fullDecode": true,
+        "durationSeconds": 8,
+        "frames": 192,
+        "audioStreams": 0,
+        "video": "H264/yuv420p1280x72024fps",
+        "rawTraceRecomputed": {
+          "frozenFilesVerified": 28,
+          "actors": {
+            "roe-doe": {
+              "travel": 2.433105012119287,
+              "phaseStanceSlip": 0.0000535340919862441,
+              "penetration": 0.000998669483701864,
+              "stanceClearance": 0.00004442594171161218,
+              "targetError": 0.00019893260949011322
+            },
+            "red-fox": {
+              "travel": 1.264911064067352,
+              "phaseStanceSlip": 0.011491097320219119,
+              "penetration": 0.0009849361149696367,
+              "stanceClearance": 0.014307424945662728,
+              "targetError": 0.0660915321681145
+            }
+          },
+          "maximumAdjacentFoot": {
+            "meters": 0.1708152743752327,
+            "time": 1.7916666666666667,
+            "actor": "roe-doe",
+            "foot": "hind_hoof_R",
+            "soleMinimums": [
+              0.07332591692384627,
+              0.07225544830665398
+            ],
+            "intendedStance": [
+              false,
+              false
+            ],
+            "desiredLift": [
+              0.07331961924194833,
+              0.07224277011316901
+            ],
+            "rootDelta": 0.05229518688404813
+          }
+        },
+        "frozenRig": {
+          "repetitions": 20,
+          "time": 2,
+          "identicalFloat32BoneQuaternions": true,
+          "nonmonotonicSeek": [
+            2,
+            7,
+            1,
+            2
+          ],
+          "seekStable": true,
+          "texturesOmitted": true
+        }
+      },
+      "limitations": [
+        "Same-model separate execution, not independent human/ecology/biomechanics expert validation.",
+        "No shared browser; no uninterrupted normal-speed perceptual playback or listening claimed.",
+        "The new slip metric excludes intended swing samples. It must not be compared as a like-for-like reduction against the earlier geometric-only slip metric. Positive rest clearance is a separately added guard.",
+        "Sampled trace and untextured frozen-rig checks do not test complete wood collisions, contact forces, full anatomy or audience discoverability.",
+        "No complete seasonal film, auditory facet or off-path live acceptance."
+      ],
+      "finalDisposition": "Do not select C03-b yet. Travelling actions and sampled continuity are supported; new support guards are improved, but actual wide-view staging remains weak and clear visual support evidence and unfamiliar-human readability/interest are missing. No grade4 or full acceptance claim."
+    },
+    {
+      "version": 2,
+      "candidateId": "v2-c03-b",
+      "conceptId": "C03",
+      "methodId": "level-bank-settle-ik",
+      "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+      "at": "2026-12-04T04:49:34.484Z",
+      "reviewDate": "2026-12-03",
+      "reviewer": {
+        "type": "model",
+        "id": "root-staging-counterexample"
+      },
+      "scope": "Authoring-stage visual staging counterexample in the actual B movie; no human readability grade.",
+      "viewingConditions": "Native1280x720 movie frames at2,5,6.8s and source-bound support stills; no normal-speed audience assessment.",
+      "humanAssessment": null,
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "unassessed"
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "engagement": {
+              "state": "unassessed"
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed"
+            },
+            "locomotion": {
+              "state": "unassessed"
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "coupling": {
+              "state": "unassessed"
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "provisionalModelObservations": {
+        "engagement": {
+          "value": 2,
+          "notAHumanGrade": true,
+          "evidence": [
+            "Two staggered travels replace idle-only motion, but there is no conspicuous new consequence or interaction; rear/front-facing tiny silhouettes and trunk occlusion weaken the intended attention handoff.",
+            "The later fox remains near the same right-trunk edge, so the wide film can still read as nearly static except for water. Human interest remains unassessed."
+          ]
+        },
+        "visualFidelity": {
+          "value": 2,
+          "reason": "Native animal coating/anatomy and alpha-card foliage remain visibly synthetic under enlarged inspection. Preview sensory dimension is N/A."
+        },
+        "visualContinuity": {
+          "value": 3,
+          "notACombinedGrade": true,
+          "reason": "Frozen-source seeking and sampled native frames are coherent; no uninterrupted playback or listening claim."
+        }
+      },
+      "findings": [
+        {
+          "blockerId": "staging",
+          "methodId": "level-bank-settle-ik",
+          "failure": "At2–5s the deer head/forebody lies behind the large left trunk; around6.8s the fox presents a small nearly frontal silhouette against right-bank timber.",
+          "hypothesis": "Standing masks at a zero-length path used yaw zero and did not predict the animated route orientation.",
+          "change": "Reverse deer approach toward the viewer and turn fox travel to a lateral silhouette, on the same shallow bank.",
+          "prediction": "More head and torso pixels remain visible during approach and inspection without moving camera or landmarks.",
+          "test": "Compare native RGB time samples, then capture final C03 preview and fresh review.",
+          "result": "B is still visually occluded despite numerical support guards passing.",
+          "nextAction": "Use final C03 revision for orientation-aware staging.",
+          "resolved": false
+        }
+      ],
+      "independentChecks": {
+        "mediaSha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+        "frozenSourceFilesVerified": 28,
+        "fullDecode": true,
+        "durationSeconds": 8,
+        "frames": 192,
+        "audioStreams": 0,
+        "video": "H264/yuv420p1280x72024fps",
+        "rawTraceRecomputed": {
+          "frozenFilesVerified": 28,
+          "actors": {
+            "roe-doe": {
+              "travel": 2.433105012119287,
+              "phaseStanceSlip": 0.0000535340919862441,
+              "penetration": 0.000998669483701864,
+              "stanceClearance": 0.00004442594171161218,
+              "targetError": 0.00019893260949011322
+            },
+            "red-fox": {
+              "travel": 1.264911064067352,
+              "phaseStanceSlip": 0.011491097320219119,
+              "penetration": 0.0009849361149696367,
+              "stanceClearance": 0.014307424945662728,
+              "targetError": 0.0660915321681145
+            }
+          },
+          "maximumAdjacentFoot": {
+            "meters": 0.1708152743752327,
+            "time": 1.7916666666666667,
+            "actor": "roe-doe",
+            "foot": "hind_hoof_R",
+            "soleMinimums": [
+              0.07332591692384627,
+              0.07225544830665398
+            ],
+            "intendedStance": [
+              false,
+              false
+            ],
+            "desiredLift": [
+              0.07331961924194833,
+              0.07224277011316901
+            ],
+            "rootDelta": 0.05229518688404813
+          }
+        },
+        "frozenRig": {
+          "repetitions": 20,
+          "time": 2,
+          "identicalFloat32BoneQuaternions": true,
+          "nonmonotonicSeek": [
+            2,
+            7,
+            1,
+            2
+          ],
+          "seekStable": true,
+          "texturesOmitted": true
+        }
+      },
+      "limitations": [
+        "Same-model separate execution, not independent human/ecology/biomechanics expert validation.",
+        "No shared browser; no uninterrupted normal-speed perceptual playback or listening claimed.",
+        "The new slip metric excludes intended swing samples. It must not be compared as a like-for-like reduction against the earlier geometric-only slip metric. Positive rest clearance is a separately added guard.",
+        "Sampled trace and untextured frozen-rig checks do not test complete wood collisions, contact forces, full anatomy or audience discoverability.",
+        "No complete seasonal film, auditory facet or off-path live acceptance."
+      ],
+      "finalDisposition": "Do not select C03-b yet. Travelling actions and sampled continuity are supported; new support guards are improved, but actual wide-view staging remains weak and clear visual support evidence and unfamiliar-human readability/interest are missing. No grade4 or full acceptance claim."
+    },
+    {
+      "version": 2,
+      "candidateId": "v2-c03-b",
+      "conceptId": "C03",
+      "methodId": "level-bank-settle-ik",
+      "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+      "at": "2026-12-04T04:48:19.814Z",
+      "reviewDate": "2026-12-03",
+      "reviewer": {
+        "type": "model",
+        "id": "/root/review_v2_c03_b/support-recheck"
+      },
+      "scope": "Supplementary off-path support/deformation recheck only, bound to the unchanged C03-b video and frozen9fa source. No new filming, engagement or auditory assessment.",
+      "viewingConditions": "Six1280x720 supplementary RGB JPEG views supplied by root: deer2/4s (two angles at4); fox4.125/7s (two angles at7). All six byte hashes verified against support-views.json. Separate headless renderer may differ from film.",
+      "humanAssessment": null,
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "scored",
+              "value": 2,
+              "evidence": [
+                "Support0/1 expose a more level deer torso, coherent raised forelimb during travel and near-ground inspection supports; the previous extreme slope posture is not visible in these views.",
+                "Support3 and4 visibly contain thin white triangular/strip-like geometry beneath/across the fox body and legs, separate from natural fur, ground and shadow. This is an explicit rendering/deformation defect, not proof of a numerical contact failure.",
+                "Fox7s supports in views4/5 appear close to the surface after settling. View3 at4.125s has a front foot slightly raised (reported1.43cm) and another raised swing, but one still does not establish sustained support or contact forces."
+              ]
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "engagement": {
+              "state": "unassessed"
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed"
+            },
+            "locomotion": {
+              "state": "unassessed"
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "coupling": {
+              "state": "unassessed",
+              "reason": "Supplementary views improve support evidence, but the few partly occluded instants do not establish complete support throughout travel; the fox also exposes invalid thin render geometry.",
+              "evidence": [
+                "Support0 deer2s shows a sensible shallow-bank body and visible raised forelimb, not the previous severe whole-body tilt.",
+                "Support1 deer4s and support4/5 fox7s expose near-ground resting feet. Opposite deer4s view2 is substantially obscured by foliage; fox7s view5 is partly leaf-occluded.",
+                "Support3 at4.125s exposes the reported high-target-error neighborhood, but the raised right forefoot/other limb placement cannot be certified through a full stance interval from a single angle/still.",
+                "White protruding triangle/strip artifacts are visible under/across fox limbs in views3/4. Do not confuse their repair with physical-contact validation."
+              ]
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "provisionalModelObservations": {},
+      "findings": [
+        {
+          "severity": "high",
+          "blockerId": "render_geometry",
+          "methodId": "level-bank-settle-ik",
+          "failure": "Source-bound off-path fox views3/4 show conspicuous thin white triangular/strip-like geometry under and across the body/legs.",
+          "hypothesis": "An animated rendering layer may deform or bind incorrectly; fur-shell skinning is a testable candidate, not an established cause.",
+          "change": "Compare the frozen pose with fur shells disabled, then with individual shell layers; inspect bind transforms, skinning and shader discard before changing motion.",
+          "prediction": "The invalid white strips disappear when the responsible geometry/material layer is removed or repaired, with native base-mesh anatomy and feet unchanged.",
+          "test": "At4.125 and7s, capture identical source-bound RGB views with each candidate layer toggled, then repeat at near/far cameras; retain native full-video regression.",
+          "result": "Explicit visible render/deformation artifact confirmed independently in supplied support3/4. Its origin is not established by these images.",
+          "nextAction": "Repair the layer responsible and preserve before/after evidence; keep support and readability judgments separate.",
+          "resolved": false
+        }
+      ],
+      "independentChecks": {
+        "supportManifest": "artifacts/wildlife-v2/v2-c03-b/support-views.json",
+        "jpegHashesVerified": 6,
+        "videoSha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+        "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+        "views": [
+          {
+            "index": 0,
+            "time": 2,
+            "subject": "deer travelling shallow-bank support"
+          },
+          {
+            "index": 1,
+            "time": 4,
+            "subject": "deer inspection support"
+          },
+          {
+            "index": 2,
+            "time": 4,
+            "subject": "deer opposite angle substantially occluded"
+          },
+          {
+            "index": 3,
+            "time": 4.125,
+            "subject": "fox high-target-error neighborhood and white render strips"
+          },
+          {
+            "index": 4,
+            "time": 7,
+            "subject": "fox settled stance and white render strips"
+          },
+          {
+            "index": 5,
+            "time": 7,
+            "subject": "fox opposite angle, partly leaf-occluded"
+          }
+        ]
+      },
+      "limitations": [
+        "Supplementary static views only; no sustained support/contact-force or full-collision proof.",
+        "The white strips are a visible rendering/deformation defect; fur shells are only a diagnostic hypothesis.",
+        "Original wide-film staging/readability and all human/audio requirements are unchanged.",
+        "Same-model separate execution, not human/biomechanics expert validation."
+      ],
+      "finalDisposition": "Explicit fox rendering/deformation defect confirmed. Coupling remains U pending sufficient support evidence; level-bank posture and settled foot placement are improved, but the supplied views do not certify the complete moving interval. Repair white strips, preserve original film and first review, then recheck."
+    },
+    {
+      "candidateId": "v2-c03-b",
+      "conceptId": "C03",
+      "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+      "at": "2026-12-04T04:56:45.738Z",
+      "reviewer": {
+        "id": "root-recorded-trace-audit",
+        "type": "tool"
+      },
+      "scope": "192 captured frames, actual registered bytes, camera/root identity and sampled intended-stance sole metrics; no anatomy/balance/interest certificate.",
+      "viewingConditions": "1280x720,24fps,8seconds,silent; numerical analysis only",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "unassessed"
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "engagement": {
+              "state": "unassessed"
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed"
+            },
+            "locomotion": {
+              "state": "pass",
+              "measurements": {
+                "rootTravelMeters": 1.264911064067352,
+                "hasWalkClip": true,
+                "completeAction": true,
+                "maxStanceSlipMeters": 0.011491097320219119,
+                "maxSolePenetrationMeters": 0.000998669483701864,
+                "maxIntendedStanceClearanceMeters": 0.014307424945662728
+              },
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c03-b/motion-audit.json",
+                "artifacts/wildlife-v2/v2-c03-b/capture.json"
+              ]
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "pass",
+              "measurements": {
+                "landmarksUnchanged": true,
+                "identityContinuous": true,
+                "deterministicSeeking": true
+              },
+              "evidence": [
+                "docs/wildlife/v2/reviews/c03-b-model.json",
+                "Original world and camera baseline hashes plus encoded trace; deterministic pose replay separately checked."
+              ]
+            },
+            "coupling": {
+              "state": "pass",
+              "measurements": {
+                "rootTravelMeters": 1.264911064067352,
+                "hasWalkClip": true,
+                "completeAction": true,
+                "maxStanceSlipMeters": 0.011491097320219119,
+                "maxSolePenetrationMeters": 0.000998669483701864,
+                "maxIntendedStanceClearanceMeters": 0.014307424945662728
+              },
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c03-b/motion-audit.json",
+                "artifacts/wildlife-v2/v2-c03-b/capture.json"
+              ]
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "methodId": "level-bank-settle-ik"
+    },
+    {
+      "version": 2,
+      "candidateId": "v2-c03-c",
+      "conceptId": "C03",
+      "methodId": "level-bank-settle-ik",
+      "sourceHash": "77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a",
+      "at": "2026-12-04T05:00:03.350Z",
+      "reviewDate": "2026-12-03",
+      "reviewer": {
+        "type": "model",
+        "id": "/root/review_v2_c03_c"
+      },
+      "scope": "Final C03 eight-second preview only: independent full decode, native timestamp frames/crops, all-frame frozen-source trace recomputation, native-rig repeat/seek checks, and supplied source-bound off-path support/A-B shell stills. No human pilot, listening, seasonal film or live-world acceptance.",
+      "viewingConditions": "1280x720H264/yuv420p24fps, silent.16wide half-second frames,32actor crops per species at quarter-second intervals, native4.3/6.8s frames, eight1280x720 support views and matched7s shell on/off images. Frame-based review; no uninterrupted normal-speed perceptual playback is claimed.",
+      "humanAssessment": null,
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "eadb79d1bf14a0737b5fa082651fbf3e1460322b5123eda00a1fbc22fdaa8ae4",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "scored",
+              "value": 2,
+              "evidence": [
+                "Actual translating approaches reach inspection: deer1.843909m and fox0.900000m. Deer approaches toward the observer and fox has a lateral silhouette; both are more legible than C03-b trunk-obscured/front-rear glimpses.",
+                "Source-bound support0/1/2 expose a shallower deer torso and grounded/raised limb progression. Close inspection still shows conspicuously folded/bent forelimbs in the deer lowered-head pose(support2) and extended, thin fox support poses(support4/5/6). These read as noticeable articulation/stance compromises rather than reference-convincing natural movement; this is a visual judgment, not a validated anatomical diagnosis.",
+                "All-frame sampled support guards pass: maximum intended-stance clearance0.000868/0.008249m and phase-qualified joint slip0.0000433/0.0158496m(deer/fox). Fox target error still reaches0.040124m. These quantities do not establish concealed contralateral support, solid-wood collision freedom or physical balance.",
+                "Matched shell-on/off images show thin white strips only with optional shells enabled. The delivered configuration disables those shells; no such strips are apparent in the inspected delivered views."
+              ]
+            },
+            "continuity": {
+              "state": "unassessed",
+              "facets": {
+                "visual": {
+                  "state": "scored",
+                  "value": 3,
+                  "evidence": [
+                    "Decoded quarter-second actor sequences and half-second wide sequence preserve identities, geography and staggered action order; no established root or identity jump. Camera maximum matrix error7.105e-15.",
+                    "Independent frozen-source20 repeated t2 evaluations and nonmonotonic2→7→2 seeking produce identical Float32 bone quaternion states.",
+                    "Maximum adjacent hoof displacement0.118020392m at1.583333s is a raised deer hind-foot swing: sole minimums0.074944321/0.071682074m and intendedStance false/false. It is not evidence of a planted-foot teleport."
+                  ]
+                },
+                "auditory": {
+                  "state": "unassessed",
+                  "reason": "Silent motion study; no listening assessment."
+                }
+              }
+            },
+            "engagement": {
+              "state": "unassessed",
+              "reason": "No declared unfamiliar-human observations of this exact candidate."
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed",
+              "reason": "The required three unfamiliar viewers and unprompted action descriptions have not been supplied for C03-c."
+            },
+            "locomotion": {
+              "state": "pass",
+              "evidence": [
+                "Captured192-frame trace and quarter-second native actor sequence show translating native-walk approaches, starts, a settled inspection state and staggered onset. Physical naturalness and audience noticeability are separate."
+              ]
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "pass",
+              "evidence": [
+                "Decoded quarter-second actor sequences and half-second wide sequence preserve identities, geography and staggered action order; no established root or identity jump. Camera maximum matrix error7.105e-15.",
+                "Independent frozen-source20 repeated t2 evaluations and nonmonotonic2→7→2 seeking produce identical Float32 bone quaternion states.",
+                "Maximum adjacent hoof displacement0.118020392m at1.583333s is a raised deer hind-foot swing: sole minimums0.074944321/0.071682074m and intendedStance false/false. It is not evidence of a planted-foot teleport."
+              ]
+            },
+            "coupling": {
+              "state": "unassessed",
+              "reason": "Support evidence improves but does not clearly expose all limbs through the moving interval.",
+              "evidence": [
+                "Supplementary support0/1/2 show deer approach, settling and browsing on the actual ground. Support4/5/6 expose fox moving and stopped poses with no conspicuous floating footprint in the inspected images.",
+                "The opposite diagnostic angles remain substantially blocked: support3 hides deer limbs behind leaves, and support7 hides most fox supports behind a large log. The actual movie also obscures key limb/wood neighborhoods. No sustained clear contralateral support sequence is available.",
+                "The numerical guards and source-bound stills narrow the uncertainty; they do not turn the remaining concealed interval into a visual support pass. No explicit solid-wood intersection is asserted from the current evidence."
+              ]
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "provisionalModelObservations": {
+        "engagement": {
+          "value": 2,
+          "notAHumanGrade": true,
+          "evidence": [
+            "Both heads/torso cues are better visible than B, and staggered travel is easier to follow in actor crops. At native full-frame size they remain small peripheral figures against dominant water/timber.",
+            "The sequence still resolves to two independent lowered-head poses, without a conspicuous consequence or interaction. This is weakly developing staging, not demonstrated human interest."
+          ]
+        },
+        "visualFidelity": {
+          "value": 2,
+          "reason": "Smooth imported anatomy/coating and alpha-card vegetation remain visibly synthetic in close support views. Sensory dimension is N/A for this preview stage."
+        },
+        "visualContinuity": {
+          "value": 3,
+          "notACombinedGrade": true
+        }
+      },
+      "findings": [
+        {
+          "blockerId": "staging",
+          "methodId": "level-bank-settle-ik",
+          "failure": "Orientation-aware staging improves head/body visibility, but both animals remain small at opposite peripheral banks and their lowered-head outcomes add little new visible consequence.",
+          "hypothesis": "The preserved broad camera prioritizes river motion, while two independent short approach/browse arcs provide weak attention development.",
+          "change": "Do not reset the exhausted C03 preview cap. Obtain the declared unfamiliar-viewer evidence, then decide explicitly whether a future authorized run should revise encounter design or camera requirements.",
+          "prediction": "Unprompted viewers locate both actions and describe a meaningful development rather than only water motion.",
+          "test": "Three unfamiliar viewers watch the unlabelled current video at normal speed; retain exact candidate hashes and descriptions.",
+          "result": "Model-visible staging is improved relative to B, but audience engagement/readability remains unknown and the encounter remains provisionally weak.",
+          "nextAction": "Publish the bounded result with its limitations; no automatic selection or full-film advancement.",
+          "resolved": false
+        },
+        {
+          "blockerId": "coupling",
+          "methodId": "level-bank-settle-ik",
+          "failure": "Concealed contralateral limbs and timber neighborhoods remain unassessed across parts of the moving interval.",
+          "hypothesis": "Numerical sole guards and selected side stills do not cover every visually relevant support state.",
+          "change": "For any subsequently authorized refinement, inspect the missing support neighborhoods with unobstructed source-bound diagnostic coverage before asserting coupling.",
+          "prediction": "The added coverage reveals either a concrete defect or believable support through the concealed phase.",
+          "test": "Review opposite-side support through travel and settling with original movie/source hashes retained.",
+          "result": "Sampled support guards pass and visible poses improve; complete visual coupling remainsU rather than a fabricated failure or pass.",
+          "nextAction": "Retain couplingU and distinguish missing evidence from a proved physical defect.",
+          "resolved": false
+        },
+        {
+          "blockerId": "shell_rendering",
+          "methodId": "level-bank-settle-ik",
+          "failure": "The earlier optional shell configuration generated thin white strip-like geometry in moving fox poses.",
+          "hypothesis": "Optional shell geometry was the rendering path responsible for the strips; this does not identify the underlying skinning/shader mechanism.",
+          "change": "Disable optional v2 shell visibility while retaining native textured skin and strand shading.",
+          "prediction": "The same7s pose has strips with shells on and none with shells off.",
+          "test": "Inspect the matched source-bound shell experiment and the delivered support images.",
+          "result": "Matched on/off images reproduce/remove the strips; inspected delivered views have shells off and no visible strips.",
+          "nextAction": "Keep the stable delivered configuration; investigate shell deformation separately before re-enabling it.",
+          "resolved": true
+        }
+      ],
+      "independentChecks": {
+        "mediaSha256": "eadb79d1bf14a0737b5fa082651fbf3e1460322b5123eda00a1fbc22fdaa8ae4",
+        "frozenSourceFilesVerified": 32,
+        "fullDecode": true,
+        "durationSeconds": 8,
+        "frames": 192,
+        "audioStreams": 0,
+        "traceAuditMatchesExactly": true,
+        "motion": {
+          "cameraMaximumError": 7.105427357601002e-15,
+          "actors": {
+            "roe-doe": {
+              "rootTravelMeters": 1.8439088914585766,
+              "maxStanceSlipMeters": 0.000043328803961612143,
+              "maxSolePenetrationMeters": 0.0009813569764229868,
+              "maxTargetError": 0.00016935186628200117,
+              "maxIntendedStanceClearanceMeters": 0.0008678210771622119,
+              "phases": [
+                "notice",
+                "approach",
+                "inspect"
+              ],
+              "hasWalkClip": true,
+              "maxFootFrameJumpMeters": 0.11802039231433686,
+              "maximumStanceClearanceAt": {
+                "time": 3.875,
+                "foot": "front_hoof_R",
+                "error": 0.000007395366690684323,
+                "desiredLift": 6.748919021978359e-34,
+                "phase": "inspect"
+              },
+              "maxFootFrameJumpAt": {
+                "time": 1.5833333333333333,
+                "foot": "hind_hoof_L"
+              },
+              "maximumSlipAt": {
+                "time": 2.0833333333333335,
+                "foot": "front_hoof_R",
+                "phase": "approach"
+              },
+              "completeAction": true
+            },
+            "red-fox": {
+              "rootTravelMeters": 0.9000000000000004,
+              "maxStanceSlipMeters": 0.015849565305865863,
+              "maxSolePenetrationMeters": 0.0014294139965429498,
+              "maxTargetError": 0.04012406116351755,
+              "maxIntendedStanceClearanceMeters": 0.008248530850033076,
+              "phases": [
+                "notice",
+                "approach",
+                "inspect"
+              ],
+              "hasWalkClip": true,
+              "maxFootFrameJumpMeters": 0.06667974823206516,
+              "maximumStanceClearanceAt": {
+                "time": 5.916666666666667,
+                "foot": "front_hoof_R",
+                "error": 0.03122638726815383,
+                "desiredLift": 0,
+                "phase": "approach"
+              },
+              "maxFootFrameJumpAt": {
+                "time": 4.791666666666667,
+                "foot": "front_hoof_R"
+              },
+              "maximumSlipAt": {
+                "time": 4.291666666666667,
+                "foot": "front_hoof_R",
+                "phase": "approach"
+              },
+              "completeAction": true
+            }
+          },
+          "limits": "Sampled joints/sole bands and distance-driven clip traces, not force, anatomy, full-collision, perceptual or ecological certification."
+        },
+        "maximumAdjacentFoot": {
+          "meters": 0.11802039231433686,
+          "time": 1.5833333333333333,
+          "actor": "roe-doe",
+          "foot": "hind_hoof_L",
+          "soleMinimums": [
+            0.07494432088366021,
+            0.0716820737398296
+          ],
+          "intendedStance": [
+            false,
+            false
+          ],
+          "desiredLift": [
+            0.07494435424542276,
+            0.07168082152016277
+          ]
+        },
+        "frozenRig": {
+          "repetitions": 20,
+          "time": 2,
+          "identicalFloat32BoneQuaternions": true,
+          "nonmonotonicSeek": [
+            2,
+            7,
+            2
+          ],
+          "seekStable": true,
+          "texturesOmitted": true
+        },
+        "supportViewsVerified": 8,
+        "shellComparisonHashesVerified": 2
+      },
+      "supplementaryEvidence": {
+        "record": "artifacts/wildlife-v2/v2-c03-c/support-views.json",
+        "views": [
+          {
+            "time": 1.5833333333333,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-support-0.jpg",
+            "sha256": "c7c510bdd1ab5c15e30b6886ea5e2defed8d62667481be97e6bcb70a70a140af"
+          },
+          {
+            "time": 3.6,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-support-1.jpg",
+            "sha256": "a353a625a6d75e258cf29e9a402dc3960d71c7b47e0e74c699b8a6cecb4f9ce1"
+          },
+          {
+            "time": 4.3,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-support-2.jpg",
+            "sha256": "e1630185b1ab4f612b3835cb4dfb975bfd42ef36144d5a9d0abf3aaa2bc68865"
+          },
+          {
+            "time": 4.3,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-support-3.jpg",
+            "sha256": "f4cb88e51d9e79ea08842f38e36a8a6d6e0517b3627c8aaf20e18ab97dd394e9"
+          },
+          {
+            "time": 4.8,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-support-4.jpg",
+            "sha256": "5fb065b9cdbf8ba3cd442e922130070f604b936c95e6ac060eafd0ad805fc40a"
+          },
+          {
+            "time": 5.9166666666667,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-support-5.jpg",
+            "sha256": "af7b53d68cdf82ff117c120088be9e56b0c1e55454c13aa5ef545498bba09354"
+          },
+          {
+            "time": 7,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-support-6.jpg",
+            "sha256": "425e1dd46e7f25cb5f2dca399b87cc69c9f31f5f42d436fdcfe2bdfbfa4f5e27"
+          },
+          {
+            "time": 7,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-support-7.jpg",
+            "sha256": "1797d0c5a1d032660466d1486da380944185d697721ca096fc9a012ffb34fbb2"
+          }
+        ],
+        "shellExperiment": [
+          {
+            "shells": false,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-shells-off.jpg",
+            "sha256": "425e1dd46e7f25cb5f2dca399b87cc69c9f31f5f42d436fdcfe2bdfbfa4f5e27"
+          },
+          {
+            "shells": true,
+            "path": "public/media/wildlife-v2/diagnostics/c03-c-shells-on.jpg",
+            "sha256": "a378f82a71bae73780bcbb04aff32bc4c0fc27ad82da246d9b5665dc90e3e266"
+          }
+        ]
+      },
+      "limitations": [
+        "Same-model separate execution; no independent human, ecology or biomechanics expert validation.",
+        "No uninterrupted normal-speed perceptual playback or listening claimed.",
+        "Phase-qualified stance slip excludes intended swing and is not directly comparable to the earlier geometric-only metric.",
+        "No force simulation, full solid-wood collision test, validated anatomical range test or complete seasonal/live evidence.",
+        "C03 used its initial attempt and two revisions; this review does not replenish budgets or accept a lower quality target."
+      ],
+      "finalDisposition": "Do not select C03-c yet. Visible staging and shell stability improved, and real locomotion/visual continuity are supported. Credibility2, visual continuity3, human readability/engagementU and visual couplingU do not satisfy all-4 acceptance or preview promotion."
+    },
+    {
+      "candidateId": "v2-c03-c",
+      "conceptId": "C03",
+      "sourceHash": "77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a",
+      "at": "2026-12-04T04:56:45.754Z",
+      "reviewer": {
+        "id": "root-recorded-trace-audit",
+        "type": "tool"
+      },
+      "scope": "192 captured frames, actual registered bytes, camera/root identity and sampled intended-stance sole metrics; no anatomy/balance/interest certificate.",
+      "viewingConditions": "1280x720,24fps,8seconds,silent; numerical analysis only",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "sha256": "eadb79d1bf14a0737b5fa082651fbf3e1460322b5123eda00a1fbc22fdaa8ae4",
+          "grades": {
+            "sensory": {
+              "state": "not_applicable"
+            },
+            "credibility": {
+              "state": "unassessed"
+            },
+            "continuity": {
+              "state": "unassessed"
+            },
+            "engagement": {
+              "state": "unassessed"
+            },
+            "operation": {
+              "state": "not_applicable"
+            },
+            "explanation": {
+              "state": "not_applicable"
+            }
+          },
+          "gates": {
+            "readability": {
+              "state": "unassessed"
+            },
+            "locomotion": {
+              "state": "pass",
+              "measurements": {
+                "rootTravelMeters": 0.9000000000000004,
+                "hasWalkClip": true,
+                "completeAction": true,
+                "maxStanceSlipMeters": 0.015849565305865863,
+                "maxSolePenetrationMeters": 0.0014294139965429498,
+                "maxIntendedStanceClearanceMeters": 0.008248530850033076
+              },
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c03-c/motion-audit.json",
+                "artifacts/wildlife-v2/v2-c03-c/capture.json"
+              ]
+            },
+            "seasonal": {
+              "state": "not_applicable"
+            },
+            "continuity": {
+              "state": "pass",
+              "measurements": {
+                "landmarksUnchanged": true,
+                "identityContinuous": true,
+                "deterministicSeeking": true
+              },
+              "evidence": [
+                "docs/wildlife/v2/reviews/c03-c-model.json",
+                "Original world and camera baseline hashes plus encoded trace; deterministic pose replay separately checked."
+              ]
+            },
+            "coupling": {
+              "state": "pass",
+              "measurements": {
+                "rootTravelMeters": 0.9000000000000004,
+                "hasWalkClip": true,
+                "completeAction": true,
+                "maxStanceSlipMeters": 0.015849565305865863,
+                "maxSolePenetrationMeters": 0.0014294139965429498,
+                "maxIntendedStanceClearanceMeters": 0.008248530850033076
+              },
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c03-c/motion-audit.json",
+                "artifacts/wildlife-v2/v2-c03-c/capture.json"
+              ]
+            },
+            "delivery": {
+              "state": "not_applicable"
+            }
+          }
+        }
+      ],
+      "findings": [],
+      "methodId": "level-bank-settle-ik"
+    }
+  ],
+  "events": [
+    {
+      "type": "activated",
+      "at": "2026-12-04T02:58:36.316Z",
+      "message": "User authorized implementation sequence; historical v1 preserved."
+    },
+    {
+      "type": "editorial-priority",
+      "at": "2026-12-04T04:25:36.061Z",
+      "conceptId": "C03",
+      "message": "One familiar author response guides development; formal selection is not granted."
+    },
+    {
+      "type": "decision",
+      "at": "2026-12-04T05:02:24.362Z",
+      "decision": "stopped_unresolved"
+    },
+    {
+      "type": "generation_closed",
+      "at": "2026-12-04T05:02:50.123Z",
+      "reason": "C03 exhausted its initial plus two revisions with a model-observed staging weakness; C01 and C02 were rejected. Human readability/engagement and complete visual coupling remain unassessed. No full v2 film pair was authorized by the preview gates."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "v2-c01-a",
+      "conceptId": "C01",
+      "methodId": "native-distance-ik",
+      "sourceHash": "7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920",
+      "sourceFiles": {
+        "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "804eb6746f41b04e17671353fa063357186f33ddad8803dc7ef10fcbb4c227fe",
+        "scripts/lib/wildlife-v2-policy.mjs": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-motion.js": "6722e7a714e218bc8e4b848b470f2bdb2f6db242bc63f56ea2930f03d135fc23",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "path": "public/media/wildlife-v2/v2-c01-a.mp4",
+          "state": "complete",
+          "sha256": "c04c188bf727721d3561c5a2f666551ff8a91f061d70c228cf43ab31b905f5db",
+          "bytes": 10290295
+        }
+      ]
+    },
+    {
+      "id": "v2-c01-b",
+      "conceptId": "C01",
+      "methodId": "phase-locked-terrain-ik",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "sourceFiles": {
+        "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "bd0d175fd640b04ab629ad5c2596f2f67f840731c3c4020fbacea9c720a2e598",
+        "scripts/lib/wildlife-v2-policy.mjs": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "9eec2f8008314f18d4e9becb3bd274e0f1b86e5afd765c4632dcecba52525a13",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "path": "public/media/wildlife-v2/v2-c01-b.mp4",
+          "state": "complete",
+          "sha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+          "bytes": 10285292
+        }
+      ]
+    },
+    {
+      "id": "v2-c02-a",
+      "conceptId": "C02",
+      "methodId": "phase-locked-terrain-ik",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "sourceFiles": {
+        "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "bd0d175fd640b04ab629ad5c2596f2f67f840731c3c4020fbacea9c720a2e598",
+        "scripts/lib/wildlife-v2-policy.mjs": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "9eec2f8008314f18d4e9becb3bd274e0f1b86e5afd765c4632dcecba52525a13",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "path": "public/media/wildlife-v2/v2-c02-a.mp4",
+          "state": "complete",
+          "sha256": "3c060aafdf3ebd2468f7948904e978bc33609ab05e16c66ece0109cafe39c7c3",
+          "bytes": 10274399
+        }
+      ]
+    },
+    {
+      "id": "v2-c03-a",
+      "conceptId": "C03",
+      "methodId": "phase-locked-terrain-ik",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "sourceFiles": {
+        "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "bd0d175fd640b04ab629ad5c2596f2f67f840731c3c4020fbacea9c720a2e598",
+        "scripts/lib/wildlife-v2-policy.mjs": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "9eec2f8008314f18d4e9becb3bd274e0f1b86e5afd765c4632dcecba52525a13",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "path": "public/media/wildlife-v2/v2-c03-a.mp4",
+          "state": "complete",
+          "sha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf",
+          "bytes": 10274256
+        }
+      ]
+    },
+    {
+      "id": "v2-c03-b",
+      "conceptId": "C03",
+      "methodId": "level-bank-settle-ik",
+      "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+      "sourceFiles": {
+        "docs/wildlife/v2/contract.json": "efd76d662c77dbaf1410e8bed454786563c71f40c86e8ed506822eaf0f13610a",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "1ed0403f66dd74c9878a96128d8623fe99627f81a12d84d92c1c2dfa0624b21c",
+        "scripts/lib/wildlife-v2-policy.mjs": "2c76926b620389b29a3f61a5f276a98056eecda4618ccccd7804dcadae02dc7b",
+        "scripts/lib/wildlife-v2-store.mjs": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "04b305c8f0ef8b8a417647a76c63680292817bbc673849da4f246e5c42d29224",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "ccfcad93127452ab6d36c6651c4b8f608e1dfbba00d88f6af6071bd64cee5340",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "7a75c1bf834a81d1f42ff2f8ae2cc4e167da0ca1ff17f8f0eef11c87e33dadd3",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+      },
+      "state": "complete",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "path": "public/media/wildlife-v2/v2-c03-b.mp4",
+          "state": "complete",
+          "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+          "bytes": 10273207
+        }
+      ]
+    },
+    {
+      "id": "v2-c03-c",
+      "conceptId": "C03",
+      "methodId": "level-bank-settle-ik",
+      "sourceHash": "77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a",
+      "sourceFiles": {
+        "docs/wildlife/v2/contract.json": "efd76d662c77dbaf1410e8bed454786563c71f40c86e8ed506822eaf0f13610a",
+        "index.html": "be647cce3cc43538e543e1f826cc6edc0d8bdf3467d81f4826f1be9d92aea652",
+        "package-lock.json": "beb5bac77278294dab722a991aa65bfcb3b148c650039648e82bb1881e96d00c",
+        "package.json": "2c719da3686c9d0fa88006c30f2e8e4ee19a3e89e7fb3f6e5f450ae9beeaaad3",
+        "public/assets/wildlife/red-fox.glb": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304",
+        "public/assets/wildlife/roe-deer.glb": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136",
+        "scripts/capture-middleware.mjs": "9c2ee3b16ef36bdbab180788186c722a3902988f29094fd29360108b0c5372b3",
+        "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+        "scripts/lib/audit-wildlife-v2-trace.mjs": "96529e88352a29afae3627c8181cce816ec31d982de7ef1d79977be4726cb22f",
+        "scripts/lib/wildlife-v2-policy.mjs": "80393ec636815bf292873967b2dcd7eb0c6b8a6f7a092177abfe7717e8a9effc",
+        "scripts/lib/wildlife-v2-store.mjs": "a83c7ed860b2d2ae6480b69f26ee5e00416d8d39cccad3933a7d2fdaeaf710e4",
+        "src/atmosphere.js": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2",
+        "src/audio.js": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da",
+        "src/capture-session.js": "0caf4db4304682302b91566aefe6f282c0e9408f0e6656c587538d09ffbb6e82",
+        "src/foliage-geometry.js": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f",
+        "src/main.js": "83c75695c11e91227791865d0036e9a7fc3a034266fb5bd8121f75863b60455e",
+        "src/math.js": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30",
+        "src/preview-camera.js": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0",
+        "src/preview-export.js": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827",
+        "src/seasons.js": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f",
+        "src/snow-geometry.js": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e",
+        "src/style.css": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62",
+        "src/water.js": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b",
+        "src/wildlife-actors.js": "369d8d62e310e38724da1585fe259e567b49167f523473fa8a175f49bbc31fef",
+        "src/wildlife-audio.js": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580",
+        "src/wildlife-rig.js": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9",
+        "src/wildlife-state.js": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc",
+        "src/wildlife-v2-contacts.js": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12",
+        "src/wildlife-v2-motion.js": "917973cc49cd57b7c4859d3744034e096a0193e0fd32b1f965997501e12e0f6a",
+        "src/wildlife.js": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a",
+        "src/world.js": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406",
+        "vite.config.js": "20736d121d693b3fdcdde50477bc94b778ed8d230ea29d900bc26fb8bf9800c3"
+      },
+      "state": "complete",
+      "artifacts": [
+        {
+          "kind": "preview",
+          "path": "public/media/wildlife-v2/v2-c03-c.mp4",
+          "state": "complete",
+          "sha256": "eadb79d1bf14a0737b5fa082651fbf3e1460322b5123eda00a1fbc22fdaa8ae4",
+          "bytes": 10276693
+        }
+      ]
+    }
+  ],
+  "editorialPreference": {
+    "candidateId": "v2-c03-a",
+    "kind": "development_priority_only",
+    "evidence": "artifacts/wildlife-v2/editorial-feedback.json"
+  },
+  "conceptDecisions": [
+    {
+      "conceptId": "C01",
+      "state": "rejected",
+      "reason": "Author missed the travelling hero; independent support review fails posture. Preserve both versions.",
+      "evidence": [
+        "artifacts/wildlife-v2/editorial-feedback.json",
+        "docs/wildlife/v2/reviews/c01-b-support-recheck.json"
+      ]
+    },
+    {
+      "conceptId": "C02",
+      "state": "rejected",
+      "reason": "Initial expert review fails planted support; prioritize the author-preferred C03 while preserving this alternative.",
+      "evidence": [
+        "docs/wildlife/v2/reviews/c02-a-model.json"
+      ]
+    }
+  ],
+  "outcome": "artifacts/wildlife-v2/outcome.json"
+}

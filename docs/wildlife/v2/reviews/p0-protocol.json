@@ -1,0 +1,80 @@
+{
+  "milestone": "P0",
+  "reviewer": {
+    "type": "model",
+    "id": "/root/review_v2_protocol",
+    "freshExecution": true
+  },
+  "date": "2026-12-03",
+  "scope": "Protocol only; no films graded and no human engagement/audio assessment.",
+  "verdict": "changes_required_before_capture",
+  "checks": {
+    "providedScript": "Passed independently",
+    "probes": "In-memory synthetic fixtures confirmed findings; production ledger unchanged"
+  },
+  "hashesAtReportWrite": {
+    "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+    "docs/wildlife/v2/PLAN.md": "308150da839b5ff444fda6f1c55fe724839453fb3e7e017e480c9a9a20dbc58d",
+    "docs/wildlife/v2/review.schema.json": "0ffc903a152fa7d9c96a94c50b7d39c79826d3f8991e32552073adcac60f2cd1",
+    "scripts/lib/wildlife-v2-policy.mjs": "2b7921c66b667e1ce149835ca0decf41facbb4977b1b2ce3b31e5ab13575745d",
+    "scripts/check-wildlife-v2.mjs": "39086ec00286944f3bceadc61abf29cd5d9d8a86a7be5d66c81d0d6b8a429f89",
+    "scripts/build-wildlife-v2.mjs": "25d3558b8940554f131c130d6c677abedb18e1a7980583514e0b6914c3600eed",
+    "artifacts/wildlife-v2/baseline.json": "7d911d46de094f1f8ce12b72e627339d3c5fe921c2fa2bd44296c6a97228352f",
+    "artifacts/wildlife-v2/ledger.json": "1fe01e2f78d01add66c601ab1bbb3f4c5678fd0b75b2479792b5d06bb73e2df7"
+  },
+  "findings": [
+    {
+      "id": "P0-01",
+      "severity": "high",
+      "title": "Zero-valued facets can receive all-4 acceptance",
+      "location": "reviewErrors / acceptance",
+      "observed": "Same-candidate full synthetic artifact set: all parent grades4, visual/auditory facets state=scored,value=0. Every review validates and acceptance returns true.",
+      "fix": "Validate facet ordinals/evidence and parent <= minimum applicable facet. All-4 acceptance must require all required facets4."
+    },
+    {
+      "id": "P0-02",
+      "severity": "high",
+      "title": "Unrelated blocker bypasses method escalation",
+      "location": "authorizeRender",
+      "observed": "After two readability/path-a failures, a C01/path-a revision with blockerId=snow is authorized.",
+      "fix": "Bind revision target to current unresolved blocker(s); unrelated improvements cannot authorize another exhausted method."
+    },
+    {
+      "id": "P0-03",
+      "severity": "high",
+      "title": "Acceptance is not bound to completed registered artifacts",
+      "location": "candidateGates / acceptance / authorizeRender",
+      "observed": "Passing synthetic reviews produce acceptance=true with ledger={reviews}, no captures or completed candidate registrations. Selected preview gate checks likewise lack completed capture/source binding.",
+      "fix": "Require completed candidate registration and exact review source/media hash equality; verify bytes/frozen source at CLI or capture boundary."
+    },
+    {
+      "id": "P0-04",
+      "severity": "medium",
+      "title": "Failure counters count reports instead of distinct attempts",
+      "location": "blockers",
+      "observed": "Two reports for candidateId=one-attempt produce failures2. A resolved readability finding under path-b does not clear old path-a state.",
+      "fix": "Deduplicate completed candidate/attempt IDs and clear evidence-resolved blocker state across methods."
+    },
+    {
+      "id": "P0-05",
+      "severity": "medium",
+      "title": "Preview completion can prematurely force evidence waiting",
+      "location": "nextAction",
+      "observed": "Three completed concept captures return awaiting_evidence without examining failed actionable gates or remaining revisions.",
+      "fix": "Continue allowed blocker-directed experiments for assessable failures; distinguish those from unavailable human/audio evidence."
+    },
+    {
+      "id": "P0-06",
+      "severity": "medium",
+      "title": "Malformed error magnitudes pass tool gates",
+      "location": "measurementGate",
+      "observed": "coupling with maxStanceSlipMeters=-20 and maxSolePenetrationMeters=-20 returns true. Infinity root travel passes locomotion threshold.",
+      "fix": "Require finite nonnegative magnitudes; distinguish signed clearance from nonnegative penetration/slide."
+    }
+  ],
+  "limits": [
+    "Source may change after initial probes; root has been notified and fixes need focused revalidation.",
+    "Hashes are at report write, not a frozen production candidate.",
+    "No film quality or human listening claims."
+  ]
+}

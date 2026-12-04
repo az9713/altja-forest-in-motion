@@ -1,0 +1,30 @@
+{
+  "cameraMaximumError": 7.105427357601002e-15,
+  "actors": {
+    "roe-doe": {
+      "rootTravelMeters": 3.0594117081556718,
+      "maxStanceSlipMeters": 0.40140309153304016,
+      "maxSolePenetrationMeters": 0.012680043775092131,
+      "maxTargetError": 0.21469599502515327,
+      "phases": [
+        "notice",
+        "approach",
+        "inspect"
+      ],
+      "hasWalkClip": true,
+      "completeAction": true
+    },
+    "red-fox": {
+      "rootTravelMeters": 0,
+      "maxStanceSlipMeters": 0.0011385485487862901,
+      "maxSolePenetrationMeters": 0,
+      "maxTargetError": 0.000009993018554473056,
+      "phases": [
+        "rest"
+      ],
+      "hasWalkClip": false,
+      "completeAction": false
+    }
+  },
+  "limits": "Sampled joints/sole bands and distance-driven clip traces, not force, anatomy, full-collision, perceptual or ecological certification."
+}

@@ -1,0 +1,101 @@
+{
+  "candidateId": "v2-c03-a",
+  "conceptId": "C03",
+  "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+  "at": "2026-12-04T04:38:32.027Z",
+  "reviewer": {
+    "id": "root-rest-clearance-audit",
+    "type": "tool"
+  },
+  "scope": "Recheck original C03-a captured trace for raised soles during stationary walkWeight-zero periods; no current motion source replay.",
+  "viewingConditions": "1280x720,24fps,8seconds,silent; numerical analysis only",
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "unassessed"
+        },
+        "continuity": {
+          "state": "unassessed"
+        },
+        "engagement": {
+          "state": "unassessed"
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed"
+        },
+        "locomotion": {
+          "state": "unassessed"
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "unassessed"
+        },
+        "coupling": {
+          "state": "fail",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c03-a/capture.json",
+            "{\"time\":3.7083333333333335,\"actor\":\"roe-doe\",\"foot\":\"front_hoof_L\"}"
+          ],
+          "measurements": {
+            "rootTravelMeters": 1.931320791582796,
+            "maxStanceSlipMeters": 0.044702263819812633,
+            "maxSolePenetrationMeters": 0.0011367331655914303,
+            "maxTargetError": 0.0685534310869935,
+            "phases": [
+              "notice",
+              "approach",
+              "inspect"
+            ],
+            "hasWalkClip": true,
+            "maxFootFrameJumpMeters": 0.1461963941408445,
+            "maxFootFrameJumpAt": {
+              "time": 4.75,
+              "foot": "hind_hoof_R"
+            },
+            "maximumSlipAt": {
+              "time": 4.583333333333333,
+              "foot": "hind_hoof_R",
+              "phase": "approach"
+            },
+            "completeAction": true,
+            "maxIntendedStanceClearanceMeters": 0.08231414885990929
+          }
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "findings": [
+    {
+      "blockerId": "coupling",
+      "methodId": "phase-locked-terrain-ik",
+      "failure": "Stationary sole clearance reaches 0.08231414885990929m at {\"time\":3.7083333333333335,\"actor\":\"roe-doe\",\"foot\":\"front_hoof_L\"}.",
+      "hypothesis": "A last walk footprint can remain outside the idle pose reachable set.",
+      "change": "Use shallow routes, bounded torso lean and settling steps into native idle footprints; check positive clearance.",
+      "prediction": "Reduce stationary sole clearance below the declared 0.015m guard.",
+      "test": "Capture revised C03 and inspect trace plus native frames.",
+      "result": "Prior candidate fails positive clearance guard.",
+      "nextAction": "Revise and review.",
+      "resolved": false
+    }
+  ],
+  "methodId": "phase-locked-terrain-ik"
+}

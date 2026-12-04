@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101a14" />
+    <title>Altja — Forest in motion</title>
+  </head>
+  <body>
+    <main id="scene" aria-label="Interactive 3D woodland stream"></main>
+    <div id="loading">
+      <div class="loading-word">Altja</div>
+      <span>Entering the forest</span>
+      <div class="load-track"><i></i></div>
+      <p id="load-status">Growing the woodland…</p>
+    </div>
+    <header class="chrome">
+      <div class="title">
+        <h1>Altja</h1>
+        <p>Forest in motion</p>
+      </div>
+      <nav aria-label="Scene controls">
+        <button
+          id="season-toggle"
+          aria-expanded="false"
+          aria-controls="season-panel"
+          aria-label="Seasons, currently Summer"
+        >
+          Seasons
+        </button>
+        <button id="replay-encounter" hidden>Replay encounter</button>
+        <button id="sound" aria-pressed="false">Sound off</button
+        ><button id="pause" aria-pressed="false">Pause</button
+        ><button
+          id="settings-toggle"
+          aria-expanded="false"
+          aria-controls="settings"
+        >
+          Atmosphere
+        </button>
+      </nav>
+    </header>
+    <section id="settings" hidden aria-label="Atmosphere settings">
+      <div class="panel-heading">
+        The woodland<button
+          id="close-settings"
+          aria-label="Close atmosphere settings"
+        >
+          ×
+        </button>
+      </div>
+      <label
+        >Stream flow<input
+          id="flow"
+          type="range"
+          min="0.2"
+          max="2"
+          step="0.05"
+          value="1" /></label
+      ><label
+        >Light shafts<input
+          id="light"
+          type="range"
+          min="0"
+          max="1.5"
+          step="0.05"
+          value="0.65" /></label
+      ><label
+        >Water bloom<input
+          id="bloom"
+          type="range"
+          min="0"
+          max="1.5"
+          step="0.05"
+          value="0.35" /></label
+      ><label
+        >Quality<select id="quality" aria-label="Quality">
+          <option value="high">High</option>
+          <option value="balanced">Balanced</option>
+        </select></label
+      ><button id="reset">Return to the river</button>
+    </section>
+    <section
+      id="season-panel"
+      class="season-panel chrome"
+      hidden
+      aria-label="Explore four seasons"
+    >
+      <div class="season-heading">
+        <span>Explore the year</span
+        ><output id="season-name" for="season">Summer</output>
+        <button id="close-seasons" aria-label="Close season controls">×</button>
+      </div>
+      <div class="season-buttons" role="group" aria-label="Choose a season">
+        <button data-season="3" aria-pressed="false">Spring</button>
+        <button data-season="12" aria-pressed="true">Summer</button>
+        <button data-season="22" aria-pressed="false">Autumn</button>
+        <button data-season="36" aria-pressed="false">Winter</button>
+      </div>
+      <input
+        id="season"
+        type="range"
+        min="0"
+        max="40"
+        step="0.1"
+        value="12"
+        aria-label="Season through the year"
+        aria-valuetext="Summer"
+      />
+    </section>
+    <footer class="chrome">
+      <span class="place">Inspired by the Altja River, Lahemaa</span
+      ><span class="instructions"
+        >Drag to orbit <b>·</b> Scroll to approach <b>·</b> WASD to
+        explore</span
+      ><button id="hide-ui">Hide controls <kbd>H</kbd></button>
+    </footer>
+    <button id="restore" hidden>Show controls <kbd>H</kbd></button>
+    <div id="error" hidden role="alert"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -117,8 +117,26 @@ export async function createWildlife(scene, renderer) {
   });
   const headRotation = new THREE.Quaternion(),
     axis = new THREE.Vector3(0, 1, 0);
+  const query = new URLSearchParams(location.search);
+  const encounter =
+    query.get("wildlife") === "v2"
+      ? (await import("./wildlife-v2-motion.js")).createEncounterMotion(
+          actors,
+          models,
+          query.get("concept") || "C03",
+        )
+      : null;
+  let encounterOrigin = 0;
   function update(seconds, season = 12) {
     winter.value = seasonWeights(season)[3];
+    if (encounter) {
+      encounter.update(
+        Math.max(0, seconds - encounterOrigin),
+        season,
+        winter.value,
+      );
+      return;
+    }
     for (const actor of actors) {
       actor.browseWeight = browsingWeight(seconds, winter.value, actor);
       actor.idle.setEffectiveWeight(1 - actor.browseWeight);
@@ -143,6 +161,9 @@ export async function createWildlife(scene, renderer) {
   function diagnostics() {
     return {
       thinnedInstances,
+      protocol: encounter ? "v2-prototype" : "v1",
+      concept: encounter?.concept || null,
+      method: encounter?.method || null,
       seasonWinter: winter.value,
       actors: actors.map((a) => ({
         name: a.name,
@@ -151,6 +172,7 @@ export async function createWildlife(scene, renderer) {
         yaw: a.object.rotation.y,
         anatomy: a.anatomy,
         browseWeight: a.browseWeight,
+        motion: a.motion || null,
         feet: a.stance.diagnostics(),
         triangles: a.mesh.geometry.index.count / 3,
       })),
@@ -158,7 +180,11 @@ export async function createWildlife(scene, renderer) {
   }
   function setCamera(camera) {
     for (const a of actors) {
-      const near = camera.position.distanceTo(a.object.position) < 9;
+      // Moving v2 poses exposed stretched shell triangles in matched A/B views.
+      // Keep the textured native skin and strand shader; disable the unstable
+      // optional shell geometry until its deformation is corrected.
+      const near =
+        !encounter && camera.position.distanceTo(a.object.position) < 9;
       for (const shell of a.fuzz) shell.visible = near;
     }
   }
@@ -172,5 +198,10 @@ export async function createWildlife(scene, renderer) {
     update,
     setCamera,
     diagnostics,
+    restartEncounter: encounter
+      ? (seconds) => {
+          encounterOrigin = seconds;
+        }
+      : null,
   };
 }

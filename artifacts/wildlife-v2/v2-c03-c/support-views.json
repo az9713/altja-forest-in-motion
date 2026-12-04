@@ -1,0 +1,2875 @@
+{
+  "sourceHash": "77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a",
+  "videoSha256": "eadb79d1bf14a0737b5fa082651fbf3e1460322b5123eda00a1fbc22fdaa8ae4",
+  "scope": "Supplementary off-path RGB views; original movie untouched; source checked before/after. Separate headlessChrome renderer. A/B shell-on is an explicit diagnostic visibility override, not the delivered v2 configuration.",
+  "views": [
+    {
+      "time": 1.5833333333333,
+      "position": [
+        -6.5,
+        2.1,
+        1
+      ],
+      "target": [
+        -8.9,
+        1.9,
+        -0.7
+      ],
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-support-0.jpg",
+      "sha256": "c7c510bdd1ab5c15e30b6886ea5e2defed8d62667481be97e6bcb70a70a140af",
+      "diagnostics": {
+        "thinnedInstances": 203,
+        "protocol": "v2-prototype",
+        "concept": "C03",
+        "method": "level-bank-settle-ik",
+        "seasonWinter": 0,
+        "actors": [
+          {
+            "name": "roe-doe",
+            "species": "deer",
+            "anchor": [
+              -9.013783384434095,
+              1.2945449825169226,
+              -1.162025229953425
+            ],
+            "yaw": 0.21208702135328003,
+            "anatomy": {
+              "removedTriangles": 1400,
+              "components": 3,
+              "sex": "adult doe adaptation"
+            },
+            "browseWeight": 0,
+            "motion": {
+              "x": -9.013783384434095,
+              "z": -1.162025229953425,
+              "distance": 0.8584161829482422,
+              "speed": 0.9517298684643763,
+              "yaw": 0.2186689458739412,
+              "gaitDistance": 0.8584161829482422,
+              "walkWeight": 1,
+              "browse": 0,
+              "phase": "approach",
+              "t": 1.5833333333333,
+              "species": "deer"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  -8.93161405135001,
+                  1.4214425973131402,
+                  -1.1331909198778514
+                ],
+                "target": [
+                  -8.93161464057723,
+                  1.421452139081266,
+                  -1.1331891614876006
+                ],
+                "targetError": 0.000009720311926986436,
+                "soleOffset": 0.0594590264042969,
+                "terrainNormal": [
+                  -0.045091836438931235,
+                  0.9953816716729496,
+                  -0.08474699985326559
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L",
+                  "shoulder_L"
+                ],
+                "soleSamples": 47,
+                "minSoleHeight": 0.009051614938180297,
+                "maxSoleHeight": 0.029603366062479042
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  -9.00019659085121,
+                  1.444253983419463,
+                  -0.7052632477002897
+                ],
+                "target": [
+                  -9.0001980165038,
+                  1.4442624000401594,
+                  -0.7052676470707
+                ],
+                "targetError": 0.000009603460275374646,
+                "soleOffset": 0.05921561965727351,
+                "terrainNormal": [
+                  -0.045091836438934184,
+                  0.9953816716730146,
+                  -0.08474699985249756
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R",
+                  "shoulder_R"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 0.014708137136312693,
+                "maxSoleHeight": 0.020380251487741807
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  -8.991045935622763,
+                  1.4607515059687803,
+                  -1.4114717408122732
+                ],
+                "target": [
+                  -8.991047172081164,
+                  1.4607599993607658,
+                  -1.4114739205091955
+                ],
+                "targetError": 0.000008855372124798536,
+                "soleOffset": 0.05796460419749527,
+                "terrainNormal": [
+                  -0.07548727394392193,
+                  0.9926498313184168,
+                  -0.09459378338999823
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 0.07168207372905178,
+                "maxSoleHeight": 0.09900463888197719
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  -9.17374964982705,
+                  1.3507653366749708,
+                  -1.4984073660004484
+                ],
+                "target": [
+                  -9.173750065940869,
+                  1.3507746713971804,
+                  -1.4984071106050727
+                ],
+                "targetError": 0.000009347481812748421,
+                "soleOffset": 0.05816267797256214,
+                "terrainNormal": [
+                  -0.07548727394469529,
+                  0.9926498313184419,
+                  -0.09459378338911897
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 44,
+                "minSoleHeight": -4.559711530571775e-7,
+                "maxSoleHeight": 0.005548998274046646
+              }
+            ],
+            "triangles": 11000
+          },
+          {
+            "name": "red-fox",
+            "species": "fox",
+            "anchor": [
+              8.1,
+              1.0433296668188297,
+              -1.4
+            ],
+            "yaw": 1.5112762208119637,
+            "anatomy": {
+              "sex": "unspecified adult",
+              "removedTriangles": 0
+            },
+            "browseWeight": 0,
+            "motion": {
+              "x": 8.1,
+              "z": -1.4,
+              "distance": 0,
+              "speed": 0,
+              "yaw": 1.5707963267948966,
+              "gaitDistance": 0,
+              "walkWeight": 0,
+              "browse": 0,
+              "phase": "notice",
+              "t": 1.5833333333333,
+              "species": "fox"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  8.17535419715248,
+                  1.090032535372955,
+                  -1.4497915122216665
+                ],
+                "target": [
+                  8.17540473532696,
+                  1.0901488854971,
+                  -1.4498016617277945
+                ],
+                "targetError": 0.00012725749857301374,
+                "soleOffset": 0.02218607074742729,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": -0.0005207468940224835,
+                "maxSoleHeight": 0.005949262875346584
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  8.30152535382581,
+                  1.0966624419795643,
+                  -1.3453796206649031
+                ],
+                "target": [
+                  8.301524671563014,
+                  1.0966715214825342,
+                  -1.345379994309237
+                ],
+                "targetError": 0.000009112763949051863,
+                "soleOffset": 0.0217537061786357,
+                "terrainNormal": [
+                  -0.02358633829652304,
+                  0.9976525067392668,
+                  -0.06428966046433207
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R"
+                ],
+                "soleSamples": 21,
+                "minSoleHeight": 0.0008188109382596398,
+                "maxSoleHeight": 0.006454293490001151
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  8.05366702063789,
+                  1.0776259189644413,
+                  -1.4545747061356433
+                ],
+                "target": [
+                  8.053670522889155,
+                  1.0776206506695318,
+                  -1.4545745575186453
+                ],
+                "targetError": 0.0000063279366448960376,
+                "soleOffset": 0.02225270218533071,
+                "terrainNormal": [
+                  -0.03460115839579995,
+                  0.9965445139996426,
+                  -0.07551020762046023
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": -0.00004217095249559044,
+                "maxSoleHeight": 0.006617295057948169
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  7.717757759219971,
+                  1.054728353650148,
+                  -1.3453456616079216
+                ],
+                "target": [
+                  7.717754118405921,
+                  1.0547202361200985,
+                  -1.3453451118993223
+                ],
+                "targetError": 0.000008913585170782008,
+                "soleOffset": 0.0219250254402239,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 30,
+                "minSoleHeight": -0.0007599380136673606,
+                "maxSoleHeight": 0.007745611701670541
+              }
+            ],
+            "triangles": 11000
+          }
+        ]
+      }
+    },
+    {
+      "time": 3.6,
+      "position": [
+        -6.5,
+        2.1,
+        1
+      ],
+      "target": [
+        -8.9,
+        1.9,
+        -0.7
+      ],
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-support-1.jpg",
+      "sha256": "a353a625a6d75e258cf29e9a402dc3960d71c7b47e0e74c699b8a6cecb4f9ce1",
+      "diagnostics": {
+        "thinnedInstances": 203,
+        "protocol": "v2-prototype",
+        "concept": "C03",
+        "method": "level-bank-settle-ik",
+        "seasonWinter": 0,
+        "actors": [
+          {
+            "name": "roe-doe",
+            "species": "deer",
+            "anchor": [
+              -8.8,
+              1.3964028139033264,
+              -0.19999999999999996
+            ],
+            "yaw": 0.21340922307061863,
+            "anatomy": {
+              "removedTriangles": 1400,
+              "components": 3,
+              "sex": "adult doe adaptation"
+            },
+            "browseWeight": 0.2592592592592597,
+            "motion": {
+              "x": -8.8,
+              "z": -0.19999999999999996,
+              "distance": 1.8439088914585773,
+              "speed": 0,
+              "yaw": 0.2186689458739412,
+              "gaitDistance": 1.8439088914585773,
+              "walkWeight": 0,
+              "browse": 0.2592592592592597,
+              "phase": "inspect",
+              "t": 3.6,
+              "species": "deer"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  -8.667317695457605,
+                  1.4883750574905354,
+                  0.04443898701351859
+                ],
+                "target": [
+                  -8.667318748502833,
+                  1.4883845862358402,
+                  0.04443714755218944
+                ],
+                "targetError": 0.000009761634561750351,
+                "soleOffset": 0.0594590264042969,
+                "terrainNormal": [
+                  -0.045091836438931235,
+                  0.9953816716729496,
+                  -0.08474699985326559
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L",
+                  "shoulder_L"
+                ],
+                "soleSamples": 47,
+                "minSoleHeight": -0.0000651725418712168,
+                "maxSoleHeight": 0.027801911929918877
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  -8.823368066141413,
+                  1.52439594799103,
+                  0.07911686379376384
+                ],
+                "target": [
+                  -8.823368645166333,
+                  1.524404873858958,
+                  0.07911490236629842
+                ],
+                "targetError": 0.000009157160358251277,
+                "soleOffset": 0.05921561965727351,
+                "terrainNormal": [
+                  -0.045091836438934184,
+                  0.9953816716730146,
+                  -0.08474699985249756
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R",
+                  "shoulder_R"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": -7.189177355648724e-7,
+                "maxSoleHeight": 0.015772691657134352
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  -8.799661528964215,
+                  1.457277361131101,
+                  -0.5627694701660475
+                ],
+                "target": [
+                  -8.799661946385894,
+                  1.457284929095233,
+                  -0.5627694942519255
+                ],
+                "targetError": 0.000007579505398889943,
+                "soleOffset": 0.05796460419749527,
+                "terrainNormal": [
+                  -0.07548727394392193,
+                  0.9926498313184168,
+                  -0.09459378338999823
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 0.000002368310493272574,
+                "maxSoleHeight": 0.005247871333895038
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  -8.955705333625954,
+                  1.4501182492306732,
+                  -0.5280930615120579
+                ],
+                "target": [
+                  -8.955705618965546,
+                  1.450126338424201,
+                  -0.5280931225675589
+                ],
+                "targetError": 0.000008094454792340412,
+                "soleOffset": 0.05816267797256214,
+                "terrainNormal": [
+                  -0.07548727394469529,
+                  0.9926498313184419,
+                  -0.09459378338911897
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 44,
+                "minSoleHeight": 0.0000024154606517168276,
+                "maxSoleHeight": 0.005573832105437493
+              }
+            ],
+            "triangles": 11000
+          },
+          {
+            "name": "red-fox",
+            "species": "fox",
+            "anchor": [
+              8.113119533527696,
+              1.0444445165295078,
+              -1.4
+            ],
+            "yaw": 1.5122839583409187,
+            "anatomy": {
+              "sex": "unspecified adult",
+              "removedTriangles": 0
+            },
+            "browseWeight": 0,
+            "motion": {
+              "x": 8.113119533527696,
+              "z": -1.4,
+              "distance": 0.013119533527696818,
+              "speed": 0.12791545189504386,
+              "yaw": 1.5707963267948966,
+              "gaitDistance": 0.013119533527696818,
+              "walkWeight": 0.30307831844547883,
+              "browse": 0,
+              "phase": "approach",
+              "t": 3.6,
+              "species": "fox"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  8.207428260955181,
+                  1.1085357681335097,
+                  -1.4502166144378608
+                ],
+                "target": [
+                  8.207431735214836,
+                  1.1085448824278599,
+                  -1.4502174259979577
+                ],
+                "targetError": 0.000009787720441586045,
+                "soleOffset": 0.02218607074742729,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.012111254620837286,
+                "maxSoleHeight": 0.023279208007415342
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  8.301524826362296,
+                  1.0966622151309315,
+                  -1.3453796503551856
+                ],
+                "target": [
+                  8.301524671563014,
+                  1.0966715214825342,
+                  -1.345379994309237
+                ],
+                "targetError": 0.00000931399202061713,
+                "soleOffset": 0.0217537061786357,
+                "terrainNormal": [
+                  -0.02358633829652304,
+                  0.9976525067392668,
+                  -0.06428966046433207
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R"
+                ],
+                "soleSamples": 21,
+                "minSoleHeight": 0.0005252580320356248,
+                "maxSoleHeight": 0.006152510181861359
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  8.063062778923317,
+                  1.079095154563447,
+                  -1.4545874981015334
+                ],
+                "target": [
+                  8.06305777761617,
+                  1.0791027082328017,
+                  -1.4545876311697192
+                ],
+                "targetError": 0.00000906028151054184,
+                "soleOffset": 0.02225270218533071,
+                "terrainNormal": [
+                  -0.03460115839579995,
+                  0.9965445139996426,
+                  -0.07551020762046023
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.00026770814649013097,
+                "maxSoleHeight": 0.006774594496335773
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  7.7177581113354385,
+                  1.0565806445149002,
+                  -1.3453455796719715
+                ],
+                "target": [
+                  7.717754118405921,
+                  1.0565726872877699,
+                  -1.3453451118993223
+                ],
+                "targetError": 0.000008915142230393306,
+                "soleOffset": 0.0219250254402239,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 30,
+                "minSoleHeight": -0.000006485517906273941,
+                "maxSoleHeight": 0.00986375619639257
+              }
+            ],
+            "triangles": 11000
+          }
+        ]
+      }
+    },
+    {
+      "time": 4.3,
+      "position": [
+        -6.5,
+        2.1,
+        1
+      ],
+      "target": [
+        -8.9,
+        1.9,
+        -0.7
+      ],
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-support-2.jpg",
+      "sha256": "e1630185b1ab4f612b3835cb4dfb975bfd42ef36144d5a9d0abf3aaa2bc68865",
+      "diagnostics": {
+        "thinnedInstances": 203,
+        "protocol": "v2-prototype",
+        "concept": "C03",
+        "method": "level-bank-settle-ik",
+        "seasonWinter": 0,
+        "actors": [
+          {
+            "name": "roe-doe",
+            "species": "deer",
+            "anchor": [
+              -8.8,
+              1.3964028139033264,
+              -0.19999999999999996
+            ],
+            "yaw": 0.21340922307061863,
+            "anatomy": {
+              "removedTriangles": 1400,
+              "components": 3,
+              "sex": "adult doe adaptation"
+            },
+            "browseWeight": 1,
+            "motion": {
+              "x": -8.8,
+              "z": -0.19999999999999996,
+              "distance": 1.8439088914585773,
+              "speed": 0,
+              "yaw": 0.2186689458739412,
+              "gaitDistance": 1.8439088914585773,
+              "walkWeight": 0,
+              "browse": 1,
+              "phase": "inspect",
+              "t": 4.3,
+              "species": "deer"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  -8.667317602447696,
+                  1.5204581261178336,
+                  0.04443922994468724
+                ],
+                "target": [
+                  -8.667318748502833,
+                  1.5204668304622744,
+                  0.04443714755218944
+                ],
+                "targetError": 0.000009023048987769924,
+                "soleOffset": 0.0594590264042969,
+                "terrainNormal": [
+                  -0.045091836438931235,
+                  0.9953816716729496,
+                  -0.08474699985326559
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L",
+                  "shoulder_L"
+                ],
+                "soleSamples": 47,
+                "minSoleHeight": 2.498062650069244e-7,
+                "maxSoleHeight": 0.005309335026615791
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  -8.823368088000603,
+                  1.516534087558352,
+                  0.07911711572153887
+                ],
+                "target": [
+                  -8.823368645166333,
+                  1.5165427692074924,
+                  0.07911490236629842
+                ],
+                "targetError": 0.000008976659003766067,
+                "soleOffset": 0.05921561965727351,
+                "terrainNormal": [
+                  -0.045091836438934184,
+                  0.9953816716730146,
+                  -0.08474699985249756
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R",
+                  "shoulder_R"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 3.120953413482397e-7,
+                "maxSoleHeight": 0.006012759205475504
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  -8.799661445636094,
+                  1.457273476142757,
+                  -0.5627693859500198
+                ],
+                "target": [
+                  -8.799661946385894,
+                  1.4572822902419909,
+                  -0.5627694942519255
+                ],
+                "targetError": 0.000008828976439496493,
+                "soleOffset": 0.05796460419749527,
+                "terrainNormal": [
+                  -0.07548727394392193,
+                  0.9926498313184168,
+                  -0.09459378338999823
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 0.00000178613796220084,
+                "maxSoleHeight": 0.005241155956009047
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  -8.95570529729629,
+                  1.4501282136412155,
+                  -0.5280929689974059
+                ],
+                "target": [
+                  -8.955705618965546,
+                  1.4501372734215618,
+                  -0.5280931225675589
+                ],
+                "targetError": 0.000009066789664813622,
+                "soleOffset": 0.05816267797256214,
+                "terrainNormal": [
+                  -0.07548727394469529,
+                  0.9926498313184419,
+                  -0.09459378338911897
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 44,
+                "minSoleHeight": 0.0000018076270864586519,
+                "maxSoleHeight": 0.005569966321201214
+              }
+            ],
+            "triangles": 11000
+          },
+          {
+            "name": "red-fox",
+            "species": "fox",
+            "anchor": [
+              8.319178206997083,
+              1.0527511274629808,
+              -1.4
+            ],
+            "yaw": 1.528070183900547,
+            "anatomy": {
+              "sex": "unspecified adult",
+              "removedTriangles": 0
+            },
+            "browseWeight": 0,
+            "motion": {
+              "x": 8.319178206997083,
+              "z": -1.4,
+              "distance": 0.21917820699708454,
+              "speed": 0.42064504373177847,
+              "yaw": 1.5707963267948966,
+              "gaitDistance": 0.21917820699708454,
+              "walkWeight": 1,
+              "browse": 0,
+              "phase": "approach",
+              "t": 4.3,
+              "species": "fox"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  8.644644881747338,
+                  1.1005098159820692,
+                  -1.455387352896852
+                ],
+                "target": [
+                  8.642308568872393,
+                  1.1055431002933904,
+                  -1.4558628579768975
+                ],
+                "targetError": 0.0055694177334238495,
+                "soleOffset": 0.02218607074742729,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.0005121788879656197,
+                "maxSoleHeight": 0.0064217026346107264
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  8.319219760338777,
+                  1.1113654125574723,
+                  -1.3470112753098544
+                ],
+                "target": [
+                  8.301524671563014,
+                  1.0874565724696994,
+                  -1.345379994309237
+                ],
+                "targetError": 0.029789425620978704,
+                "soleOffset": 0.0217537061786357,
+                "terrainNormal": [
+                  -0.02358633829652304,
+                  0.9976525067392668,
+                  -0.06428966046433207
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R"
+                ],
+                "soleSamples": 21,
+                "minSoleHeight": 0.00606944384531749,
+                "maxSoleHeight": 0.01973155352596323
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  8.066821123671525,
+                  1.0808088683050177,
+                  -1.454592607355738
+                ],
+                "target": [
+                  8.066821628802721,
+                  1.0808178095481067,
+                  -1.4545928730938535
+                ],
+                "targetError": 0.000008959442072357538,
+                "soleOffset": 0.02225270218533071,
+                "terrainNormal": [
+                  -0.03460115839579995,
+                  0.9965445139996426,
+                  -0.07551020762046023
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": -0.0003009245333485122,
+                "maxSoleHeight": 0.006671751960096506
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  8.087501041784435,
+                  1.1450847257667642,
+                  -1.3462910241074764
+                ],
+                "target": [
+                  8.087501005801712,
+                  1.1450933397546872,
+                  -1.3462917914297545
+                ],
+                "targetError": 0.000008648171261701744,
+                "soleOffset": 0.0219250254402239,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 30,
+                "minSoleHeight": 0.04444389075806998,
+                "maxSoleHeight": 0.07501427531976668
+              }
+            ],
+            "triangles": 11000
+          }
+        ]
+      }
+    },
+    {
+      "time": 4.3,
+      "position": [
+        -10,
+        2,
+        1
+      ],
+      "target": [
+        -8.8,
+        1.8,
+        -0.2
+      ],
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-support-3.jpg",
+      "sha256": "f4cb88e51d9e79ea08842f38e36a8a6d6e0517b3627c8aaf20e18ab97dd394e9",
+      "diagnostics": {
+        "thinnedInstances": 203,
+        "protocol": "v2-prototype",
+        "concept": "C03",
+        "method": "level-bank-settle-ik",
+        "seasonWinter": 0,
+        "actors": [
+          {
+            "name": "roe-doe",
+            "species": "deer",
+            "anchor": [
+              -8.8,
+              1.3964028139033264,
+              -0.19999999999999996
+            ],
+            "yaw": 0.21340922307061863,
+            "anatomy": {
+              "removedTriangles": 1400,
+              "components": 3,
+              "sex": "adult doe adaptation"
+            },
+            "browseWeight": 1,
+            "motion": {
+              "x": -8.8,
+              "z": -0.19999999999999996,
+              "distance": 1.8439088914585773,
+              "speed": 0,
+              "yaw": 0.2186689458739412,
+              "gaitDistance": 1.8439088914585773,
+              "walkWeight": 0,
+              "browse": 1,
+              "phase": "inspect",
+              "t": 4.3,
+              "species": "deer"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  -8.667317602447696,
+                  1.5204581261178336,
+                  0.04443922994468724
+                ],
+                "target": [
+                  -8.667318748502833,
+                  1.5204668304622744,
+                  0.04443714755218944
+                ],
+                "targetError": 0.000009023048987769924,
+                "soleOffset": 0.0594590264042969,
+                "terrainNormal": [
+                  -0.045091836438931235,
+                  0.9953816716729496,
+                  -0.08474699985326559
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L",
+                  "shoulder_L"
+                ],
+                "soleSamples": 47,
+                "minSoleHeight": 2.498062650069244e-7,
+                "maxSoleHeight": 0.005309335026615791
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  -8.823368088000603,
+                  1.516534087558352,
+                  0.07911711572153887
+                ],
+                "target": [
+                  -8.823368645166333,
+                  1.5165427692074924,
+                  0.07911490236629842
+                ],
+                "targetError": 0.000008976659003766067,
+                "soleOffset": 0.05921561965727351,
+                "terrainNormal": [
+                  -0.045091836438934184,
+                  0.9953816716730146,
+                  -0.08474699985249756
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R",
+                  "shoulder_R"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 3.120953413482397e-7,
+                "maxSoleHeight": 0.006012759205475504
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  -8.799661445636094,
+                  1.457273476142757,
+                  -0.5627693859500198
+                ],
+                "target": [
+                  -8.799661946385894,
+                  1.4572822902419909,
+                  -0.5627694942519255
+                ],
+                "targetError": 0.000008828976439496493,
+                "soleOffset": 0.05796460419749527,
+                "terrainNormal": [
+                  -0.07548727394392193,
+                  0.9926498313184168,
+                  -0.09459378338999823
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 0.00000178613796220084,
+                "maxSoleHeight": 0.005241155956009047
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  -8.95570529729629,
+                  1.4501282136412155,
+                  -0.5280929689974059
+                ],
+                "target": [
+                  -8.955705618965546,
+                  1.4501372734215618,
+                  -0.5280931225675589
+                ],
+                "targetError": 0.000009066789664813622,
+                "soleOffset": 0.05816267797256214,
+                "terrainNormal": [
+                  -0.07548727394469529,
+                  0.9926498313184419,
+                  -0.09459378338911897
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 44,
+                "minSoleHeight": 0.0000018076270864586519,
+                "maxSoleHeight": 0.005569966321201214
+              }
+            ],
+            "triangles": 11000
+          },
+          {
+            "name": "red-fox",
+            "species": "fox",
+            "anchor": [
+              8.319178206997083,
+              1.0527511274629808,
+              -1.4
+            ],
+            "yaw": 1.528070183900547,
+            "anatomy": {
+              "sex": "unspecified adult",
+              "removedTriangles": 0
+            },
+            "browseWeight": 0,
+            "motion": {
+              "x": 8.319178206997083,
+              "z": -1.4,
+              "distance": 0.21917820699708454,
+              "speed": 0.42064504373177847,
+              "yaw": 1.5707963267948966,
+              "gaitDistance": 0.21917820699708454,
+              "walkWeight": 1,
+              "browse": 0,
+              "phase": "approach",
+              "t": 4.3,
+              "species": "fox"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  8.644644881747338,
+                  1.1005098159820692,
+                  -1.455387352896852
+                ],
+                "target": [
+                  8.642308568872393,
+                  1.1055431002933904,
+                  -1.4558628579768975
+                ],
+                "targetError": 0.0055694177334238495,
+                "soleOffset": 0.02218607074742729,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.0005121788879656197,
+                "maxSoleHeight": 0.0064217026346107264
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  8.319219760338777,
+                  1.1113654125574723,
+                  -1.3470112753098544
+                ],
+                "target": [
+                  8.301524671563014,
+                  1.0874565724696994,
+                  -1.345379994309237
+                ],
+                "targetError": 0.029789425620978704,
+                "soleOffset": 0.0217537061786357,
+                "terrainNormal": [
+                  -0.02358633829652304,
+                  0.9976525067392668,
+                  -0.06428966046433207
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R"
+                ],
+                "soleSamples": 21,
+                "minSoleHeight": 0.00606944384531749,
+                "maxSoleHeight": 0.01973155352596323
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  8.066821123671525,
+                  1.0808088683050177,
+                  -1.454592607355738
+                ],
+                "target": [
+                  8.066821628802721,
+                  1.0808178095481067,
+                  -1.4545928730938535
+                ],
+                "targetError": 0.000008959442072357538,
+                "soleOffset": 0.02225270218533071,
+                "terrainNormal": [
+                  -0.03460115839579995,
+                  0.9965445139996426,
+                  -0.07551020762046023
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": -0.0003009245333485122,
+                "maxSoleHeight": 0.006671751960096506
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  8.087501041784435,
+                  1.1450847257667642,
+                  -1.3462910241074764
+                ],
+                "target": [
+                  8.087501005801712,
+                  1.1450933397546872,
+                  -1.3462917914297545
+                ],
+                "targetError": 0.000008648171261701744,
+                "soleOffset": 0.0219250254402239,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 30,
+                "minSoleHeight": 0.04444389075806998,
+                "maxSoleHeight": 0.07501427531976668
+              }
+            ],
+            "triangles": 11000
+          }
+        ]
+      }
+    },
+    {
+      "time": 4.8,
+      "position": [
+        7.1,
+        1.7,
+        0.4
+      ],
+      "target": [
+        9,
+        1.4,
+        -1.4
+      ],
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-support-4.jpg",
+      "sha256": "5fb065b9cdbf8ba3cd442e922130070f604b936c95e6ac060eafd0ad805fc40a",
+      "diagnostics": {
+        "thinnedInstances": 203,
+        "protocol": "v2-prototype",
+        "concept": "C03",
+        "method": "level-bank-settle-ik",
+        "seasonWinter": 0,
+        "actors": [
+          {
+            "name": "roe-doe",
+            "species": "deer",
+            "anchor": [
+              -8.8,
+              1.3964028139033264,
+              -0.19999999999999996
+            ],
+            "yaw": 0.21340922307061863,
+            "anatomy": {
+              "removedTriangles": 1400,
+              "components": 3,
+              "sex": "adult doe adaptation"
+            },
+            "browseWeight": 1,
+            "motion": {
+              "x": -8.8,
+              "z": -0.19999999999999996,
+              "distance": 1.8439088914585773,
+              "speed": 0,
+              "yaw": 0.2186689458739412,
+              "gaitDistance": 1.8439088914585773,
+              "walkWeight": 0,
+              "browse": 1,
+              "phase": "inspect",
+              "t": 4.8,
+              "species": "deer"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  -8.667317676042998,
+                  1.5204526572162007,
+                  0.04443909667885757
+                ],
+                "target": [
+                  -8.667318748502833,
+                  1.5204607891866162,
+                  0.04443714755218944
+                ],
+                "targetError": 0.00000843078926933509,
+                "soleOffset": 0.0594590264042969,
+                "terrainNormal": [
+                  -0.045091836438931235,
+                  0.9953816716729496,
+                  -0.08474699985326559
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L",
+                  "shoulder_L"
+                ],
+                "soleSamples": 47,
+                "minSoleHeight": 2.480455729703124e-7,
+                "maxSoleHeight": 0.005321359576331286
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  -8.823368124151843,
+                  1.5165217835983364,
+                  0.07911697584232341
+                ],
+                "target": [
+                  -8.823368645166333,
+                  1.516529900958146,
+                  0.07911490236629842
+                ],
+                "targetError": 0.000008394181866307243,
+                "soleOffset": 0.05921561965727351,
+                "terrainNormal": [
+                  -0.045091836438934184,
+                  0.9953816716730146,
+                  -0.08474699985249756
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R",
+                  "shoulder_R"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 3.087191402517675e-7,
+                "maxSoleHeight": 0.006031629369976033
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  -8.799661480118088,
+                  1.4573062479134693,
+                  -0.5627693953566649
+                ],
+                "target": [
+                  -8.799661946385894,
+                  1.4573144562130274,
+                  -0.5627694942519255
+                ],
+                "targetError": 0.000008222126706319658,
+                "soleOffset": 0.05796460419749527,
+                "terrainNormal": [
+                  -0.07548727394392193,
+                  0.9926498313184168,
+                  -0.09459378338999823
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 0.0000017280252366802529,
+                "maxSoleHeight": 0.005264696684355696
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  -8.955705320176266,
+                  1.4501652258678408,
+                  -0.5280929815207513
+                ],
+                "target": [
+                  -8.955705618965546,
+                  1.450173658095343,
+                  -0.5280931225675589
+                ],
+                "targetError": 0.00000843869835253389,
+                "soleOffset": 0.05816267797256214,
+                "terrainNormal": [
+                  -0.07548727394469529,
+                  0.9926498313184419,
+                  -0.09459378338911897
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 44,
+                "minSoleHeight": 0.00000175533390267546,
+                "maxSoleHeight": 0.005546122066533377
+              }
+            ],
+            "triangles": 11000
+          },
+          {
+            "name": "red-fox",
+            "species": "fox",
+            "anchor": [
+              8.549999999999999,
+              1.0582081787500837,
+              -1.4
+            ],
+            "yaw": 1.5426706777802217,
+            "anatomy": {
+              "sex": "unspecified adult",
+              "removedTriangles": 0
+            },
+            "browseWeight": 0,
+            "motion": {
+              "x": 8.549999999999999,
+              "z": -1.4,
+              "distance": 0.45000000000000007,
+              "speed": 0.4821428571428572,
+              "yaw": 1.5707963267948966,
+              "gaitDistance": 0.45000000000000007,
+              "walkWeight": 1,
+              "browse": 0,
+              "phase": "approach",
+              "t": 4.8,
+              "species": "fox"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  8.654372845483923,
+                  1.1002029197737548,
+                  -1.4560192554436664
+                ],
+                "target": [
+                  8.6543758061457,
+                  1.1002116254590668,
+                  -1.4560195109920218
+                ],
+                "targetError": 0.000009198901014032865,
+                "soleOffset": 0.02218607074742729,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.0003595939910634449,
+                "maxSoleHeight": 0.006411242693238339
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  8.824973233805856,
+                  1.1387601639893243,
+                  -1.345575888444326
+                ],
+                "target": [
+                  8.811207377976329,
+                  1.155762479135012,
+                  -1.3473308425122728
+                ],
+                "targetError": 0.02194669384698345,
+                "soleOffset": 0.0217537061786357,
+                "terrainNormal": [
+                  -0.02358633829652304,
+                  0.9976525067392668,
+                  -0.06428966046433207
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R"
+                ],
+                "soleSamples": 21,
+                "minSoleHeight": 0.022305761599568763,
+                "maxSoleHeight": 0.03442561314129189
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  8.183821773318972,
+                  1.1273169063601756,
+                  -1.4546768186995613
+                ],
+                "target": [
+                  8.183826037826938,
+                  1.1273248728954197,
+                  -1.4546771713793585
+                ],
+                "targetError": 0.000009043013603350208,
+                "soleOffset": 0.02225270218533071,
+                "terrainNormal": [
+                  -0.03460115839579995,
+                  0.9965445139996426,
+                  -0.07551020762046023
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.024822369219664298,
+                "maxSoleHeight": 0.049268052516897365
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  8.386196034612762,
+                  1.098756722739139,
+                  -1.3470558662348995
+                ],
+                "target": [
+                  8.386194040714855,
+                  1.0987652631090008,
+                  -1.3470565485965467
+                ],
+                "targetError": 0.000008796542710493887,
+                "soleOffset": 0.0219250254402239,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 30,
+                "minSoleHeight": -0.00026796744900514646,
+                "maxSoleHeight": 0.006248187410969441
+              }
+            ],
+            "triangles": 11000
+          }
+        ]
+      }
+    },
+    {
+      "time": 5.9166666666667,
+      "position": [
+        7.1,
+        1.7,
+        0.4
+      ],
+      "target": [
+        9,
+        1.4,
+        -1.4
+      ],
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-support-5.jpg",
+      "sha256": "af7b53d68cdf82ff117c120088be9e56b0c1e55454c13aa5ef545498bba09354",
+      "diagnostics": {
+        "thinnedInstances": 203,
+        "protocol": "v2-prototype",
+        "concept": "C03",
+        "method": "level-bank-settle-ik",
+        "seasonWinter": 0,
+        "actors": [
+          {
+            "name": "roe-doe",
+            "species": "deer",
+            "anchor": [
+              -8.8,
+              1.3964028139033264,
+              -0.19999999999999996
+            ],
+            "yaw": 0.21340922307061863,
+            "anatomy": {
+              "removedTriangles": 1400,
+              "components": 3,
+              "sex": "adult doe adaptation"
+            },
+            "browseWeight": 1,
+            "motion": {
+              "x": -8.8,
+              "z": -0.19999999999999996,
+              "distance": 1.8439088914585773,
+              "speed": 0,
+              "yaw": 0.2186689458739412,
+              "gaitDistance": 1.8439088914585773,
+              "walkWeight": 0,
+              "browse": 1,
+              "phase": "inspect",
+              "t": 5.9166666666667,
+              "species": "deer"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  -8.667317603489213,
+                  1.5204648510222392,
+                  0.04443922804462126
+                ],
+                "target": [
+                  -8.667318748502833,
+                  1.5204735493323833,
+                  0.04443714755218944
+                ],
+                "targetError": 0.000009016657047525069,
+                "soleOffset": 0.0594590264042969,
+                "terrainNormal": [
+                  -0.045091836438931235,
+                  0.9953816716729496,
+                  -0.08474699985326559
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L",
+                  "shoulder_L"
+                ],
+                "soleSamples": 47,
+                "minSoleHeight": 2.5036994633076404e-7,
+                "maxSoleHeight": 0.005294395872985191
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  -8.823368088323358,
+                  1.5165466617887566,
+                  0.07911711389481302
+                ],
+                "target": [
+                  -8.823368645166333,
+                  1.516555338340285,
+                  0.07911490236629842
+                ],
+                "targetError": 0.000008971258489997049,
+                "soleOffset": 0.05921561965727351,
+                "terrainNormal": [
+                  -0.045091836438934184,
+                  0.9953816716730146,
+                  -0.08474699985249756
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R",
+                  "shoulder_R"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 3.1396339172928833e-7,
+                "maxSoleHeight": 0.005992201725394386
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  -8.799661441020646,
+                  1.4572798547250478,
+                  -0.5627693846785018
+                ],
+                "target": [
+                  -8.799661946385894,
+                  1.4572887497481382,
+                  -0.5627694942519255
+                ],
+                "targetError": 0.000008910041310041033,
+                "soleOffset": 0.05796460419749527,
+                "terrainNormal": [
+                  -0.07548727394392193,
+                  0.9926498313184168,
+                  -0.09459378338999823
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 0.0000017998699988197586,
+                "maxSoleHeight": 0.005245886791068521
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  -8.955705294246469,
+                  1.4501348294807817,
+                  -0.5280929673139336
+                ],
+                "target": [
+                  -8.955705618965546,
+                  1.4501439724922893,
+                  -0.5280931225675589
+                ],
+                "targetError": 0.00000915009320150669,
+                "soleOffset": 0.05816267797256214,
+                "terrainNormal": [
+                  -0.07548727394469529,
+                  0.9926498313184419,
+                  -0.09459378338911897
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 44,
+                "minSoleHeight": 0.0000018215674537636062,
+                "maxSoleHeight": 0.005565940508620804
+              }
+            ],
+            "triangles": 11000
+          },
+          {
+            "name": "red-fox",
+            "species": "fox",
+            "anchor": [
+              8.974218370383873,
+              1.071560069987292,
+              -1.4
+            ],
+            "yaw": 1.525141363285575,
+            "anatomy": {
+              "sex": "unspecified adult",
+              "removedTriangles": 0
+            },
+            "browseWeight": 0,
+            "motion": {
+              "x": 8.974218370383873,
+              "z": -1.4,
+              "distance": 0.8742183703838738,
+              "speed": 0.17540543002913644,
+              "yaw": 1.5707963267948966,
+              "gaitDistance": 0.8742183703838738,
+              "walkWeight": 0.501737554159065,
+              "browse": 0,
+              "phase": "approach",
+              "t": 5.9166666666667,
+              "species": "fox"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  9.275929476176684,
+                  1.1312996479901778,
+                  -1.4564540834462496
+                ],
+                "target": [
+                  9.275914827218703,
+                  1.131332949635593,
+                  -1.4564569007387111
+                ],
+                "targetError": 0.00003649011775951058,
+                "soleOffset": 0.02218607074742729,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.004902832735693252,
+                "maxSoleHeight": 0.011033236407629099
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  8.987759105988768,
+                  1.1290493518891915,
+                  -1.349131509115337
+                ],
+                "target": [
+                  8.969806865868462,
+                  1.1035272121106074,
+                  -1.34793789376605
+                ],
+                "targetError": 0.031226387268091002,
+                "soleOffset": 0.0217537061786357,
+                "terrainNormal": [
+                  -0.02358633829652304,
+                  0.9976525067392668,
+                  -0.06428966046433207
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R"
+                ],
+                "soleSamples": 21,
+                "minSoleHeight": 0.008248530850177627,
+                "maxSoleHeight": 0.017400452329512373
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  8.733865430546842,
+                  1.1021958303611445,
+                  -1.4550732648324243
+                ],
+                "target": [
+                  8.733865525309984,
+                  1.1022022972418175,
+                  -1.455073458888022
+                ],
+                "targetError": 0.000006470485551048258,
+                "soleOffset": 0.02225270218533071,
+                "terrainNormal": [
+                  -0.03460115839579995,
+                  0.9965445139996426,
+                  -0.07551020762046023
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.00024944693087913805,
+                "maxSoleHeight": 0.0059815108205700795
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  8.653432852301961,
+                  1.1120952843789746,
+                  -1.3471257439051967
+                ],
+                "target": [
+                  8.65343007949689,
+                  1.1120859026313652,
+                  -1.3471250682771918
+                ],
+                "targetError": 0.000009806228091086853,
+                "soleOffset": 0.0219250254402239,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 30,
+                "minSoleHeight": -0.000022633878624889192,
+                "maxSoleHeight": 0.01728429460670644
+              }
+            ],
+            "triangles": 11000
+          }
+        ]
+      }
+    },
+    {
+      "time": 7,
+      "position": [
+        7.1,
+        1.7,
+        0.4
+      ],
+      "target": [
+        9,
+        1.4,
+        -1.4
+      ],
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-support-6.jpg",
+      "sha256": "425e1dd46e7f25cb5f2dca399b87cc69c9f31f5f42d436fdcfe2bdfbfa4f5e27",
+      "diagnostics": {
+        "thinnedInstances": 203,
+        "protocol": "v2-prototype",
+        "concept": "C03",
+        "method": "level-bank-settle-ik",
+        "seasonWinter": 0,
+        "actors": [
+          {
+            "name": "roe-doe",
+            "species": "deer",
+            "anchor": [
+              -8.8,
+              1.3964028139033264,
+              -0.19999999999999996
+            ],
+            "yaw": 0.21340922307061863,
+            "anatomy": {
+              "removedTriangles": 1400,
+              "components": 3,
+              "sex": "adult doe adaptation"
+            },
+            "browseWeight": 1,
+            "motion": {
+              "x": -8.8,
+              "z": -0.19999999999999996,
+              "distance": 1.8439088914585773,
+              "speed": 0,
+              "yaw": 0.2186689458739412,
+              "gaitDistance": 1.8439088914585773,
+              "walkWeight": 0,
+              "browse": 1,
+              "phase": "inspect",
+              "t": 7,
+              "species": "deer"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  -8.667317568889208,
+                  1.5204601085385487,
+                  0.044439290764866135
+                ],
+                "target": [
+                  -8.667318748502833,
+                  1.5204690740397497,
+                  0.04443714755218944
+                ],
+                "targetError": 0.000009293280403918437,
+                "soleOffset": 0.0594590264042969,
+                "terrainNormal": [
+                  -0.045091836438931235,
+                  0.9953816716729496,
+                  -0.08474699985326559
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L",
+                  "shoulder_L"
+                ],
+                "soleSamples": 47,
+                "minSoleHeight": 2.505735077207305e-7,
+                "maxSoleHeight": 0.00530504467358206
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  -8.823368071541255,
+                  1.516546800700491,
+                  0.0791171794085576
+                ],
+                "target": [
+                  -8.823368645166333,
+                  1.516555739359786,
+                  0.07911490236629842
+                ],
+                "targetError": 0.000009241947693629748,
+                "soleOffset": 0.05921561965727351,
+                "terrainNormal": [
+                  -0.045091836438934184,
+                  0.9953816716730146,
+                  -0.08474699985249756
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R",
+                  "shoulder_R"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 3.1549714063494605e-7,
+                "maxSoleHeight": 0.005994747178805326
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  -8.799661425394572,
+                  1.4572466018253538,
+                  -0.562769380670607
+                ],
+                "target": [
+                  -8.799661946385894,
+                  1.4572557720016779,
+                  -0.5627694942519255
+                ],
+                "targetError": 0.00000918566636064231,
+                "soleOffset": 0.05796460419749527,
+                "terrainNormal": [
+                  -0.07548727394392193,
+                  0.9926498313184168,
+                  -0.09459378338999823
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": -8.32061307631804e-7,
+                "maxSoleHeight": 0.0052210444021327795
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  -8.955705283961864,
+                  1.4500982024183973,
+                  -0.5280929618881599
+                ],
+                "target": [
+                  -8.955705618965546,
+                  1.4501076301776952,
+                  -0.5280931225675589
+                ],
+                "targetError": 0.000009435077674047523,
+                "soleOffset": 0.05816267797256214,
+                "terrainNormal": [
+                  -0.07548727394469529,
+                  0.9926498313184419,
+                  -0.09459378338911897
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 44,
+                "minSoleHeight": -8.589712834350394e-7,
+                "maxSoleHeight": 0.005584860571683947
+              }
+            ],
+            "triangles": 11000
+          },
+          {
+            "name": "red-fox",
+            "species": "fox",
+            "anchor": [
+              9,
+              1.073096452493986,
+              -1.4
+            ],
+            "yaw": 1.523988247227021,
+            "anatomy": {
+              "sex": "unspecified adult",
+              "removedTriangles": 0
+            },
+            "browseWeight": 1,
+            "motion": {
+              "x": 9,
+              "z": -1.4,
+              "distance": 0.9000000000000004,
+              "speed": 0,
+              "yaw": 1.5707963267948966,
+              "gaitDistance": 0.9000000000000004,
+              "walkWeight": 0,
+              "browse": 1,
+              "phase": "inspect",
+              "t": 7,
+              "species": "fox"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  9.17093770207878,
+                  1.1222785161426607,
+                  -1.455713720984933
+                ],
+                "target": [
+                  9.170937256524862,
+                  1.1222875972747928,
+                  -1.4557145103143228
+                ],
+                "targetError": 0.000009126254433153674,
+                "soleOffset": 0.02218607074742729,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.0005476827604991019,
+                "maxSoleHeight": 0.006843270930244838
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  9.170936587433646,
+                  1.12800126977662,
+                  -1.3479081700643099
+                ],
+                "target": [
+                  9.170936105384625,
+                  1.1280111587419863,
+                  -1.3479086434217513
+                ],
+                "targetError": 0.000009912016673874359,
+                "soleOffset": 0.0217537061786357,
+                "terrainNormal": [
+                  -0.02358633829652304,
+                  0.9976525067392668,
+                  -0.06428966046433207
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R"
+                ],
+                "soleSamples": 21,
+                "minSoleHeight": -0.00013424491748947887,
+                "maxSoleHeight": 0.0058479472296641966
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  8.747268107559409,
+                  1.1025399901211133,
+                  -1.4545146246916685
+                ],
+                "target": [
+                  8.747268391242303,
+                  1.1025455918584377,
+                  -1.454514877795334
+                ],
+                "targetError": 0.00000561462362959452,
+                "soleOffset": 0.02225270218533071,
+                "terrainNormal": [
+                  -0.03460115839579995,
+                  0.9965445139996426,
+                  -0.07551020762046023
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.00030589251429624653,
+                "maxSoleHeight": 0.006078894828611459
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  8.747268058812155,
+                  1.107311372429411,
+                  -1.3467128035222646
+                ],
+                "target": [
+                  8.747268391242304,
+                  1.1073179600359198,
+                  -1.3467133652856287
+                ],
+                "targetError": 0.000006619867626712464,
+                "soleOffset": 0.0219250254402239,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 30,
+                "minSoleHeight": 0.00017996172273293531,
+                "maxSoleHeight": 0.006014823036954331
+              }
+            ],
+            "triangles": 11000
+          }
+        ]
+      }
+    },
+    {
+      "time": 7,
+      "position": [
+        10.5,
+        1.8,
+        -2.3
+      ],
+      "target": [
+        9,
+        1.4,
+        -1.4
+      ],
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-support-7.jpg",
+      "sha256": "1797d0c5a1d032660466d1486da380944185d697721ca096fc9a012ffb34fbb2",
+      "diagnostics": {
+        "thinnedInstances": 203,
+        "protocol": "v2-prototype",
+        "concept": "C03",
+        "method": "level-bank-settle-ik",
+        "seasonWinter": 0,
+        "actors": [
+          {
+            "name": "roe-doe",
+            "species": "deer",
+            "anchor": [
+              -8.8,
+              1.3964028139033264,
+              -0.19999999999999996
+            ],
+            "yaw": 0.21340922307061863,
+            "anatomy": {
+              "removedTriangles": 1400,
+              "components": 3,
+              "sex": "adult doe adaptation"
+            },
+            "browseWeight": 1,
+            "motion": {
+              "x": -8.8,
+              "z": -0.19999999999999996,
+              "distance": 1.8439088914585773,
+              "speed": 0,
+              "yaw": 0.2186689458739412,
+              "gaitDistance": 1.8439088914585773,
+              "walkWeight": 0,
+              "browse": 1,
+              "phase": "inspect",
+              "t": 7,
+              "species": "deer"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  -8.667317568889208,
+                  1.5204601085385487,
+                  0.044439290764866135
+                ],
+                "target": [
+                  -8.667318748502833,
+                  1.5204690740397497,
+                  0.04443714755218944
+                ],
+                "targetError": 0.000009293280403918437,
+                "soleOffset": 0.0594590264042969,
+                "terrainNormal": [
+                  -0.045091836438931235,
+                  0.9953816716729496,
+                  -0.08474699985326559
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L",
+                  "shoulder_L"
+                ],
+                "soleSamples": 47,
+                "minSoleHeight": 2.505735077207305e-7,
+                "maxSoleHeight": 0.00530504467358206
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  -8.823368071541255,
+                  1.516546800700491,
+                  0.0791171794085576
+                ],
+                "target": [
+                  -8.823368645166333,
+                  1.516555739359786,
+                  0.07911490236629842
+                ],
+                "targetError": 0.000009241947693629748,
+                "soleOffset": 0.05921561965727351,
+                "terrainNormal": [
+                  -0.045091836438934184,
+                  0.9953816716730146,
+                  -0.08474699985249756
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R",
+                  "shoulder_R"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": 3.1549714063494605e-7,
+                "maxSoleHeight": 0.005994747178805326
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  -8.799661425394572,
+                  1.4572466018253538,
+                  -0.562769380670607
+                ],
+                "target": [
+                  -8.799661946385894,
+                  1.4572557720016779,
+                  -0.5627694942519255
+                ],
+                "targetError": 0.00000918566636064231,
+                "soleOffset": 0.05796460419749527,
+                "terrainNormal": [
+                  -0.07548727394392193,
+                  0.9926498313184168,
+                  -0.09459378338999823
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 49,
+                "minSoleHeight": -8.32061307631804e-7,
+                "maxSoleHeight": 0.0052210444021327795
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  -8.955705283961864,
+                  1.4500982024183973,
+                  -0.5280929618881599
+                ],
+                "target": [
+                  -8.955705618965546,
+                  1.4501076301776952,
+                  -0.5280931225675589
+                ],
+                "targetError": 0.000009435077674047523,
+                "soleOffset": 0.05816267797256214,
+                "terrainNormal": [
+                  -0.07548727394469529,
+                  0.9926498313184419,
+                  -0.09459378338911897
+                ],
+                "correctionLimitsDegrees": [
+                  20,
+                  65,
+                  55,
+                  50
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 44,
+                "minSoleHeight": -8.589712834350394e-7,
+                "maxSoleHeight": 0.005584860571683947
+              }
+            ],
+            "triangles": 11000
+          },
+          {
+            "name": "red-fox",
+            "species": "fox",
+            "anchor": [
+              9,
+              1.073096452493986,
+              -1.4
+            ],
+            "yaw": 1.523988247227021,
+            "anatomy": {
+              "sex": "unspecified adult",
+              "removedTriangles": 0
+            },
+            "browseWeight": 1,
+            "motion": {
+              "x": 9,
+              "z": -1.4,
+              "distance": 0.9000000000000004,
+              "speed": 0,
+              "yaw": 1.5707963267948966,
+              "gaitDistance": 0.9000000000000004,
+              "walkWeight": 0,
+              "browse": 1,
+              "phase": "inspect",
+              "t": 7,
+              "species": "fox"
+            },
+            "feet": [
+              {
+                "name": "front_hoof_L",
+                "joint": [
+                  9.17093770207878,
+                  1.1222785161426607,
+                  -1.455713720984933
+                ],
+                "target": [
+                  9.170937256524862,
+                  1.1222875972747928,
+                  -1.4557145103143228
+                ],
+                "targetError": 0.000009126254433153674,
+                "soleOffset": 0.02218607074742729,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_L",
+                  "forearm_L",
+                  "upperarm_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.0005476827604991019,
+                "maxSoleHeight": 0.006843270930244838
+              },
+              {
+                "name": "front_hoof_R",
+                "joint": [
+                  9.170936587433646,
+                  1.12800126977662,
+                  -1.3479081700643099
+                ],
+                "target": [
+                  9.170936105384625,
+                  1.1280111587419863,
+                  -1.3479086434217513
+                ],
+                "targetError": 0.000009912016673874359,
+                "soleOffset": 0.0217537061786357,
+                "terrainNormal": [
+                  -0.02358633829652304,
+                  0.9976525067392668,
+                  -0.06428966046433207
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "front_cannon_R",
+                  "forearm_R",
+                  "upperarm_R"
+                ],
+                "soleSamples": 21,
+                "minSoleHeight": -0.00013424491748947887,
+                "maxSoleHeight": 0.0058479472296641966
+              },
+              {
+                "name": "hind_hoof_L",
+                "joint": [
+                  8.747268107559409,
+                  1.1025399901211133,
+                  -1.4545146246916685
+                ],
+                "target": [
+                  8.747268391242303,
+                  1.1025455918584377,
+                  -1.454514877795334
+                ],
+                "targetError": 0.00000561462362959452,
+                "soleOffset": 0.02225270218533071,
+                "terrainNormal": [
+                  -0.03460115839579995,
+                  0.9965445139996426,
+                  -0.07551020762046023
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_L",
+                  "shin_L",
+                  "thigh_L"
+                ],
+                "soleSamples": 25,
+                "minSoleHeight": 0.00030589251429624653,
+                "maxSoleHeight": 0.006078894828611459
+              },
+              {
+                "name": "hind_hoof_R",
+                "joint": [
+                  8.747268058812155,
+                  1.107311372429411,
+                  -1.3467128035222646
+                ],
+                "target": [
+                  8.747268391242304,
+                  1.1073179600359198,
+                  -1.3467133652856287
+                ],
+                "targetError": 0.000006619867626712464,
+                "soleOffset": 0.0219250254402239,
+                "terrainNormal": [
+                  -0.03460115839568944,
+                  0.9965445139996464,
+                  -0.07551020762046053
+                ],
+                "correctionLimitsDegrees": [
+                  14.999999999999998,
+                  50,
+                  35
+                ],
+                "correctedLinks": [
+                  "hind_cannon_R",
+                  "shin_R",
+                  "thigh_R"
+                ],
+                "soleSamples": 30,
+                "minSoleHeight": 0.00017996172273293531,
+                "maxSoleHeight": 0.006014823036954331
+              }
+            ],
+            "triangles": 11000
+          }
+        ]
+      }
+    }
+  ],
+  "shellExperiment": [
+    {
+      "shells": false,
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-shells-off.jpg",
+      "sha256": "425e1dd46e7f25cb5f2dca399b87cc69c9f31f5f42d436fdcfe2bdfbfa4f5e27"
+    },
+    {
+      "shells": true,
+      "path": "public/media/wildlife-v2/diagnostics/c03-c-shells-on.jpg",
+      "sha256": "a378f82a71bae73780bcbb04aff32bc4c0fc27ad82da246d9b5665dc90e3e266"
+    }
+  ]
+}

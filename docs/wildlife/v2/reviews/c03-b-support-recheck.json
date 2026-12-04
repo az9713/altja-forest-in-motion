@@ -1,0 +1,136 @@
+{
+  "version": 2,
+  "candidateId": "v2-c03-b",
+  "conceptId": "C03",
+  "methodId": "level-bank-settle-ik",
+  "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+  "at": "2026-12-04T04:48:19.814Z",
+  "reviewDate": "2026-12-03",
+  "reviewer": {
+    "type": "model",
+    "id": "/root/review_v2_c03_b/support-recheck"
+  },
+  "scope": "Supplementary off-path support/deformation recheck only, bound to the unchanged C03-b video and frozen9fa source. No new filming, engagement or auditory assessment.",
+  "viewingConditions": "Six1280x720 supplementary RGB JPEG views supplied by root: deer2/4s (two angles at4); fox4.125/7s (two angles at7). All six byte hashes verified against support-views.json. Separate headless renderer may differ from film.",
+  "humanAssessment": null,
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "scored",
+          "value": 2,
+          "evidence": [
+            "Support0/1 expose a more level deer torso, coherent raised forelimb during travel and near-ground inspection supports; the previous extreme slope posture is not visible in these views.",
+            "Support3 and4 visibly contain thin white triangular/strip-like geometry beneath/across the fox body and legs, separate from natural fur, ground and shadow. This is an explicit rendering/deformation defect, not proof of a numerical contact failure.",
+            "Fox7s supports in views4/5 appear close to the surface after settling. View3 at4.125s has a front foot slightly raised (reported1.43cm) and another raised swing, but one still does not establish sustained support or contact forces."
+          ]
+        },
+        "continuity": {
+          "state": "unassessed"
+        },
+        "engagement": {
+          "state": "unassessed"
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed"
+        },
+        "locomotion": {
+          "state": "unassessed"
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "unassessed"
+        },
+        "coupling": {
+          "state": "unassessed",
+          "reason": "Supplementary views improve support evidence, but the few partly occluded instants do not establish complete support throughout travel; the fox also exposes invalid thin render geometry.",
+          "evidence": [
+            "Support0 deer2s shows a sensible shallow-bank body and visible raised forelimb, not the previous severe whole-body tilt.",
+            "Support1 deer4s and support4/5 fox7s expose near-ground resting feet. Opposite deer4s view2 is substantially obscured by foliage; fox7s view5 is partly leaf-occluded.",
+            "Support3 at4.125s exposes the reported high-target-error neighborhood, but the raised right forefoot/other limb placement cannot be certified through a full stance interval from a single angle/still.",
+            "White protruding triangle/strip artifacts are visible under/across fox limbs in views3/4. Do not confuse their repair with physical-contact validation."
+          ]
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "provisionalModelObservations": {},
+  "findings": [
+    {
+      "severity": "high",
+      "blockerId": "render_geometry",
+      "methodId": "level-bank-settle-ik",
+      "failure": "Source-bound off-path fox views3/4 show conspicuous thin white triangular/strip-like geometry under and across the body/legs.",
+      "hypothesis": "An animated rendering layer may deform or bind incorrectly; fur-shell skinning is a testable candidate, not an established cause.",
+      "change": "Compare the frozen pose with fur shells disabled, then with individual shell layers; inspect bind transforms, skinning and shader discard before changing motion.",
+      "prediction": "The invalid white strips disappear when the responsible geometry/material layer is removed or repaired, with native base-mesh anatomy and feet unchanged.",
+      "test": "At4.125 and7s, capture identical source-bound RGB views with each candidate layer toggled, then repeat at near/far cameras; retain native full-video regression.",
+      "result": "Explicit visible render/deformation artifact confirmed independently in supplied support3/4. Its origin is not established by these images.",
+      "nextAction": "Repair the layer responsible and preserve before/after evidence; keep support and readability judgments separate.",
+      "resolved": false
+    }
+  ],
+  "independentChecks": {
+    "supportManifest": "artifacts/wildlife-v2/v2-c03-b/support-views.json",
+    "jpegHashesVerified": 6,
+    "videoSha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+    "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+    "views": [
+      {
+        "index": 0,
+        "time": 2,
+        "subject": "deer travelling shallow-bank support"
+      },
+      {
+        "index": 1,
+        "time": 4,
+        "subject": "deer inspection support"
+      },
+      {
+        "index": 2,
+        "time": 4,
+        "subject": "deer opposite angle substantially occluded"
+      },
+      {
+        "index": 3,
+        "time": 4.125,
+        "subject": "fox high-target-error neighborhood and white render strips"
+      },
+      {
+        "index": 4,
+        "time": 7,
+        "subject": "fox settled stance and white render strips"
+      },
+      {
+        "index": 5,
+        "time": 7,
+        "subject": "fox opposite angle, partly leaf-occluded"
+      }
+    ]
+  },
+  "limitations": [
+    "Supplementary static views only; no sustained support/contact-force or full-collision proof.",
+    "The white strips are a visible rendering/deformation defect; fur shells are only a diagnostic hypothesis.",
+    "Original wide-film staging/readability and all human/audio requirements are unchanged.",
+    "Same-model separate execution, not human/biomechanics expert validation."
+  ],
+  "finalDisposition": "Explicit fox rendering/deformation defect confirmed. Coupling remains U pending sufficient support evidence; level-bank posture and settled foot placement are improved, but the supplied views do not certify the complete moving interval. Repair white strips, preserve original film and first review, then recheck."
+}

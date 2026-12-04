@@ -1,0 +1,43 @@
+{
+  "reviewer": "/root/review_v2_release_policy",
+  "reviewDate": "2026-12-03",
+  "verdict": "focused_checks_passed",
+  "scope": "Corrected admission, shared ledger transactions, registration integrity and policy tests; no artifact quality grading",
+  "files": {
+    "scripts/lib/wildlife-v2-store.mjs": "37a45500b2116bac8a6981937ae5ac5403dcc2258b9d5ebb9ba53838c3e3c6ce",
+    "scripts/capture-middleware.mjs": "9c2ee3b16ef36bdbab180788186c722a3902988f29094fd29360108b0c5372b3",
+    "scripts/lib/wildlife-v2-policy.mjs": "80393ec636815bf292873967b2dcd7eb0c6b8a6f7a092177abfe7717e8a9effc",
+    "scripts/encode-wildlife-v2.mjs": "ce7684a3c12898d6a445418b7dd1b6f6163b4a6ceb7012c10fcd5d4a5475ce91",
+    "scripts/wildlife-v2-cli.mjs": "e4f100a0d614783b2aa6a5a012107a27853992fbea901368937c6a3a214afb2e",
+    "scripts/check-wildlife-v2.mjs": "5d597dd642350a1336301fe14fec0387813d6d869928a63786e01599bf5589d4",
+    "scripts/check-wildlife-v2-acceptance.mjs": "440b4ffbb974892fceecbd5c4edc0c828058c8774f966298e85d1b1a2c0bcfc9",
+    "scripts/check-wildlife-v2-store.mjs": "e6dbc277bfeba34ced91af2e7fb9047a6a71f3d5f2c19ade3e1fe5112c273b2f"
+  },
+  "resolved": [
+    "RP01 concurrent reservation lost update",
+    "RP02 legacy begin manifest overwrite",
+    "RP03 release registration/media/archive identity recheck",
+    "RP04 unlocked stale encoder and CLI writers"
+  ],
+  "checks": {
+    "independentHttpProbe": {
+      "concurrentStatuses": [
+        200,
+        400
+      ],
+      "retainedReservations": 1,
+      "legacyStatus": 400,
+      "manifestChanged": false
+    },
+    "policyRegression": "pass",
+    "positiveAcceptanceRegression": "pass",
+    "storeIntegrationRegression": "pass",
+    "newReviewSurvivesEncodedRegistration": "pass"
+  },
+  "remainingHighFindings": [],
+  "limitations": [
+    "Bounded focused review, not comprehensive adversarial or public-deployment audit",
+    "No human interest, listening, ecological, anatomical or photorealism certification"
+  ],
+  "realLedgerOrMediaModified": false
+}

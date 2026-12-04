@@ -10,6 +10,7 @@ export function installCapture(api) {
       body: JSON.stringify(data),
     });
     if (!response.ok) throw Error(await response.text());
+    return response.json();
   };
   const capture = {
     status,
@@ -20,6 +21,11 @@ export function installCapture(api) {
       fps = 24,
       width = 1920,
       height = 1080,
+      methodId = "level-bank-settle-ik",
+      blockerId,
+      methodChange,
+      stage = "preview",
+      pairId,
     } = {}) {
       if (running) throw Error("A capture is already running");
       if (
@@ -36,8 +42,24 @@ export function installCapture(api) {
       Object.assign(status, { state: "rendering", run, saved: 0, error: null });
       const count = Math.round(duration * fps),
         started = performance.now();
+      const query = new URLSearchParams(location.search);
+      const protocol =
+        query.get("wildlife") === "v2"
+          ? {
+              version: 2,
+              conceptId: query.get("concept") || "C01",
+              methodId,
+              blockerId,
+              methodChange,
+              stage,
+              pairId,
+              duration,
+              film,
+            }
+          : null;
+      const trace = [];
       try {
-        await save({ run, kind: "begin", film });
+        const begin = await save({ run, kind: "begin", film, protocol });
         // Seasons-first export must not leave the summer world in winter.
         if (film === "summer" && api.seasons)
           api.seasons.frame(12, width, height);
@@ -46,7 +68,32 @@ export function installCapture(api) {
           const jpeg =
             film === "seasons"
               ? api.seasons.frame(time, width, height)
-              : api.preview.frame(time, duration, { width, height });
+              : api.preview.frame(
+                  time,
+                  protocol?.stage === "preview" ? 12 : duration,
+                  { width, height },
+                );
+          if (protocol)
+            trace.push({
+              time,
+              camera: api.camera.matrixWorld.elements.slice(),
+              actors: api.wildlife.actors.map((a) => ({
+                name: a.name,
+                species: a.species,
+                root: a.object.position.toArray(),
+                motion: a.motion,
+                walkWeight: a.walk?.getEffectiveWeight() || 0,
+                feet: a.stance.diagnostics().map((f, k) => ({
+                  name: f.name,
+                  joint: f.joint,
+                  min: f.minSoleHeight,
+                  max: f.maxSoleHeight,
+                  error: f.targetError,
+                  intendedStance: a.stance.feet[k].intendedStance,
+                  desiredLift: a.stance.feet[k].desiredSoleLift,
+                })),
+              })),
+            });
           await save({
             run,
             kind: "frame",
@@ -56,12 +103,21 @@ export function installCapture(api) {
           status.saved = i + 1;
         }
         const bytes =
-          film === "seasons"
-            ? await api.seasons.audio(duration)
-            : await api.preview.audio(duration);
-        await save({ run, kind: "audio", bytes });
+          protocol?.stage === "preview"
+            ? null
+            : film === "seasons"
+              ? await api.seasons.audio(duration)
+              : await api.preview.audio(duration);
+        if (bytes) await save({ run, kind: "audio", bytes });
         const manifest = {
           state: "complete",
+          protocol: protocol
+            ? { ...protocol, sourceHash: begin.sourceHash }
+            : null,
+          audio: bytes
+            ? "synthesized"
+            : "silent motion study; auditory assessment U",
+          trace: protocol ? trace : undefined,
           run,
           film,
           duration,
@@ -80,6 +136,13 @@ export function installCapture(api) {
       } catch (error) {
         status.state = "failed";
         status.error = error.message;
+        if (protocol)
+          await save({
+            run,
+            kind: "failed",
+            protocol,
+            error: error.message,
+          }).catch(() => {});
         throw error;
       } finally {
         running = false;

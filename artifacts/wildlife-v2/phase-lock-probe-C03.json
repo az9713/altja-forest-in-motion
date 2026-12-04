@@ -1,0 +1,77 @@
+{
+  "method": "192 native-rig samples per variant, no rendering or perceptual certificate",
+  "reports": [
+    {
+      "bodyTilt": 1,
+      "report": {
+        "cameraMaximumError": 0,
+        "actors": {
+          "roe-doe": {
+            "rootTravelMeters": 2.433105012119287,
+            "maxStanceSlipMeters": 0.00005353410475420177,
+            "maxSolePenetrationMeters": 0.000998669483701864,
+            "maxTargetError": 0.0001989326103743713,
+            "maxIntendedStanceClearanceMeters": 0.00004442594171161218,
+            "phases": [
+              "notice",
+              "approach",
+              "inspect"
+            ],
+            "hasWalkClip": true,
+            "maxFootFrameJumpMeters": 0.17081527437386257,
+            "maximumStanceClearanceAt": {
+              "time": 3.75,
+              "foot": "front_hoof_R",
+              "error": 0.000008824634620243543,
+              "desiredLift": 6.748919021978359e-34,
+              "phase": "inspect"
+            },
+            "maxFootFrameJumpAt": {
+              "time": 1.7916666666666667,
+              "foot": "hind_hoof_R"
+            },
+            "maximumSlipAt": {
+              "time": 1.2916666666666667,
+              "foot": "front_hoof_L",
+              "phase": "approach"
+            },
+            "completeAction": true
+          },
+          "red-fox": {
+            "rootTravelMeters": 1.264911064067352,
+            "maxStanceSlipMeters": 0.011491097320157526,
+            "maxSolePenetrationMeters": 0.0009849361149696367,
+            "maxTargetError": 0.06609153216663055,
+            "maxIntendedStanceClearanceMeters": 0.014307424947012093,
+            "phases": [
+              "notice",
+              "approach",
+              "inspect"
+            ],
+            "hasWalkClip": true,
+            "maxFootFrameJumpMeters": 0.08619868555228656,
+            "maxFootFrameJumpAt": {
+              "time": 5.166666666666667,
+              "foot": "hind_hoof_R"
+            },
+            "maximumSlipAt": {
+              "time": 5.125,
+              "foot": "front_hoof_R",
+              "phase": "approach"
+            },
+            "maximumStanceClearanceAt": {
+              "time": 4.125,
+              "foot": "front_hoof_R",
+              "error": 0.04995511779768566,
+              "desiredLift": 0,
+              "phase": "approach"
+            },
+            "completeAction": true
+          }
+        },
+        "limits": "Sampled joints/sole bands and distance-driven clip traces, not force, anatomy, full-collision, perceptual or ecological certification."
+      },
+      "repeatedStable": true
+    }
+  ]
+}

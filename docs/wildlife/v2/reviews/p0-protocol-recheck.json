@@ -1,0 +1,54 @@
+{
+  "milestone": "P0 final focused recheck",
+  "date": "2026-12-03",
+  "reviewer": {
+    "type": "model",
+    "id": "/root/review_v2_protocol"
+  },
+  "scope": "Protocol policy only; no films, perceptual audio or human engagement graded.",
+  "verdict": "policy_checks_passed_with_integration_limits",
+  "initialFindingsStatus": {
+    "P0-01": "Fixed and independently confirmed: required facets validate ordinal values/evidence and bound parent grades.",
+    "P0-02": "Original unrelated-blocker bypass fixed: revision target must be an active blocker and exhausted methods are rejected.",
+    "P0-03": "Completed candidate registration and source/artifact hash matching required. Duplicate-kind registrations now rejected. Actual byte verification remains an integration boundary.",
+    "P0-04": "Duplicate reports deduplicated by attempt. Blocker counts and resolution clearing now scoped by concept.",
+    "P0-05": "Next-stage decision uses latest complete candidate per concept and distinguishes actionable failures from missing evidence.",
+    "P0-06": "Measurements must be finite and nonnegative."
+  },
+  "independentChecks": [
+    {
+      "command": "node scripts/check-wildlife-v2.mjs",
+      "result": "passed"
+    },
+    {
+      "command": "node scripts/check-wildlife-v2-acceptance.mjs",
+      "result": "passed, including a genuine positive synthetic all-4 candidate and negative regressions"
+    },
+    {
+      "probe": "Independently append mixed-hash duplicate artifact kinds to the registered positive candidate",
+      "result": "acceptance rejected"
+    },
+    {
+      "probe": "C01 and C02 failures under same method, then resolve only C01",
+      "result": "C02 failure retained; C01 states cleared"
+    },
+    {
+      "probe": "Old failed C01 candidate followed by a newer complete C01 candidate, plus C02 and C03",
+      "result": "historical failure does not force unnecessary action; awaiting_evidence returned"
+    }
+  ],
+  "remainingRequirementsBeforeTrustingActualCandidates": [
+    "Capture/CLI admission must hash actual media bytes and freeze source identity, then register only completed matching candidates. This review did not validate that integration.",
+    "Any method-change evidence still requires substantive reviewer judgment; a string field cannot prove that the method genuinely changed.",
+    "Human readability/engagement and perceptual listening remain required and unassessed until actual evidence arrives. Synthetic fixture humans are not real reviewers."
+  ],
+  "snapshots": {
+    "docs/wildlife/v2/contract.json": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a",
+    "scripts/lib/wildlife-v2-policy.mjs": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0",
+    "scripts/check-wildlife-v2.mjs": "5c01fef0adc790766d72a6a9b144c500631a66c616ec73e94398cd6b10bbc372",
+    "scripts/check-wildlife-v2-acceptance.mjs": "7d3565d58adfe90beb92f1d423844d237ecfda99629cb8fa310875f2271a6ced"
+  },
+  "filmScores": null,
+  "productionLedgerModified": false,
+  "runtimeModified": false
+}

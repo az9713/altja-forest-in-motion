@@ -1,0 +1,33 @@
+{
+  "sourceSha256": "40071e37e461440d77599c75d7e9295f1162e3452cd47a62b21e7676a62b79f2",
+  "scope": "One project-author editorial response set, not an unfamiliar-viewer pilot; raw feedback remains local and ignored.",
+  "entries": 3,
+  "distinctClipResponses": 2,
+  "participants": 1,
+  "deduplication": "Last entry per participant/candidate supersedes earlier entry.",
+  "observations": [
+    {
+      "candidateId": "v2-c01-b",
+      "sha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "interest": "No",
+      "unfamiliar": false,
+      "notesOpened": true,
+      "playbackReachedEnd": true
+    },
+    {
+      "candidateId": "v2-c03-a",
+      "sha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf",
+      "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+      "interest": "Yes",
+      "unfamiliar": false,
+      "notesOpened": true,
+      "playbackReachedEnd": true
+    }
+  ],
+  "interpretation": {
+    "v2-c01-b": "The response described the stationary right-bank actor; the travelling left-bank deer was not identified.",
+    "v2-c03-a": "The response correctly described the left-bank deer walking and browsing; the corrected interest response was Yes."
+  },
+  "missing": "No C02-a response; no human/audio rubric pass is inferred."
+}

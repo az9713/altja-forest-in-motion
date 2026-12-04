@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-04T05:08:32.492Z",
+  "scope": "Local production build in headless Chrome: native controls,100 repeated paused pose evaluations,replay,one Winter transition preserving camera/roots/world object identities,actual video decoding,synthetic local feedback download,mobile button bounds and four documentation pages. No human/auditory/artistic acceptance or frame-rate benchmark.",
+  "base": "http://127.0.0.1:5175/",
+  "checks": [
+    {
+      "pause": {
+        "stable": true,
+        "protocol": "v2-prototype",
+        "method": "level-bank-settle-ik"
+      }
+    },
+    {
+      "replay": true,
+      "seasonPreservesCameraAndRoots": true,
+      "season": 35.87064511377398
+    },
+    {
+      "player": {
+        "time": 1.0198,
+        "duration": 8,
+        "width": 1280,
+        "height": 720,
+        "frames": 29,
+        "src": "http://127.0.0.1:5175/media/wildlife-v2/v2-c03-c.mp4"
+      }
+    },
+    {
+      "localFeedbackDownload": true,
+      "syntheticNotHumanEvidence": true
+    },
+    {
+      "mobileButtons": [
+        {
+          "text": "Seasons",
+          "x": 178.578125,
+          "right": 257.96875,
+          "y": 22
+        },
+        {
+          "text": "Replay encounter",
+          "x": 262.96875,
+          "right": 368,
+          "y": 22
+        },
+        {
+          "text": "Sound off",
+          "x": 178.578125,
+          "right": 257.96875,
+          "y": 60
+        },
+        {
+          "text": "Resume",
+          "x": 262.96875,
+          "right": 368,
+          "y": 60
+        },
+        {
+          "text": "Atmosphere",
+          "x": 178.578125,
+          "right": 257.96875,
+          "y": 98
+        }
+      ]
+    },
+    {
+      "mobileDocsNoPageOverflow": true
+    }
+  ],
+  "errors": []
+}

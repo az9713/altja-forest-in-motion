@@ -1,0 +1,528 @@
+{
+  "method": "Bounded static alpha-tested visibility survey at the unchanged film camera, plus terrain slope screening. Diagnostic proxy; final-material motion and interest require separate review.",
+  "species": "deer",
+  "sampled": 52,
+  "state": "complete",
+  "results": [
+    {
+      "x": -8,
+      "z": 4,
+      "height": 1.5059511167375463,
+      "gradient": 0.12217644776597177,
+      "pixels": 468,
+      "visibleFraction": 0.9700854700854701,
+      "footVisibleFraction": 1,
+      "score": 0.975651282051282
+    },
+    {
+      "x": -8.4,
+      "z": 0.4,
+      "height": 1.5029871664437469,
+      "gradient": 0.12206616346890731,
+      "pixels": 221,
+      "visibleFraction": 0.9728506787330317,
+      "footVisibleFraction": 0.98,
+      "score": 0.921910407239819
+    },
+    {
+      "x": -8.8,
+      "z": -0.2,
+      "height": 1.4314028139033264,
+      "gradient": 0.11179787327339102,
+      "pixels": 209,
+      "visibleFraction": 0.9569377990430622,
+      "footVisibleFraction": 1,
+      "score": 0.9159626794258373
+    },
+    {
+      "x": -9.2,
+      "z": -0.8,
+      "height": 1.344445414713171,
+      "gradient": 0.12335218565860541,
+      "pixels": 191,
+      "visibleFraction": 0.9581151832460733,
+      "footVisibleFraction": 1,
+      "score": 0.913069109947644
+    },
+    {
+      "x": -8.4,
+      "z": -0.8,
+      "height": 1.399110654189574,
+      "gradient": 0.1304153542557017,
+      "pixels": 180,
+      "visibleFraction": 0.9666666666666667,
+      "footVisibleFraction": 0.9148936170212766,
+      "score": 0.890468085106383
+    },
+    {
+      "x": -8.8,
+      "z": -2,
+      "height": 1.2892778093442347,
+      "gradient": 0.07562967065300792,
+      "pixels": 157,
+      "visibleFraction": 0.9235668789808917,
+      "footVisibleFraction": 0.9655172413793104,
+      "score": 0.8751952998023281
+    },
+    {
+      "x": -8.4,
+      "z": -0.2,
+      "height": 1.45092223100216,
+      "gradient": 0.13159652826465507,
+      "pixels": 203,
+      "visibleFraction": 0.9014778325123153,
+      "footVisibleFraction": 0.7674418604651163,
+      "score": 0.811719257646924
+    },
+    {
+      "x": -9.2,
+      "z": -2,
+      "height": 1.2563137489862106,
+      "gradient": 0.09953870011363505,
+      "pixels": 157,
+      "visibleFraction": 0.9044585987261147,
+      "footVisibleFraction": 0.7857142857142857,
+      "score": 0.8097894449499544
+    },
+    {
+      "x": -8.4,
+      "z": 4,
+      "height": 1.5354117184045422,
+      "gradient": 0.08823084832240806,
+      "pixels": 493,
+      "visibleFraction": 0.7322515212981744,
+      "footVisibleFraction": 0.890625,
+      "score": 0.8051384127789046
+    },
+    {
+      "x": -8.8,
+      "z": -1.4,
+      "height": 1.3255068543552584,
+      "gradient": 0.10201173435468923,
+      "pixels": 172,
+      "visibleFraction": 0.9186046511627907,
+      "footVisibleFraction": 0.7317073170731707,
+      "score": 0.8050749858196256
+    },
+    {
+      "x": -8.4,
+      "z": 1,
+      "height": 1.5487038127468713,
+      "gradient": 0.1054316557881985,
+      "pixels": 244,
+      "visibleFraction": 0.8319672131147541,
+      "footVisibleFraction": 0.8125,
+      "score": 0.7917303278688523
+    },
+    {
+      "x": -9.2,
+      "z": -0.2,
+      "height": 1.402309029564954,
+      "gradient": 0.12547465788024004,
+      "pixels": 219,
+      "visibleFraction": 0.7945205479452054,
+      "footVisibleFraction": 0.8695652173913043,
+      "score": 0.7813818939845145
+    },
+    {
+      "x": -8.8,
+      "z": 0.4,
+      "height": 1.486886547727072,
+      "gradient": 0.10329586481084592,
+      "pixels": 238,
+      "visibleFraction": 0.7941176470588235,
+      "footVisibleFraction": 0.8541666666666666,
+      "score": 0.780320588235294
+    },
+    {
+      "x": -9.2,
+      "z": -1.4,
+      "height": 1.2939504939452717,
+      "gradient": 0.11169238449743904,
+      "pixels": 177,
+      "visibleFraction": 0.864406779661017,
+      "footVisibleFraction": 0.717948717948718,
+      "score": 0.7694286831812256
+    },
+    {
+      "x": -8.8,
+      "z": -0.8,
+      "height": 1.3763545969289133,
+      "gradient": 0.11049461915086373,
+      "pixels": 190,
+      "visibleFraction": 0.868421052631579,
+      "footVisibleFraction": 0.6410256410256411,
+      "score": 0.7513603238866396
+    },
+    {
+      "x": -8.4,
+      "z": -1.4,
+      "height": 1.3510960152801055,
+      "gradient": 0.13476848277419348,
+      "pixels": 167,
+      "visibleFraction": 0.6946107784431138,
+      "footVisibleFraction": 0.631578947368421,
+      "score": 0.6396401512763946
+    },
+    {
+      "x": -8,
+      "z": 3.4,
+      "height": 1.5352472212486978,
+      "gradient": 0.1510071442657737,
+      "pixels": 395,
+      "visibleFraction": 0.48860759493670886,
+      "footVisibleFraction": 0.7833333333333333,
+      "score": 0.6071645569620252
+    },
+    {
+      "x": -9.2,
+      "z": -2.6,
+      "height": 1.237532996719808,
+      "gradient": 0.08634821696699357,
+      "pixels": 153,
+      "visibleFraction": 0.7058823529411765,
+      "footVisibleFraction": 0.40625,
+      "score": 0.5760044117647058
+    },
+    {
+      "x": -9.2,
+      "z": 0.4,
+      "height": 1.4610266092612023,
+      "gradient": 0.11802330669982182,
+      "pixels": 237,
+      "visibleFraction": 0.540084388185654,
+      "footVisibleFraction": 0.5961538461538461,
+      "score": 0.5502967867575462
+    },
+    {
+      "x": -8.4,
+      "z": 1.6,
+      "height": 1.582177141304074,
+      "gradient": 0.08546805083377577,
+      "pixels": 285,
+      "visibleFraction": 0.5368421052631579,
+      "footVisibleFraction": 0.43548387096774194,
+      "score": 0.5097504244482174
+    },
+    {
+      "x": -8.8,
+      "z": 1,
+      "height": 1.536175090232652,
+      "gradient": 0.08503837642143754,
+      "pixels": 259,
+      "visibleFraction": 0.5057915057915058,
+      "footVisibleFraction": 0.4444444444444444,
+      "score": 0.4886082368082368
+    },
+    {
+      "x": -8.8,
+      "z": -2.6,
+      "height": 1.2669407180137038,
+      "gradient": 0.028440637203554112,
+      "pixels": 139,
+      "visibleFraction": 0.4172661870503597,
+      "footVisibleFraction": 0.2,
+      "score": 0.3381597122302158
+    },
+    {
+      "x": -8,
+      "z": 2.8,
+      "height": 1.5476591641459194,
+      "gradient": 0.1859195895236229,
+      "pixels": 347,
+      "visibleFraction": 0.41786743515850144,
+      "footVisibleFraction": 0.015384615384615385,
+      "score": 0.3247358457104855
+    },
+    {
+      "x": -8.4,
+      "z": 3.4,
+      "height": 1.5738373348784827,
+      "gradient": 0.07403834185579596,
+      "pixels": 419,
+      "visibleFraction": 0.2052505966587112,
+      "footVisibleFraction": 0.2711864406779661,
+      "score": 0.28830629019861653
+    },
+    {
+      "x": -8.8,
+      "z": 3.4,
+      "height": 1.5782280439421572,
+      "gradient": 0.043480906098989275,
+      "pixels": 435,
+      "visibleFraction": 0.13333333333333333,
+      "footVisibleFraction": 0.13559322033898305,
+      "score": 0.20767796610169492
+    },
+    {
+      "x": -9.2,
+      "z": 1,
+      "height": 1.5139209341078943,
+      "gradient": 0.10132399548455594,
+      "pixels": 272,
+      "visibleFraction": 0.15073529411764705,
+      "footVisibleFraction": 0.05263157894736842,
+      "score": 0.16063065015479877
+    },
+    {
+      "x": -8.8,
+      "z": 1.6,
+      "height": 1.5733432791041155,
+      "gradient": 0.06108620145009612,
+      "pixels": 293,
+      "visibleFraction": 0.1296928327645051,
+      "footVisibleFraction": 0.01818181818181818,
+      "score": 0.14187024511324853
+    },
+    {
+      "x": -8.4,
+      "z": 2.2,
+      "height": 1.598826861856918,
+      "gradient": 0.06759691826430889,
+      "pixels": 318,
+      "visibleFraction": 0.11320754716981132,
+      "footVisibleFraction": 0,
+      "score": 0.1315245283018868
+    },
+    {
+      "x": -9.2,
+      "z": -3.2,
+      "height": 1.235827737420783,
+      "gradient": 0.08085470816871815,
+      "pixels": 130,
+      "visibleFraction": 0.16923076923076924,
+      "footVisibleFraction": 0,
+      "score": 0.12753846153846154
+    },
+    {
+      "x": -9.2,
+      "z": 2.8,
+      "height": 1.583645245498309,
+      "gradient": 0.03718109674844331,
+      "pixels": 388,
+      "visibleFraction": 0.02577319587628866,
+      "footVisibleFraction": 0.047619047619047616,
+      "score": 0.10734963181148749
+    },
+    {
+      "x": -8.4,
+      "z": -2,
+      "height": 1.301276744942625,
+      "gradient": 0.15811050074965985,
+      "pixels": 154,
+      "visibleFraction": 0.05194805194805195,
+      "footVisibleFraction": 0.11904761904761904,
+      "score": 0.09768311688311687
+    },
+    {
+      "x": -8.8,
+      "z": 2.8,
+      "height": 1.5955644660543438,
+      "gradient": 0.02005899321354807,
+      "pixels": 381,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.0762
+    },
+    {
+      "x": -8.4,
+      "z": 2.8,
+      "height": 1.595815416957843,
+      "gradient": 0.06340831022312136,
+      "pixels": 365,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.073
+    },
+    {
+      "x": -9.2,
+      "z": 2.2,
+      "height": 1.5784419938677066,
+      "gradient": 0.05231934714304775,
+      "pixels": 345,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.06899999999999999
+    },
+    {
+      "x": -8.8,
+      "z": 2.2,
+      "height": 1.5939378603449044,
+      "gradient": 0.03233682534322924,
+      "pixels": 324,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.06480000000000001
+    },
+    {
+      "x": -9.2,
+      "z": 1.6,
+      "height": 1.5544056380863884,
+      "gradient": 0.0784162226356363,
+      "pixels": 297,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.0594
+    },
+    {
+      "x": -8.4,
+      "z": -2.6,
+      "height": 1.2517691789634497,
+      "gradient": 0.188059805487468,
+      "pixels": 135,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.027000000000000003
+    },
+    {
+      "x": -9.2,
+      "z": -3.8,
+      "height": 1.2489117165455006,
+      "gradient": 0.0818206469861503,
+      "pixels": 125,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.025
+    },
+    {
+      "x": -8.8,
+      "z": -3.2,
+      "height": 1.2614977323519256,
+      "gradient": 0.020778198119134946,
+      "pixels": 122,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.0244
+    },
+    {
+      "x": -8.8,
+      "z": -3.8,
+      "height": 1.2706910089055714,
+      "gradient": 0.06341475009948601,
+      "pixels": 118,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.0236
+    },
+    {
+      "x": -9.2,
+      "z": -4.4,
+      "height": 1.2724664406617583,
+      "gradient": 0.0831002124958003,
+      "pixels": 115,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.023000000000000003
+    },
+    {
+      "x": -8.8,
+      "z": -4.4,
+      "height": 1.2902299008196583,
+      "gradient": 0.09594385620808299,
+      "pixels": 107,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.021400000000000002
+    },
+    {
+      "x": -9.2,
+      "z": -5,
+      "height": 1.3007913958809003,
+      "gradient": 0.07906181157093087,
+      "pixels": 102,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.0204
+    },
+    {
+      "x": -8.8,
+      "z": -5,
+      "height": 1.3144286258353965,
+      "gradient": 0.12490246859235009,
+      "pixels": 100,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.020000000000000004
+    },
+    {
+      "x": -9.2,
+      "z": -5.6,
+      "height": 1.327828841325959,
+      "gradient": 0.06916833523565975,
+      "pixels": 98,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.019600000000000003
+    },
+    {
+      "x": -9.2,
+      "z": -6.8,
+      "height": 1.3546139734693907,
+      "gradient": 0.03833970817083701,
+      "pixels": 91,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.0182
+    },
+    {
+      "x": -9.2,
+      "z": -6.2,
+      "height": 1.3474316252297738,
+      "gradient": 0.05282680576195809,
+      "pixels": 91,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.0182
+    },
+    {
+      "x": -8.8,
+      "z": -5.6,
+      "height": 1.3370002504158165,
+      "gradient": 0.15246215142283037,
+      "pixels": 90,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.018
+    },
+    {
+      "x": -8.8,
+      "z": -6.2,
+      "height": 1.3519143530403959,
+      "gradient": 0.17768073442732574,
+      "pixels": 86,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.0172
+    },
+    {
+      "x": -8.8,
+      "z": -6.8,
+      "height": 1.3542227009389531,
+      "gradient": 0.20455569893253717,
+      "pixels": 81,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.016200000000000003
+    },
+    {
+      "x": -9.2,
+      "z": -7.4,
+      "height": 1.3461706495883696,
+      "gradient": 0.0408478647513407,
+      "pixels": 78,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.015600000000000001
+    },
+    {
+      "x": -9.2,
+      "z": -8,
+      "height": 1.3211700478451438,
+      "gradient": 0.06019167809180296,
+      "pixels": 75,
+      "visibleFraction": 0,
+      "footVisibleFraction": 0,
+      "score": 0.015
+    }
+  ]
+}

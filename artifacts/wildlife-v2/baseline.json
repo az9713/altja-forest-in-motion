@@ -1,0 +1,37 @@
+{
+  "sourceCommit": "64cfd85c7c58a6c42c08281070a7b63dbb2ec64c",
+  "files": {
+    "public/wildlife-brief-and-rubric.html": {
+      "bytes": 47024,
+      "sha256": "f53b74a57309a276aad18f4cdc16c3b712745a5f414979895d1ffa319be736b5"
+    },
+    "artifacts/wildlife-quality-ledger.json": {
+      "bytes": 9631,
+      "sha256": "fdc2853d70a0a3792ff4106795325e266ad82c3f01ea4003e98d56bdb069bbfb"
+    },
+    "public/media/forest-preview.mp4": {
+      "bytes": 14002035,
+      "sha256": "a6956a2a87b2745585212b1a9a315bcf89c4b9932e1143d891575c46987c4214"
+    },
+    "public/media/forest-four-seasons.mp4": {
+      "bytes": 42257775,
+      "sha256": "ab7d1f1e55124823947d4c3926a11d79e92446c3dc1acb944dbddc19ef2883a2"
+    },
+    "public/assets/wildlife/roe-deer.glb": {
+      "bytes": 1215616,
+      "sha256": "f4feff979223fe7f24e666a9d8541600a3f65d15fb145eb68250d5f65b701136"
+    },
+    "public/assets/wildlife/red-fox.glb": {
+      "bytes": 1475056,
+      "sha256": "1eb74228b1669ef8a95dfc9d16fce22fb1bcad6c5df738583b33dfd6cfd2e304"
+    },
+    "src/world.js": {
+      "bytes": 15130,
+      "sha256": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+    },
+    "src/preview-camera.js": {
+      "bytes": 930,
+      "sha256": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0"
+    }
+  }
+}

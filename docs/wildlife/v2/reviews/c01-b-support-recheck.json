@@ -1,0 +1,731 @@
+{
+  "version": 2,
+  "candidateId": "v2-c01-b",
+  "conceptId": "C01",
+  "methodId": "phase-locked-terrain-ik",
+  "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+  "at": "2026-12-04T04:03:45.879Z",
+  "reviewDate": "2026-12-03",
+  "timezone": "America/Los_Angeles",
+  "reviewer": {
+    "type": "model",
+    "id": "/root/review_v2_c01_b"
+  },
+  "scope": "Twelve supplementary off-path stills at1.5,2,2.5,4.8,5.2,5.6s from the same frozen C01-b source and unchanged encoded movie. Independent still/movie hashes and frozen-rig posture/foot-coordinate reconstruction. Original film grades retained; only the coupling gate receives new evidence.",
+  "viewingConditions": "Offline twelve-view contact sheet plus native-size diagnostic views00,04,07,09,11. No shared browser, uninterrupted video replay, human pilot or listening assessment.",
+  "humanAssessment": null,
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "scored",
+          "value": 2,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection.",
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: independently recomputed grounded-band displacement0.047341104m, minimum-sole penetration0.003548998m and maximum joint-target error0.000316530m. These are sampled kinematic results, not a visual or anatomical certificate.",
+            "Rendered3–7.5s pose follows the steep bank normal strongly; anatomy/posture remains visibly constructed and has not been reference-calibrated. The support improvement does not certify balance, forces or anatomical ranges."
+          ]
+        },
+        "continuity": {
+          "state": "unassessed",
+          "facets": {
+            "visual": {
+              "state": "scored",
+              "value": 3,
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay.",
+                "28 frozen source/asset hashes and registered MP4 hash independently verified; all192 frames decode, camera/landmark identities remain coherent in inspected timeline.",
+                "Independent frozen-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 yield exactly equal Float32 bone matrices. Four captured-time joint comparisons have maximum difference3.14e−11m."
+              ]
+            },
+            "auditory": {
+              "state": "unassessed",
+              "reason": "Silent motion study; no auditory assessment."
+            }
+          }
+        },
+        "engagement": {
+          "state": "unassessed",
+          "reason": "Unfamiliar human pilot absent; provisional model opinion retained separately."
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed",
+          "reason": "Requires declared unfamiliar-human pilot."
+        },
+        "locomotion": {
+          "state": "pass",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection."
+          ],
+          "scope": "A complete translating approach and inspection are present; support and engagement have separate verdicts."
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "pass",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay.",
+            "28 frozen source/asset hashes and registered MP4 hash independently verified; all192 frames decode, camera/landmark identities remain coherent in inspected timeline.",
+            "Independent frozen-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 yield exactly equal Float32 bone matrices. Four captured-time joint comparisons have maximum difference3.14e−11m."
+          ],
+          "scope": "Sampled visual/articulated continuity and deterministic source behavior only. No audiovisual or18-second/live/seasonal certification."
+        },
+        "coupling": {
+          "state": "fail",
+          "evidence": [
+            "public/media/wildlife-v2/diagnostics/c01-b-foot-00.jpg",
+            "public/media/wildlife-v2/diagnostics/c01-b-foot-04.jpg",
+            "public/media/wildlife-v2/diagnostics/c01-b-foot-07.jpg",
+            "public/media/wildlife-v2/diagnostics/c01-b-foot-09.jpg",
+            "public/media/wildlife-v2/diagnostics/c01-b-foot-11.jpg",
+            "Frozen src/wildlife-v2-motion.js: bodyTilt defaults to1; root body-up is aligned to the terrain normal rather than a gravity/support constraint.",
+            "Frozen-rig reconstruction at4.8/5.2/5.6s: body-up leans39.14686degrees from world vertical. The hips/chest midpoint proxy is0.3284/0.3127/0.2709m downhill beyond the maximum hoof-joint x coordinate; this is not a calibrated center of mass.",
+            "artifacts/wildlife-v2/v2-c01-b/support-views.json: at5.2s front_hoof_L sole band remains0.0230–0.0589m above terrain while the root is stationary; this is supporting pose evidence, not a newly invented numeric failure threshold."
+          ],
+          "scope": "Model visual physical-coupling verdict: close views reveal a strongly terrain-normal, hillside-clinging torso and stretched/splayed supports during the stationary inspection. Low target errors do not establish a plausible weight-bearing pose. Some contacts remain occluded; no force/anatomical certificate is claimed."
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "provisionalModelObservations": {
+    "engagement": {
+      "value": 2,
+      "notAHumanGrade": true,
+      "evidence": [
+        "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection.",
+        "Decoded native wide frames at0,1,2,3,4,5,6,7.5s: early deer movement is substantially concealed by trunk/understory; later head/torso are readable when sought, while meaningful support remains partly masked by the diagonal timber/vegetation."
+      ],
+      "reason": "A real encounter develops, but it remains small/peripheral and partly hidden. No audience interest is certified."
+    },
+    "visualFidelity": {
+      "value": 2,
+      "notAnApplicableCombinedGrade": true,
+      "reason": "Simplified anatomy/coating and forest cards remain visible; sensory isN/A for preview under this contract."
+    },
+    "visualContinuity": {
+      "value": 3,
+      "notACombinedGrade": true,
+      "evidence": [
+        "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+        "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay."
+      ]
+    }
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "blockerId": "coupling",
+      "methodId": "phase-locked-terrain-ik",
+      "failure": "Close diagnostic views reveal a mechanically hillside-aligned body and stretched supports rather than a convincing weight-bearing deer pose; the support concern is no longer only an evidence gap.",
+      "hypothesis": "Fully aligning the torso up-axis to the steep bank normal reduces foot-target mismatch by tilting the whole animal downhill, while omitting gravity-oriented body/support control.",
+      "change": "Retain stance/swing ownership but test a shallower existing route or a gravity-constrained torso with jointly solved body height and foot placement. Keep the final camera/geography invariant unless a requirement change is explicit.",
+      "prediction": "Matched off-path views show a plausible supported torso and limb configuration while stance slip/penetration remain within guards; low contact error is not obtained through a strong downhill body roll.",
+      "test": "Compare the same stance, swing and stationary-browse times from both wide and foot-level views; inspect body-up, torso/hoof geometry and all relevant contacts alongside the numerical trace. Treat the torso midpoint only as a diagnostic proxy.",
+      "result": "The numerical support guard remains improved, but views00/04/07/09/11 expose the constructed hillside-clinging posture. Frozen body-up is38.17–39.15degrees from vertical; at the stationary4.8–5.6s poses the torso midpoint proxy lies0.27–0.33m downhill beyond all hoof-joint x coordinates.",
+      "nextAction": "Do not select on contact numbers alone. Resolve the torso/route/support tradeoff before full production; additional texture or fur polish will not address it.",
+      "resolved": false
+    }
+  ],
+  "independentChecks": {
+    "frozenSourceFilesVerified": 28,
+    "mediaSha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+    "fullDecode": true,
+    "durationSeconds": 8,
+    "frames": 192,
+    "audioStreams": 0,
+    "rawTraceRecomputed": {
+      "roe-doe": {
+        "travel": 3.059411708155672,
+        "slip": 0.047341104317654044,
+        "penetration": 0.00354899775076456,
+        "error": 0.0003165295881576368,
+        "worstSlip": {
+          "start": 1.5,
+          "end": 2.1666666666666665,
+          "foot": "hind_hoof_R"
+        }
+      },
+      "red-fox": {
+        "travel": 0,
+        "slip": 0.0011385485487862901,
+        "penetration": 0,
+        "error": 0.000009993018554473056,
+        "worstSlip": {
+          "start": 0,
+          "end": 6.875,
+          "foot": "hind_hoof_R"
+        }
+      }
+    },
+    "frozenRigRepeat": {
+      "repetitions": 100,
+      "time": 3,
+      "maxMatrixDelta": 0,
+      "nonMonotonicSeek": [
+        1,
+        7,
+        3
+      ],
+      "seekMaxMatrixDelta": 0,
+      "maxCapturedJointDelta": 3.131339632034269e-11,
+      "largestAfterStop": [
+        {
+          "time": 5.166666666666667,
+          "foot": "front_hoof_L",
+          "distance": 0.015991851846763196
+        },
+        {
+          "time": 5.5,
+          "foot": "front_hoof_L",
+          "distance": 0.012120227466168396
+        },
+        {
+          "time": 5.541666666666667,
+          "foot": "front_hoof_L",
+          "distance": 0.0048347762916172024
+        },
+        {
+          "time": 5.333333333333333,
+          "foot": "front_hoof_R",
+          "distance": 0.004429872249545947
+        },
+        {
+          "time": 5.291666666666667,
+          "foot": "front_hoof_R",
+          "distance": 0.003972004501602511
+        }
+      ]
+    },
+    "maximumAdjacentFootDisplacement": {
+      "time": 2.375,
+      "previousTime": 2.3333333333333335,
+      "name": "roe-doe",
+      "foot": "hind_hoof_R",
+      "delta": [
+        0.029305855708377848,
+        -0.007709379151637941,
+        0.14509450361222864
+      ],
+      "distance": 0.14822510814360368,
+      "rootDelta": [
+        0.008885220203602273,
+        -0.002718101471905876,
+        0.04442610101800826
+      ],
+      "min": 0.07245341082342227,
+      "max": 0.10279134428900372,
+      "error": 0.00000843050120388614
+    },
+    "temporaryInspectionEvidence": "artifacts/qa/c01-b-independent-review (ignored, reproducible extracts)"
+  },
+  "comparisonWithC01a": {
+    "sampledStanceSlipMeters": [
+      0.40140309153304016,
+      0.047341104317654044
+    ],
+    "maxTargetErrorMeters": [
+      0.21469599502515327,
+      0.0003165295881576368
+    ],
+    "largestPostStopAdjacentFootDisplacementMeters": [
+      0.23668237549305593,
+      0.015991851846763196
+    ],
+    "credibilityGrades": [
+      1,
+      2
+    ],
+    "provisionalVisualContinuityGrades": [
+      2,
+      3
+    ],
+    "staging": "The same root path and wide camera retain the original early occlusion/readability risk."
+  },
+  "limitations": [
+    "Some supports remain partly concealed by foliage or timber; stills do not demonstrate every contact through time.",
+    "The visual posture judgment is by a separate model, not a human wildlife/biomechanics expert.",
+    "The torso midpoint diagnostic is not a mass-distribution, balance or force simulation.",
+    "No new film grades, human readability/engagement result, listening result or seasonal/live acceptance is assigned.",
+    "The original0.148m airborne swing maximum remains a smooth neighboring-motion peak; the new failure concerns whole-body support/posture, not a newly alleged teleport."
+  ],
+  "recommendation": "Retain the substantial stance/continuity improvement, but coupling now fails on close visual posture evidence. Change the body/route/support method rather than loosen guards or polish surfaces. Human readability/engagement remainU.",
+  "reviewType": "support-evidence-recheck",
+  "gradingPolicy": "All first-review film grades/facets and provisional opinions are retained verbatim. This addendum changes only the model coupling gate fromU tofail on new diagnostic evidence.",
+  "supersedesGateAssessment": {
+    "review": "docs/wildlife/v2/reviews/c01-b-model.json",
+    "gate": "coupling",
+    "previous": "unassessed",
+    "current": "fail",
+    "reason": "Supplementary off-path stills expose a qualitative body/support counterexample."
+  },
+  "supportChecks": {
+    "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+    "unchangedMovieSha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+    "stillHashesVerified": [
+      {
+        "index": 0,
+        "time": 1.5,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-00.jpg",
+        "sha256": "76620d74990fd03540bcdfb01a9f165b4ee8866754b6c795dbe4f5166bef48ff"
+      },
+      {
+        "index": 1,
+        "time": 1.5,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-01.jpg",
+        "sha256": "a321b6971e143f91b2860664c9bfa97537f2ec8c1138590de47c5904dec516dd"
+      },
+      {
+        "index": 2,
+        "time": 2,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-02.jpg",
+        "sha256": "c3dec6aa75617b06bca8b33987d472f50aba5e83ce94e661a176d9b98dc2bf68"
+      },
+      {
+        "index": 3,
+        "time": 2,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-03.jpg",
+        "sha256": "9f106379b60a3f79fb06be320c90601b76de848ec6e1325d75a7f0bf81ef28bc"
+      },
+      {
+        "index": 4,
+        "time": 2.5,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-04.jpg",
+        "sha256": "8a20f084df2c5887a84c784a5622d9bb684ab94177df85c688b8627a6e5d1824"
+      },
+      {
+        "index": 5,
+        "time": 2.5,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-05.jpg",
+        "sha256": "1bf41f5ded1cdded072168e0c4f0a3a44e49a7640d9aceb3e282d1430c9f5471"
+      },
+      {
+        "index": 6,
+        "time": 4.8,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-06.jpg",
+        "sha256": "7d98fafb1e28149129ceb02516daa80e648ebcd6fdf8ce24dfcf69b85c8bb570"
+      },
+      {
+        "index": 7,
+        "time": 4.8,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-07.jpg",
+        "sha256": "97c5b893f89cdc91302e4e15344155354fe7491fce75f5f5aca958d1f40b3dee"
+      },
+      {
+        "index": 8,
+        "time": 5.2,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-08.jpg",
+        "sha256": "93ccf1211ddedaa24edbfeed74e7ea3462abc82c5bde05550dbc925df28237cf"
+      },
+      {
+        "index": 9,
+        "time": 5.2,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-09.jpg",
+        "sha256": "6f7c7a1484a243ed428dc6d23dae7b455081bd2defd4066895cbd6e110172dfa"
+      },
+      {
+        "index": 10,
+        "time": 5.6,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-10.jpg",
+        "sha256": "bbd88749162c843b3c7344ba7a6bb1e44da6dc565ecc587379f1866442c2e1c6"
+      },
+      {
+        "index": 11,
+        "time": 5.6,
+        "path": "public/media/wildlife-v2/diagnostics/c01-b-foot-11.jpg",
+        "sha256": "762f3492c669a908cba87476163becd6c05cd80bd864ccc3504fd44aaa0783e8"
+      }
+    ],
+    "maxFrozenFootJointDifferenceMeters": 2.2040591574068458e-11,
+    "postureReconstruction": {
+      "method": "Frozen rig body-up and hips/chest midpoint proxy, not calibrated center of mass or force simulation.",
+      "samples": [
+        {
+          "time": 1.5,
+          "bodyLeanDegrees": 38.17422667585008,
+          "bodyUp": [
+            0.6087878287233628,
+            0.7861349919145078,
+            -0.10662623544827243
+          ],
+          "torsoMidpointProxy": [
+            -6.513483292048351,
+            1.2196430382047785,
+            0.386508018679397
+          ],
+          "hoofJointXRange": [
+            -6.931300552198194,
+            -6.73238890799578
+          ],
+          "proxyDownhillBeyondHoofXMaxMeters": 0.2189056159474294,
+          "feet": [
+            {
+              "name": "front_hoof_L",
+              "joint": [
+                -6.73238890799578,
+                0.7326154615437523,
+                0.8386634183176895
+              ],
+              "min": -6.98017945777174e-7,
+              "max": 0.006715082767251523
+            },
+            {
+              "name": "front_hoof_R",
+              "joint": [
+                -6.909877116042728,
+                0.9115108927312704,
+                0.5981672495519328
+              ],
+              "min": 0.056166235366296835,
+              "max": 0.10491967379689227
+            },
+            {
+              "name": "hind_hoof_L",
+              "joint": [
+                -6.901731252839123,
+                0.7511447590253795,
+                -0.01896884752322502
+              ],
+              "min": 0.000004606358484093853,
+              "max": 0.012255806973141325
+            },
+            {
+              "name": "hind_hoof_R",
+              "joint": [
+                -6.931300552198194,
+                0.8438030422953653,
+                0.4722571318293223
+              ],
+              "min": 0.006034797062247965,
+              "max": 0.012992753110091959
+            }
+          ]
+        },
+        {
+          "time": 2,
+          "bodyLeanDegrees": 38.43340497140101,
+          "bodyUp": [
+            0.6141160578369337,
+            0.7833311783859211,
+            -0.09619632256665664
+          ],
+          "torsoMidpointProxy": [
+            -6.413555859677213,
+            1.2067316274614748,
+            0.8574447874113234
+          ],
+          "hoofJointXRange": [
+            -6.926431776609131,
+            -6.688005923828885
+          ],
+          "proxyDownhillBeyondHoofXMaxMeters": 0.2744500641516723,
+          "feet": [
+            {
+              "name": "front_hoof_L",
+              "joint": [
+                -6.688005923828885,
+                0.7943855231747223,
+                1.0703044905740442
+              ],
+              "min": 0.05097835664421635,
+              "max": 0.09737444707976994
+            },
+            {
+              "name": "front_hoof_R",
+              "joint": [
+                -6.761236938647831,
+                0.8177904240498142,
+                1.3555883960875887
+              ],
+              "min": -0.00008321452016779585,
+              "max": 0.00756133620227617
+            },
+            {
+              "name": "hind_hoof_L",
+              "joint": [
+                -6.713071269182158,
+                0.7483107713272776,
+                0.9215732848967967
+              ],
+              "min": 0.01990117568384553,
+              "max": 0.027566958621948245
+            },
+            {
+              "name": "hind_hoof_R",
+              "joint": [
+                -6.926431776609131,
+                0.8393264544408932,
+                0.49638376536762924
+              ],
+              "min": 0.000014472548889976622,
+              "max": 0.006839217231984884
+            }
+          ]
+        },
+        {
+          "time": 2.5,
+          "bodyLeanDegrees": 38.663725213666154,
+          "bodyUp": [
+            0.6197739667890966,
+            0.7808261010652505,
+            -0.07868182754452935
+          ],
+          "torsoMidpointProxy": [
+            -6.305090922961954,
+            1.1821660978343846,
+            1.3945717660666912
+          ],
+          "hoofJointXRange": [
+            -6.733395334384641,
+            -6.5363998337903855
+          ],
+          "proxyDownhillBeyondHoofXMaxMeters": 0.23130891082843164,
+          "feet": [
+            {
+              "name": "front_hoof_L",
+              "joint": [
+                -6.5363998337903855,
+                0.6843502110948122,
+                1.8616127785069683
+              ],
+              "min": -0.000030559041978128754,
+              "max": 0.006713092321932623
+            },
+            {
+              "name": "front_hoof_R",
+              "joint": [
+                -6.722459249770528,
+                0.8694434702647977,
+                1.5597356438590275
+              ],
+              "min": 0.046082484081740205,
+              "max": 0.09359578613449548
+            },
+            {
+              "name": "hind_hoof_L",
+              "joint": [
+                -6.696915539193704,
+                0.7260568126016461,
+                1.0021117011796936
+              ],
+              "min": 0.000004744494018549261,
+              "max": 0.008250285603054297
+            },
+            {
+              "name": "hind_hoof_R",
+              "joint": [
+                -6.733395334384641,
+                0.8224728136460404,
+                1.4521469262701832
+              ],
+              "min": 0.016289323173315107,
+              "max": 0.023243434504340854
+            }
+          ]
+        },
+        {
+          "time": 4.8,
+          "bodyLeanDegrees": 39.14685991617013,
+          "bodyUp": [
+            0.6311497666084847,
+            0.7755303431722975,
+            -0.014235832575368229
+          ],
+          "torsoMidpointProxy": [
+            -5.995726781869813,
+            1.0385012666902869,
+            2.937625869790539
+          ],
+          "hoofJointXRange": [
+            -6.513794407082108,
+            -6.324144950545032
+          ],
+          "proxyDownhillBeyondHoofXMaxMeters": 0.3284181686752188,
+          "feet": [
+            {
+              "name": "front_hoof_L",
+              "joint": [
+                -6.324144950545032,
+                0.5666132163202311,
+                2.9931511345305006
+              ],
+              "min": -0.0006590323165988066,
+              "max": 0.005998204648808736
+            },
+            {
+              "name": "front_hoof_R",
+              "joint": [
+                -6.374193051421183,
+                0.6124988089196994,
+                3.4021245114572496
+              ],
+              "min": -0.000006605846013307826,
+              "max": 0.007632559116491744
+            },
+            {
+              "name": "hind_hoof_L",
+              "joint": [
+                -6.325725245661306,
+                0.5655306987048131,
+                2.8487697187318526
+              ],
+              "min": 0.000018544789432528574,
+              "max": 0.007076241246406156
+            },
+            {
+              "name": "hind_hoof_R",
+              "joint": [
+                -6.513794407082108,
+                0.7083595012181029,
+                2.5400395836603322
+              ],
+              "min": 5.28275574285253e-7,
+              "max": 0.007053623047965862
+            }
+          ]
+        },
+        {
+          "time": 5.2,
+          "bodyLeanDegrees": 39.14685991617013,
+          "bodyUp": [
+            0.6311497666084847,
+            0.7755303431722975,
+            -0.014235832575368229
+          ],
+          "torsoMidpointProxy": [
+            -6.011530728383031,
+            1.0156992974946988,
+            2.9386702442832937
+          ],
+          "hoofJointXRange": [
+            -6.513794451369593,
+            -6.324263448791494
+          ],
+          "proxyDownhillBeyondHoofXMaxMeters": 0.3127327204084631,
+          "feet": [
+            {
+              "name": "front_hoof_L",
+              "joint": [
+                -6.324263448791494,
+                0.5491810086795502,
+                2.993097867294159
+              ],
+              "min": 0.02301582445890271,
+              "max": 0.05889581780615061
+            },
+            {
+              "name": "front_hoof_R",
+              "joint": [
+                -6.37419304144633,
+                0.6229444876866997,
+                3.402124667049974
+              ],
+              "min": -0.0000017522579416340278,
+              "max": 0.020565109244438773
+            },
+            {
+              "name": "hind_hoof_L",
+              "joint": [
+                -6.32572535353138,
+                0.5655378107396601,
+                2.848769865493314
+              ],
+              "min": 0.00003710778596099917,
+              "max": 0.007095155980772483
+            },
+            {
+              "name": "hind_hoof_R",
+              "joint": [
+                -6.513794451369593,
+                0.7083832540292833,
+                2.540039576271491
+              ],
+              "min": 0.0000011788037618254421,
+              "max": 0.00703330795962942
+            }
+          ]
+        },
+        {
+          "time": 5.6,
+          "bodyLeanDegrees": 39.14685991617013,
+          "bodyUp": [
+            0.6311497666084847,
+            0.7755303431722975,
+            -0.014235832575368229
+          ],
+          "torsoMidpointProxy": [
+            -6.053359278130077,
+            0.9559210167410844,
+            2.9372089398621104
+          ],
+          "hoofJointXRange": [
+            -6.513793722219712,
+            -6.324263685467535
+          ],
+          "proxyDownhillBeyondHoofXMaxMeters": 0.2709044073374587,
+          "feet": [
+            {
+              "name": "front_hoof_L",
+              "joint": [
+                -6.324263685467535,
+                0.5670428904873438,
+                2.993098353461749
+              ],
+              "min": 0.00002790096760729721,
+              "max": 0.0065481783730703125
+            },
+            {
+              "name": "front_hoof_R",
+              "joint": [
+                -6.374181947844896,
+                0.6125557442031723,
+                3.4021181029188927
+              ],
+              "min": 0.00001967353568965713,
+              "max": 0.0077404806156972095
+            },
+            {
+              "name": "hind_hoof_L",
+              "joint": [
+                -6.325725747173717,
+                0.5655559984759218,
+                2.8487703457213183
+              ],
+              "min": 0.000027976112631278305,
+              "max": 0.007108079705388626
+            },
+            {
+              "name": "hind_hoof_R",
+              "joint": [
+                -6.513793722219712,
+                0.7083734319959073,
+                2.540039889043481
+              ],
+              "min": 0.000003100688360735404,
+              "max": 0.007044351833782492
+            }
+          ]
+        }
+      ]
+    },
+    "interpretationLimit": "Hips/chest midpoint is a geometric torso proxy, not a calibrated center of mass. No numeric tipping/force claim is made."
+  }
+}

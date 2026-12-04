@@ -1,0 +1,66 @@
+{
+  "milestone": "P0 release integration recheck",
+  "reviewDate": "2026-12-03",
+  "reviewer": "/root/review_v2_release_policy",
+  "scope": "Bounded release integration and policy review; no creative, human, audio or final artifact grade.",
+  "verdict": "changes_required",
+  "files": {
+    "scripts/capture-middleware.mjs": "7e35d942212cf071658f8d2329399626b41dd89d8c7eab3da2c5beb7f90f5b77",
+    "scripts/lib/wildlife-v2-store.mjs": "e2f265894a365c86ddb395eadc499b14a9dcde9eb97d4bb24152a4155ad8e411",
+    "scripts/lib/wildlife-v2-policy.mjs": "80393ec636815bf292873967b2dcd7eb0c6b8a6f7a092177abfe7717e8a9effc",
+    "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+    "scripts/check-wildlife-v2.mjs": "5c01fef0adc790766d72a6a9b144c500631a66c616ec73e94398cd6b10bbc372",
+    "scripts/check-wildlife-v2-acceptance.mjs": "440b4ffbb974892fceecbd5c4edc0c828058c8774f966298e85d1b1a2c0bcfc9",
+    "scripts/check-wildlife-v2-store.mjs": "6009838afd4f8c2b2ac7cfdf860cd8b8bdfa1790ff186c3ef4fae9fb9d5df070"
+  },
+  "checks": {
+    "policy": "pass",
+    "positiveAcceptanceFixtures": "pass",
+    "storeRegression": "pass",
+    "concurrentReservationProbe": {
+      "statuses": [
+        200,
+        200
+      ],
+      "recordedCaptures": 1,
+      "expected": "one200,one400,onecomplete reservation"
+    },
+    "legacyBeginProbe": {
+      "status": 200,
+      "manifestChanged": true,
+      "ledgerState": "rendering",
+      "expected": "400 and byte-identical manifest"
+    }
+  },
+  "findings": [
+    {
+      "id": "RP01",
+      "severity": "high",
+      "file": "scripts/lib/wildlife-v2-store.mjs",
+      "line": 52,
+      "title": "Concurrent reservation check and save are not atomic",
+      "fix": "Serialize capture requests or protect ledger read-authorize-write with a per-root transaction lock. Regression: Promise.all(two begin requests) yields exactly one successful reservation."
+    },
+    {
+      "id": "RP02",
+      "severity": "high",
+      "file": "scripts/capture-middleware.mjs",
+      "line": 55,
+      "title": "Legacy begin can overwrite a reserved V2 run manifest",
+      "fix": "Reject begin whenever the run is already registered or its manifest already exists, regardless of Referer/protocol. Use exclusive-create and preserve existing bytes. Test a bare/non-v2 Referer and omitted protocol against a reserved run."
+    },
+    {
+      "id": "RP03",
+      "severity": "medium",
+      "file": "scripts/check-wildlife-v2.mjs",
+      "line": 28,
+      "title": "Release check validates review shape without registration/media/archive identity",
+      "fix": "Pass ledger to reviewErrors and recompute registered artifact bytes plus frozen source-archive hashes against candidate records. Generic regenerated provenance is not the candidate identity check."
+    }
+  ],
+  "limitations": [
+    "Isolated ignored temporary fixture only; no real ledger, media or source modified.",
+    "No public-network security or comprehensive adversarial audit.",
+    "Model and tool claims do not establish human readability, interest, listening, photorealism or ecological fidelity."
+  ]
+}

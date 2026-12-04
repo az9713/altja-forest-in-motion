@@ -3,16 +3,16 @@
   "algorithm": "SHA-256",
   "files": {
     ".gitattributes": {
-      "bytes": 114,
-      "sha256": "3223d9bd35c0585e3e2a18cf93b79952ecac388bf9da163a30b975cd6202cc3e"
+      "bytes": 229,
+      "sha256": "3cb6534ef842f5d3edd20a0228aff2b43a84a900158379a442003d25343b8d51"
     },
     ".github/workflows/verify.yml": {
       "bytes": 404,
       "sha256": "d19f6780c69d9c9ce876b7c0a6631e98c72c382b60656413adcd4d69ecefa4cd"
     },
     ".gitignore": {
-      "bytes": 190,
-      "sha256": "bbe3d02fddf61384c0a9318d139243323288460c6525c7492481f4ed56dde2b6"
+      "bytes": 228,
+      "sha256": "7479d5eb27b7f6086aba916b1ab4442cf3ff17f4c78097eddb64d67da5027ca1"
     },
     "ATTRIBUTION.md": {
       "bytes": 3434,
@@ -23,16 +23,16 @@
       "sha256": "bc054816952b69de834457c88a80c5c23e909544a4533c9b2a783d84affda71c"
     },
     "DEVELOPMENT-JOURNEY.html": {
-      "bytes": 946619,
-      "sha256": "dd07cf1404ccc46768fe49213c28349bcaa028cbb898ca5bb589eeb401f1f6dd"
+      "bytes": 946914,
+      "sha256": "ea8fdd417d34fae52caf8ad0362c8693eb1be08715d337eb62f9fadba76b5d16"
     },
     "LICENSE": {
       "bytes": 1090,
       "sha256": "bc510608253712a61cff80f3a27e4066e7cd7201706d6b54a56724482f79d798"
     },
     "README.md": {
-      "bytes": 17533,
-      "sha256": "31fd3671b6c026f42d1317696a8d63aa9963705fa9769770f979a002ff0f8606"
+      "bytes": 19854,
+      "sha256": "4af01f9b8a087a0ceede276b891f0cd166c6d560642648b709c8162c805ac3eb"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 1695,
@@ -125,6 +125,594 @@
     "artifacts/wildlife-quality-ledger.json": {
       "bytes": 9631,
       "sha256": "fdc2853d70a0a3792ff4106795325e266ad82c3f01ea4003e98d56bdb069bbfb"
+    },
+    "artifacts/wildlife-v2/baseline.json": {
+      "bytes": 1309,
+      "sha256": "7d911d46de094f1f8ce12b72e627339d3c5fe921c2fa2bd44296c6a97228352f"
+    },
+    "artifacts/wildlife-v2/browser-verification.json": {
+      "bytes": 1754,
+      "sha256": "02c70b41e33254d39c266dc968b7a3b5db26f9574df4ceebd52d65b806b42b32"
+    },
+    "artifacts/wildlife-v2/editorial-feedback.json": {
+      "bytes": 1413,
+      "sha256": "a9c4906a8dec84f5710fe65e928bc1c3887bcb34f2544c7ad1b757ec4207ea9a"
+    },
+    "artifacts/wildlife-v2/experiments/phase-lock-crouch/motion.js": {
+      "bytes": 8833,
+      "sha256": "2565c62959a74f49096eec941490bc4488b726e4d5d8b5daa7248c2f102f197b"
+    },
+    "artifacts/wildlife-v2/experiments/phase-lock-crouch/phase-lock-probe-C01.json": {
+      "bytes": 1518,
+      "sha256": "b1b474e11ef00ba043357a0b55ddad0b11a117b544f6ab7953e0210ee90fe887"
+    },
+    "artifacts/wildlife-v2/experiments/phase-lock-crouch/phase-lock-probe-C02.json": {
+      "bytes": 1559,
+      "sha256": "8a2becf39c4fa91df44325febd7552d5e6db139a743358b290117ae52946ff68"
+    },
+    "artifacts/wildlife-v2/experiments/phase-lock-crouch/phase-lock-probe-C03.json": {
+      "bytes": 1601,
+      "sha256": "bd904305d272be7134d3d0bf85328e2f151845a2a6f06b0b0ed44d66cebc011f"
+    },
+    "artifacts/wildlife-v2/experiments/staging-initial.js": {
+      "bytes": 3843,
+      "sha256": "4bfdf3e823b20520f72b2a8460e2d8951c5ab98288ab5ba22c3b403f5ceecbea"
+    },
+    "artifacts/wildlife-v2/ledger.json": {
+      "bytes": 187959,
+      "sha256": "186ddc44d3ef9f7763b5f923cd44e55760b46a00bff270acdb53c59812ef2634"
+    },
+    "artifacts/wildlife-v2/level-bank-probe-C03.json": {
+      "bytes": 2669,
+      "sha256": "d403e302530f5f925aae1154c387026b43ab305de6ded83dbc2330bf6abafd45"
+    },
+    "artifacts/wildlife-v2/native-motion.json": {
+      "bytes": 123504,
+      "sha256": "dc005326f5fcf9613ac91347dfaf0bbb6ceb45d5d08728224cfe060b51085cc7"
+    },
+    "artifacts/wildlife-v2/outcome.json": {
+      "bytes": 3854,
+      "sha256": "905b17abe38d6612165e5397a522ef7037d1217a23530b68746505c549848eba"
+    },
+    "artifacts/wildlife-v2/phase-lock-probe-C01.json": {
+      "bytes": 1503,
+      "sha256": "fce315abc69520aeb873c0199965995654b1c2dca5156225037ca255be66bf3e"
+    },
+    "artifacts/wildlife-v2/phase-lock-probe-C02.json": {
+      "bytes": 1544,
+      "sha256": "af926760f56d878341f180a9ee1dde0edf1c97e7e063aa6919d77fc38c3ebfd5"
+    },
+    "artifacts/wildlife-v2/phase-lock-probe-C03.json": {
+      "bytes": 2615,
+      "sha256": "c346af406966a20c846495ac6aa3df024acab7f2e6649127d0d369bfa102dd84"
+    },
+    "artifacts/wildlife-v2/phase-lock-probe.json": {
+      "bytes": 4311,
+      "sha256": "b993ff39e6a33a397bf2e303f5d485005008469f2428cb2928b021cae047684d"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/docs/wildlife/v2/contract.json": {
+      "bytes": 9781,
+      "sha256": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/scripts/capture-middleware.mjs": {
+      "bytes": 3786,
+      "sha256": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/scripts/encode-wildlife-v2.mjs": {
+      "bytes": 4546,
+      "sha256": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/scripts/lib/audit-wildlife-v2-trace.mjs": {
+      "bytes": 3877,
+      "sha256": "bd0d175fd640b04ab629ad5c2596f2f67f840731c3c4020fbacea9c720a2e598"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/scripts/lib/wildlife-v2-policy.mjs": {
+      "bytes": 14639,
+      "sha256": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/scripts/lib/wildlife-v2-store.mjs": {
+      "bytes": 3372,
+      "sha256": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/atmosphere.js": {
+      "bytes": 2247,
+      "sha256": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/audio.js": {
+      "bytes": 2491,
+      "sha256": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/capture-session.js": {
+      "bytes": 5762,
+      "sha256": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/foliage-geometry.js": {
+      "bytes": 975,
+      "sha256": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/main.js": {
+      "bytes": 13190,
+      "sha256": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/math.js": {
+      "bytes": 2546,
+      "sha256": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/preview-camera.js": {
+      "bytes": 930,
+      "sha256": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/preview-export.js": {
+      "bytes": 3684,
+      "sha256": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/seasons.js": {
+      "bytes": 16667,
+      "sha256": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/snow-geometry.js": {
+      "bytes": 2993,
+      "sha256": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/style.css": {
+      "bytes": 6094,
+      "sha256": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/water.js": {
+      "bytes": 4066,
+      "sha256": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-actors.js": {
+      "bytes": 6377,
+      "sha256": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-audio.js": {
+      "bytes": 2645,
+      "sha256": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-rig.js": {
+      "bytes": 11802,
+      "sha256": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-state.js": {
+      "bytes": 656,
+      "sha256": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-v2-contacts.js": {
+      "bytes": 1687,
+      "sha256": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-v2-motion.js": {
+      "bytes": 9031,
+      "sha256": "9eec2f8008314f18d4e9becb3bd274e0f1b86e5afd765c4632dcecba52525a13"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife.js": {
+      "bytes": 55,
+      "sha256": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a"
+    },
+    "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/world.js": {
+      "bytes": 15130,
+      "sha256": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/docs/wildlife/v2/contract.json": {
+      "bytes": 10658,
+      "sha256": "efd76d662c77dbaf1410e8bed454786563c71f40c86e8ed506822eaf0f13610a"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/index.html": {
+      "bytes": 3814,
+      "sha256": "be647cce3cc43538e543e1f826cc6edc0d8bdf3467d81f4826f1be9d92aea652"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/package-lock.json": {
+      "bytes": 44854,
+      "sha256": "beb5bac77278294dab722a991aa65bfcb3b148c650039648e82bb1881e96d00c"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/package.json": {
+      "bytes": 1605,
+      "sha256": "2c719da3686c9d0fa88006c30f2e8e4ee19a3e89e7fb3f6e5f450ae9beeaaad3"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/scripts/capture-middleware.mjs": {
+      "bytes": 5775,
+      "sha256": "9c2ee3b16ef36bdbab180788186c722a3902988f29094fd29360108b0c5372b3"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/scripts/encode-wildlife-v2.mjs": {
+      "bytes": 4546,
+      "sha256": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/scripts/lib/audit-wildlife-v2-trace.mjs": {
+      "bytes": 4444,
+      "sha256": "96529e88352a29afae3627c8181cce816ec31d982de7ef1d79977be4726cb22f"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/scripts/lib/wildlife-v2-policy.mjs": {
+      "bytes": 15924,
+      "sha256": "80393ec636815bf292873967b2dcd7eb0c6b8a6f7a092177abfe7717e8a9effc"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/scripts/lib/wildlife-v2-store.mjs": {
+      "bytes": 5109,
+      "sha256": "a83c7ed860b2d2ae6480b69f26ee5e00416d8d39cccad3933a7d2fdaeaf710e4"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/atmosphere.js": {
+      "bytes": 2247,
+      "sha256": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/audio.js": {
+      "bytes": 2491,
+      "sha256": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/capture-session.js": {
+      "bytes": 5849,
+      "sha256": "0caf4db4304682302b91566aefe6f282c0e9408f0e6656c587538d09ffbb6e82"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/foliage-geometry.js": {
+      "bytes": 975,
+      "sha256": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/main.js": {
+      "bytes": 13361,
+      "sha256": "83c75695c11e91227791865d0036e9a7fc3a034266fb5bd8121f75863b60455e"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/math.js": {
+      "bytes": 2546,
+      "sha256": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/preview-camera.js": {
+      "bytes": 930,
+      "sha256": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/preview-export.js": {
+      "bytes": 3684,
+      "sha256": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/seasons.js": {
+      "bytes": 16667,
+      "sha256": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/snow-geometry.js": {
+      "bytes": 2993,
+      "sha256": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/style.css": {
+      "bytes": 6094,
+      "sha256": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/water.js": {
+      "bytes": 4066,
+      "sha256": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/wildlife-actors.js": {
+      "bytes": 6876,
+      "sha256": "369d8d62e310e38724da1585fe259e567b49167f523473fa8a175f49bbc31fef"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/wildlife-audio.js": {
+      "bytes": 2645,
+      "sha256": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/wildlife-rig.js": {
+      "bytes": 11802,
+      "sha256": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/wildlife-state.js": {
+      "bytes": 656,
+      "sha256": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/wildlife-v2-contacts.js": {
+      "bytes": 1687,
+      "sha256": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/wildlife-v2-motion.js": {
+      "bytes": 10399,
+      "sha256": "917973cc49cd57b7c4859d3744034e096a0193e0fd32b1f965997501e12e0f6a"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/wildlife.js": {
+      "bytes": 55,
+      "sha256": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/src/world.js": {
+      "bytes": 15130,
+      "sha256": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+    },
+    "artifacts/wildlife-v2/sources/77c1776fac97eb7b831b80dacf09b7e7ebce6fabf45c09526704e2019300934a/vite.config.js": {
+      "bytes": 2020,
+      "sha256": "20736d121d693b3fdcdde50477bc94b778ed8d230ea29d900bc26fb8bf9800c3"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/docs/wildlife/v2/contract.json": {
+      "bytes": 9781,
+      "sha256": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/scripts/capture-middleware.mjs": {
+      "bytes": 3786,
+      "sha256": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/scripts/encode-wildlife-v2.mjs": {
+      "bytes": 4546,
+      "sha256": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/scripts/lib/audit-wildlife-v2-trace.mjs": {
+      "bytes": 3180,
+      "sha256": "804eb6746f41b04e17671353fa063357186f33ddad8803dc7ef10fcbb4c227fe"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/scripts/lib/wildlife-v2-policy.mjs": {
+      "bytes": 14639,
+      "sha256": "8a225d037b7701c8dc13e250b74545d3fb7b810ff1e6b0a8ee6ec12842a348f0"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/scripts/lib/wildlife-v2-store.mjs": {
+      "bytes": 3372,
+      "sha256": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/atmosphere.js": {
+      "bytes": 2247,
+      "sha256": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/audio.js": {
+      "bytes": 2491,
+      "sha256": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/capture-session.js": {
+      "bytes": 5762,
+      "sha256": "8c6dedfc652c6597a6d3e9600ac3ff83bdca28ccffe5ce9fbac54b837a16f2d0"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/foliage-geometry.js": {
+      "bytes": 975,
+      "sha256": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/main.js": {
+      "bytes": 13190,
+      "sha256": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/math.js": {
+      "bytes": 2546,
+      "sha256": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/preview-camera.js": {
+      "bytes": 930,
+      "sha256": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/preview-export.js": {
+      "bytes": 3684,
+      "sha256": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/seasons.js": {
+      "bytes": 16667,
+      "sha256": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/snow-geometry.js": {
+      "bytes": 2993,
+      "sha256": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/style.css": {
+      "bytes": 6094,
+      "sha256": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/water.js": {
+      "bytes": 4066,
+      "sha256": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/wildlife-actors.js": {
+      "bytes": 6377,
+      "sha256": "8187b4ef4b8b0d73ab713ce9a7d2901fc29d85184e91ea628bc3a0a3305fa9f2"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/wildlife-audio.js": {
+      "bytes": 2645,
+      "sha256": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/wildlife-rig.js": {
+      "bytes": 11802,
+      "sha256": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/wildlife-state.js": {
+      "bytes": 656,
+      "sha256": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/wildlife-v2-motion.js": {
+      "bytes": 5820,
+      "sha256": "6722e7a714e218bc8e4b848b470f2bdb2f6db242bc63f56ea2930f03d135fc23"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/wildlife.js": {
+      "bytes": 55,
+      "sha256": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a"
+    },
+    "artifacts/wildlife-v2/sources/7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920/src/world.js": {
+      "bytes": 15130,
+      "sha256": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/docs/wildlife/v2/contract.json": {
+      "bytes": 10658,
+      "sha256": "efd76d662c77dbaf1410e8bed454786563c71f40c86e8ed506822eaf0f13610a"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/scripts/capture-middleware.mjs": {
+      "bytes": 3786,
+      "sha256": "52f54355db80848f9f9acca9ad92fee4cf76fbabf9921fdb3b865d05595e1f2c"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/scripts/encode-wildlife-v2.mjs": {
+      "bytes": 4546,
+      "sha256": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/scripts/lib/audit-wildlife-v2-trace.mjs": {
+      "bytes": 4310,
+      "sha256": "1ed0403f66dd74c9878a96128d8623fe99627f81a12d84d92c1c2dfa0624b21c"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/scripts/lib/wildlife-v2-policy.mjs": {
+      "bytes": 15657,
+      "sha256": "2c76926b620389b29a3f61a5f276a98056eecda4618ccccd7804dcadae02dc7b"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/scripts/lib/wildlife-v2-store.mjs": {
+      "bytes": 3372,
+      "sha256": "8d5c06e6abbeca21b6129b77bcf6368165a848edcf9b83b7319ed26759bbd8d9"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/atmosphere.js": {
+      "bytes": 2247,
+      "sha256": "f9351352ee176fc30adc03ac401261d589473aa61e3393054ef3d6d00aad25a2"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/audio.js": {
+      "bytes": 2491,
+      "sha256": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/capture-session.js": {
+      "bytes": 5903,
+      "sha256": "04b305c8f0ef8b8a417647a76c63680292817bbc673849da4f246e5c42d29224"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/foliage-geometry.js": {
+      "bytes": 975,
+      "sha256": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/main.js": {
+      "bytes": 13190,
+      "sha256": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/math.js": {
+      "bytes": 2546,
+      "sha256": "47f7b8f97a48a512234a87860220f8b04a665b4ae407481ab1f34c4192daee30"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/preview-camera.js": {
+      "bytes": 930,
+      "sha256": "83323e47a600dbc2131c13438f7877b8fbcf0994dd0b6d140cf2ec31567851e0"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/preview-export.js": {
+      "bytes": 3684,
+      "sha256": "79f949957210c0e85fd0e176b8407e7b0db62b7c37bc22602fb8bd40936e7827"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/seasons.js": {
+      "bytes": 16667,
+      "sha256": "d78e1790c8fe9421d4fd705cffc4e20bbdb4c05ded6c4e0933815da1cae6890f"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/snow-geometry.js": {
+      "bytes": 2993,
+      "sha256": "36a141493f74f2911e84eb68eee6962ae13932caabbff0fedf7f92ac16c3634e"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/style.css": {
+      "bytes": 6094,
+      "sha256": "d66a7d00d7bc08e46905000ec9d55b508858187222a9f83bfb3737f3a70d7b62"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/water.js": {
+      "bytes": 4066,
+      "sha256": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/wildlife-actors.js": {
+      "bytes": 6418,
+      "sha256": "ccfcad93127452ab6d36c6651c4b8f608e1dfbba00d88f6af6071bd64cee5340"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/wildlife-audio.js": {
+      "bytes": 2645,
+      "sha256": "22336b17a963b486a993890fba2b6394b216dacfad95bbd69bfa88040797f580"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/wildlife-rig.js": {
+      "bytes": 11802,
+      "sha256": "f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/wildlife-state.js": {
+      "bytes": 656,
+      "sha256": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/wildlife-v2-contacts.js": {
+      "bytes": 1687,
+      "sha256": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/wildlife-v2-motion.js": {
+      "bytes": 10271,
+      "sha256": "7a75c1bf834a81d1f42ff2f8ae2cc4e167da0ca1ff17f8f0eef11c87e33dadd3"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/wildlife.js": {
+      "bytes": 55,
+      "sha256": "fcddc819a1487845623ed8fc8f3421de9aff150bd92e6f166c8c061b9118bb5a"
+    },
+    "artifacts/wildlife-v2/sources/9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c/src/world.js": {
+      "bytes": 15130,
+      "sha256": "d41d1cc71913f11d63058af23836335cec6cbda33e5bb8f106535cf94ec19406"
+    },
+    "artifacts/wildlife-v2/staging-deer-wood.json": {
+      "bytes": 16398,
+      "sha256": "227a11957ae6b0c03a06139942d1a24e7ec60287cb4b3385f962ae53cf38d0e6"
+    },
+    "artifacts/wildlife-v2/staging-deer.json": {
+      "bytes": 13315,
+      "sha256": "1368100d56496579f206bc2146a905c49252650dc86f155231ceb0ba7fe076cf"
+    },
+    "artifacts/wildlife-v2/staging-fox-initial.json": {
+      "bytes": 22929,
+      "sha256": "39e87b0850a7e4daf05cff891bfec50e7a2e25e65e13a81e78157b4f0ed5309c"
+    },
+    "artifacts/wildlife-v2/v2-c01-a/capture.json": {
+      "bytes": 817556,
+      "sha256": "619d3406474d041fab0e0be6d9182a638334383b23972b950bda71e9cfb16495"
+    },
+    "artifacts/wildlife-v2/v2-c01-a/media.json": {
+      "bytes": 2158,
+      "sha256": "df86227a691ecf6f51fa29760344e954fd33b82cb059679a5a6db30455ec6ca4"
+    },
+    "artifacts/wildlife-v2/v2-c01-a/motion-audit.json": {
+      "bytes": 869,
+      "sha256": "3f03f27678f95be7bed82bc8b9c7948013e03950b9f394623a65804b3354698a"
+    },
+    "artifacts/wildlife-v2/v2-c01-b/capture.json": {
+      "bytes": 832922,
+      "sha256": "5ce782f261ddd88457be6dc61fa0cae148de3409087ee807755c358f3f8acbb7"
+    },
+    "artifacts/wildlife-v2/v2-c01-b/media.json": {
+      "bytes": 2158,
+      "sha256": "1c7335a544687c3f6e71fab351a1b13a5b4b7dc4a082a5a53e466db955bef1ed"
+    },
+    "artifacts/wildlife-v2/v2-c01-b/motion-audit.json": {
+      "bytes": 1417,
+      "sha256": "d8d73f4b2e0114d96301439cfdcf0eea69ba0f4d56d409d89d2cb9097c2491b8"
+    },
+    "artifacts/wildlife-v2/v2-c01-b/support-views.json": {
+      "bytes": 18268,
+      "sha256": "f6dbb72c9d05737149c4c18e9b292f174c57b8ea8f6cdb63425640d8a6ed90a3"
+    },
+    "artifacts/wildlife-v2/v2-c02-a/capture.json": {
+      "bytes": 834021,
+      "sha256": "510389bc7100b5892b3633212b8199f05ad036a3bf9f6e7a2f0bd8b29cff39c3"
+    },
+    "artifacts/wildlife-v2/v2-c02-a/media.json": {
+      "bytes": 2158,
+      "sha256": "1088190c019ed617bb042eea06d34588e5c7fe2ce07d7fb54566e91e37e3e23b"
+    },
+    "artifacts/wildlife-v2/v2-c02-a/motion-audit.json": {
+      "bytes": 1439,
+      "sha256": "7fc8fb8f1fcd869f152b562d428de8fe0b3586404fd1e8743efbc591a7c5cfad"
+    },
+    "artifacts/wildlife-v2/v2-c03-a/capture.json": {
+      "bytes": 888253,
+      "sha256": "7a28323d5cd5854ed35f2fb4877ac1f298fbe8d119bfcdb715ae878e5941f769"
+    },
+    "artifacts/wildlife-v2/v2-c03-a/media.json": {
+      "bytes": 2158,
+      "sha256": "a3bce856f4771eb44be4e18426c4be0373af2a5a8ed94e5c64a20cb3cf26004a"
+    },
+    "artifacts/wildlife-v2/v2-c03-a/motion-audit.json": {
+      "bytes": 1484,
+      "sha256": "9dda67a57b93d7269fd9ae4589b15d56e4e3c8933e38d7b0a365afaf57f92ea9"
+    },
+    "artifacts/wildlife-v2/v2-c03-b/capture.json": {
+      "bytes": 1013019,
+      "sha256": "420a4d7e953057e41ab70cb12ec9fbcdf53dd7610c68adfb00051bf3f3458faa"
+    },
+    "artifacts/wildlife-v2/v2-c03-b/media.json": {
+      "bytes": 2158,
+      "sha256": "a1b44b81cec1f174ed35b904c5b0eac466e74ba88eccbb293f8ba160c9b4d132"
+    },
+    "artifacts/wildlife-v2/v2-c03-b/motion-audit.json": {
+      "bytes": 2039,
+      "sha256": "f6270141ab7dbc56dfde37c9e3cc95a3be79f5b712c52bc99e5e02ad6da0133e"
+    },
+    "artifacts/wildlife-v2/v2-c03-b/support-views.json": {
+      "bytes": 68122,
+      "sha256": "ba4201ac345de9f3db23de27c9cd1e3f62f580265ffb95560d7b3d087c946864"
+    },
+    "artifacts/wildlife-v2/v2-c03-c/capture.json": {
+      "bytes": 1014724,
+      "sha256": "5fda4f02906f006a028849537c4d1c50e674cea0c2709640550c2b0fcb02946b"
+    },
+    "artifacts/wildlife-v2/v2-c03-c/media.json": {
+      "bytes": 2158,
+      "sha256": "e233d50f8f3e1439af3ca87127a4433568275414770d9b4f7e9474a455f7a6d3"
+    },
+    "artifacts/wildlife-v2/v2-c03-c/motion-audit.json": {
+      "bytes": 2071,
+      "sha256": "bf051618dc9a0e0422131fb5f9d371c6003d8e6f5b9a39ef82a3e12f23ac3246"
+    },
+    "artifacts/wildlife-v2/v2-c03-c/support-views.json": {
+      "bytes": 91411,
+      "sha256": "0fffeafc6b57113902b0857894496bc8c30d74e54f3171ace21b16eb62de8e50"
     },
     "artifacts/wildlife/m01/clearing-probe.jpg": {
       "bytes": 417175,
@@ -926,17 +1514,157 @@
       "bytes": 2630,
       "sha256": "d7c45436aade3dc4a555fa21cac7b9726d03557ff86ca67e18f3b9fa508182ae"
     },
+    "docs/wildlife/v2/PLAN.md": {
+      "bytes": 2143,
+      "sha256": "f245d8b89ae1b7a53e325c040cd768db144c4a4cc1c8712f88e80b143426448e"
+    },
+    "docs/wildlife/v2/contract.json": {
+      "bytes": 10658,
+      "sha256": "efd76d662c77dbaf1410e8bed454786563c71f40c86e8ed506822eaf0f13610a"
+    },
+    "docs/wildlife/v2/journey.md": {
+      "bytes": 18345,
+      "sha256": "bd0fbd1b7c2a720d518e6d92f17c74f6687db7744fbea9debac6fa43877660f9"
+    },
+    "docs/wildlife/v2/review.schema.json": {
+      "bytes": 5361,
+      "sha256": "0ffc903a152fa7d9c96a94c50b7d39c79826d3f8991e32552073adcac60f2cd1"
+    },
+    "docs/wildlife/v2/reviews/c01-a-model.json": {
+      "bytes": 11860,
+      "sha256": "83fd57b7744733018ee94eebd36dff5e2b1814d0cfc420dae38202b7a67e3117"
+    },
+    "docs/wildlife/v2/reviews/c01-a-model.md": {
+      "bytes": 6797,
+      "sha256": "381ddab54a797216cf4767f1c14544a98254e6af4ef660ee796c0c2f8512393a"
+    },
+    "docs/wildlife/v2/reviews/c01-a-tool.json": {
+      "bytes": 3238,
+      "sha256": "87737f1213fea6550e42b8059022a6be3c310661d1aca5b2b41954afd739b070"
+    },
+    "docs/wildlife/v2/reviews/c01-b-model.json": {
+      "bytes": 14839,
+      "sha256": "1ddcefdc79e1ce3bcef62ee14e45a3e97dafa3e4a94b19c47ae36d6ee34f7b09"
+    },
+    "docs/wildlife/v2/reviews/c01-b-model.md": {
+      "bytes": 2692,
+      "sha256": "f14b55c050b5230619a284fdf80bb415de86fbc449d9fafa2139c21f4dd4bc8a"
+    },
+    "docs/wildlife/v2/reviews/c01-b-support-recheck.json": {
+      "bytes": 28958,
+      "sha256": "f0a628755b7ed99d9665e760ca470a958df6862970e70c38feac1734fbfa4a9e"
+    },
+    "docs/wildlife/v2/reviews/c01-b-support-recheck.md": {
+      "bytes": 2447,
+      "sha256": "b9a351833ca764fe63f4c9455312648f7424b0d0ac95c94c9d813ff0d8678689"
+    },
+    "docs/wildlife/v2/reviews/c02-a-model.json": {
+      "bytes": 10620,
+      "sha256": "34be6b78fc299883e07de03341c69c656c4f0c019d5dc19a1f659826f75f5fc7"
+    },
+    "docs/wildlife/v2/reviews/c02-a-model.md": {
+      "bytes": 3157,
+      "sha256": "b0d5fc87c775a098882f73a0dae4c443028f6b2fdbcf57ec2dc7e8617a18c2a9"
+    },
+    "docs/wildlife/v2/reviews/c03-a-model.json": {
+      "bytes": 11429,
+      "sha256": "a5696059b6f5737ee251d334353732b8c65ff8a4818c0f9641fd4155c677bc1a"
+    },
+    "docs/wildlife/v2/reviews/c03-a-model.md": {
+      "bytes": 3620,
+      "sha256": "d323dd86de6a40956d4072b0747c2ba0d15cfab6a2cfbe216eb0fbad43e04e2b"
+    },
+    "docs/wildlife/v2/reviews/c03-a-rest-tool.json": {
+      "bytes": 3344,
+      "sha256": "997f782e79fc85c74a5add11c19cc7e2727415b48114883c01c09d3389cea314"
+    },
+    "docs/wildlife/v2/reviews/c03-b-model.json": {
+      "bytes": 11708,
+      "sha256": "c5b2d9e4f4d9da4b3927a186c33e8a1b82f3a75e3a40c927676dcceee656b8c3"
+    },
+    "docs/wildlife/v2/reviews/c03-b-model.md": {
+      "bytes": 4823,
+      "sha256": "3e00321b330bbaa005938342b23ad2bb7613894cfbc68fbff158811946124807"
+    },
+    "docs/wildlife/v2/reviews/c03-b-staging.json": {
+      "bytes": 6137,
+      "sha256": "6e80cd1afc23bd744c5c2c18c3cd2f2080cd8df94c5eaeaecb2d22bd0a85e802"
+    },
+    "docs/wildlife/v2/reviews/c03-b-support-recheck.json": {
+      "bytes": 6645,
+      "sha256": "dcc75365ea52f9b43d501185203f58563a9edf303d502055480282c4ff146c5b"
+    },
+    "docs/wildlife/v2/reviews/c03-b-support-recheck.md": {
+      "bytes": 2681,
+      "sha256": "1cb3b1848303874cf09b311b590cbf2c9f8b66fc74b0d9737129304445d91ce2"
+    },
+    "docs/wildlife/v2/reviews/c03-b-tool.json": {
+      "bytes": 2941,
+      "sha256": "4df59849f733815d49c477b84118199b5f092f51123709c1b40740cc3a1dd5cf"
+    },
+    "docs/wildlife/v2/reviews/c03-c-model.json": {
+      "bytes": 16751,
+      "sha256": "29507b687567758f9e6a26c73804909edcde98ea1449892c61649a40db25dcd6"
+    },
+    "docs/wildlife/v2/reviews/c03-c-model.md": {
+      "bytes": 5171,
+      "sha256": "ddf47fac92510b331a2655aa9a3d9106465af5d062783d46701db7d6b28e11c0"
+    },
+    "docs/wildlife/v2/reviews/c03-c-tool.json": {
+      "bytes": 2945,
+      "sha256": "ff96cd451a490d6ae6eec011b9ce6bbbeb5d574ca7cf74b07524516d45a6a488"
+    },
+    "docs/wildlife/v2/reviews/p0-protocol-recheck.json": {
+      "bytes": 3054,
+      "sha256": "f034627d53fdf47add8369dd306fb208809dd57771b7f92a3ee2df684a07a0e3"
+    },
+    "docs/wildlife/v2/reviews/p0-protocol-recheck.md": {
+      "bytes": 1420,
+      "sha256": "5a4fc321c8c69f85d62df984ed5c06a913240b28293c55e2edcb8433286ed536"
+    },
+    "docs/wildlife/v2/reviews/p0-protocol.json": {
+      "bytes": 4426,
+      "sha256": "3a2527d6b0716ef5408c44aee70a089a80bf58f5d8e2d5976232c7b34f6db431"
+    },
+    "docs/wildlife/v2/reviews/p0-protocol.md": {
+      "bytes": 2882,
+      "sha256": "4977913846bc015eac9196ae7f82176236ab6138d91fb4c32f06c18fe83cc20e"
+    },
+    "docs/wildlife/v2/reviews/p0-release-final.json": {
+      "bytes": 1814,
+      "sha256": "3d5a1cc7932176a18004057d88597fc04de5b68634cd8be8df4d9930d0463e66"
+    },
+    "docs/wildlife/v2/reviews/p0-release-final.md": {
+      "bytes": 2676,
+      "sha256": "f5b4b79d2d591875672cdefcbe351f19ca938ec4cdcbf3f5fa2bd69716fedd9b"
+    },
+    "docs/wildlife/v2/reviews/p0-release-recheck.json": {
+      "bytes": 3137,
+      "sha256": "182ed33a9e4e5ca0e2e6a09c5e3d2a82719e10bea9ef83826baeadfef8c337ad"
+    },
+    "docs/wildlife/v2/reviews/p0-release-recheck.md": {
+      "bytes": 3495,
+      "sha256": "4f41bad401613441ac14ebbf4bbbe4475c92193d7139df99bdcff1c3ae6eb3f2"
+    },
+    "docs/wildlife/v2/reviews/p0-release-verified.json": {
+      "bytes": 2010,
+      "sha256": "b99e927f78bbec9052a9821bcf64ce967ef4aa000b178e775ab8c5f6ad51c175"
+    },
+    "docs/wildlife/v2/reviews/p0-release-verified.md": {
+      "bytes": 2525,
+      "sha256": "1e25e26407b8b482a5a0ddb7eea9b4ee34feee8e542181a78561f5e2ff4a5583"
+    },
     "index.html": {
-      "bytes": 3743,
-      "sha256": "06020c6a0d80afa081a34f1d7ff988694fac815677b7fffea69f056392af6eee"
+      "bytes": 3814,
+      "sha256": "be647cce3cc43538e543e1f826cc6edc0d8bdf3467d81f4826f1be9d92aea652"
     },
     "package-lock.json": {
       "bytes": 44854,
       "sha256": "beb5bac77278294dab722a991aa65bfcb3b148c650039648e82bb1881e96d00c"
     },
     "package.json": {
-      "bytes": 1345,
-      "sha256": "9d241be952220c764670b68ea47308fecaa2e097cb0160e5b7616b53674d0c37"
+      "bytes": 1605,
+      "sha256": "2c719da3686c9d0fa88006c30f2e8e4ee19a3e89e7fb3f6e5f450ae9beeaaad3"
     },
     "public/.nojekyll": {
       "bytes": 0,
@@ -947,8 +1675,12 @@
       "sha256": "2d57aff4f324bb591bf4b7915b0cae2f30d786308cc5eba37742eb441fbfea7d"
     },
     "public/DEVELOPMENT-JOURNEY-3.html": {
-      "bytes": 3710243,
-      "sha256": "3866b8fc81a4f6d2639e6b252dfa51852e6a6f0279fc437fdd8061d1ec577d0e"
+      "bytes": 3716239,
+      "sha256": "57528250092fcf46910e2450cc36f0d88b085300b1f596fd7fc8e1e9861e2238"
+    },
+    "public/DEVELOPMENT-JOURNEY-4.html": {
+      "bytes": 502873,
+      "sha256": "08844c4e1d69f165a7bf89da6547b43fe33983ebad9ced0e83143cb9920cc9b3"
     },
     "public/assets/bark.webp": {
       "bytes": 1585682,
@@ -1262,6 +1994,166 @@
       "bytes": 14002035,
       "sha256": "a6956a2a87b2745585212b1a9a315bcf89c4b9932e1143d891575c46987c4214"
     },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-00.jpg": {
+      "bytes": 357698,
+      "sha256": "76620d74990fd03540bcdfb01a9f165b4ee8866754b6c795dbe4f5166bef48ff"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-01.jpg": {
+      "bytes": 346498,
+      "sha256": "a321b6971e143f91b2860664c9bfa97537f2ec8c1138590de47c5904dec516dd"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-02.jpg": {
+      "bytes": 367610,
+      "sha256": "c3dec6aa75617b06bca8b33987d472f50aba5e83ce94e661a176d9b98dc2bf68"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-03.jpg": {
+      "bytes": 330386,
+      "sha256": "9f106379b60a3f79fb06be320c90601b76de848ec6e1325d75a7f0bf81ef28bc"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-04.jpg": {
+      "bytes": 368420,
+      "sha256": "8a20f084df2c5887a84c784a5622d9bb684ab94177df85c688b8627a6e5d1824"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-05.jpg": {
+      "bytes": 303177,
+      "sha256": "1bf41f5ded1cdded072168e0c4f0a3a44e49a7640d9aceb3e282d1430c9f5471"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-06.jpg": {
+      "bytes": 374751,
+      "sha256": "7d98fafb1e28149129ceb02516daa80e648ebcd6fdf8ce24dfcf69b85c8bb570"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-07.jpg": {
+      "bytes": 289290,
+      "sha256": "97c5b893f89cdc91302e4e15344155354fe7491fce75f5f5aca958d1f40b3dee"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-08.jpg": {
+      "bytes": 376162,
+      "sha256": "93ccf1211ddedaa24edbfeed74e7ea3462abc82c5bde05550dbc925df28237cf"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-09.jpg": {
+      "bytes": 290016,
+      "sha256": "6f7c7a1484a243ed428dc6d23dae7b455081bd2defd4066895cbd6e110172dfa"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-10.jpg": {
+      "bytes": 375889,
+      "sha256": "bbd88749162c843b3c7344ba7a6bb1e44da6dc565ecc587379f1866442c2e1c6"
+    },
+    "public/media/wildlife-v2/diagnostics/c01-b-foot-11.jpg": {
+      "bytes": 290930,
+      "sha256": "762f3492c669a908cba87476163becd6c05cd80bd864ccc3504fd44aaa0783e8"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-b-support-0.jpg": {
+      "bytes": 413550,
+      "sha256": "5b3ee6938800dbc1dbbb82139baeb0cfbd33cc8b8cb4c07f2bf9a18bae38fb17"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-b-support-1.jpg": {
+      "bytes": 423825,
+      "sha256": "331b8fca97633503d10556209ef6c7077b9083d1a82584cfc52d42dbd508157d"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-b-support-2.jpg": {
+      "bytes": 370013,
+      "sha256": "10f8427356f8b1c08620e475f8ff6450bbf63a3a71930b69809a5f408e5f688d"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-b-support-3.jpg": {
+      "bytes": 372279,
+      "sha256": "19b27c8cebcc12315b931df872069bac9b1d65f299777e01251737f658396a43"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-b-support-4.jpg": {
+      "bytes": 376094,
+      "sha256": "01b28feb28113f52ecb4bd780e28f348810ddd591abf9c86614a234de70ff08e"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-b-support-5.jpg": {
+      "bytes": 373840,
+      "sha256": "539e87c3966d010c56a8a476e31af3c04e5727ab52fd1722be7a36a6ace4b3ca"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-shells-off.jpg": {
+      "bytes": 373138,
+      "sha256": "425e1dd46e7f25cb5f2dca399b87cc69c9f31f5f42d436fdcfe2bdfbfa4f5e27"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-shells-on.jpg": {
+      "bytes": 374431,
+      "sha256": "a378f82a71bae73780bcbb04aff32bc4c0fc27ad82da246d9b5665dc90e3e266"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-support-0.jpg": {
+      "bytes": 355549,
+      "sha256": "c7c510bdd1ab5c15e30b6886ea5e2defed8d62667481be97e6bcb70a70a140af"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-support-1.jpg": {
+      "bytes": 351280,
+      "sha256": "a353a625a6d75e258cf29e9a402dc3960d71c7b47e0e74c699b8a6cecb4f9ce1"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-support-2.jpg": {
+      "bytes": 354176,
+      "sha256": "e1630185b1ab4f612b3835cb4dfb975bfd42ef36144d5a9d0abf3aaa2bc68865"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-support-3.jpg": {
+      "bytes": 350991,
+      "sha256": "f4cb88e51d9e79ea08842f38e36a8a6d6e0517b3627c8aaf20e18ab97dd394e9"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-support-4.jpg": {
+      "bytes": 372540,
+      "sha256": "5fb065b9cdbf8ba3cd442e922130070f604b936c95e6ac060eafd0ad805fc40a"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-support-5.jpg": {
+      "bytes": 373197,
+      "sha256": "af7b53d68cdf82ff117c120088be9e56b0c1e55454c13aa5ef545498bba09354"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-support-6.jpg": {
+      "bytes": 373138,
+      "sha256": "425e1dd46e7f25cb5f2dca399b87cc69c9f31f5f42d436fdcfe2bdfbfa4f5e27"
+    },
+    "public/media/wildlife-v2/diagnostics/c03-c-support-7.jpg": {
+      "bytes": 388561,
+      "sha256": "1797d0c5a1d032660466d1486da380944185d697721ca096fc9a012ffb34fbb2"
+    },
+    "public/media/wildlife-v2/v2-c01-a.jpg": {
+      "bytes": 401517,
+      "sha256": "769d48b7b877792739a4e67fb35f137304775cc96d25015204f72b442a39a181"
+    },
+    "public/media/wildlife-v2/v2-c01-a.mp4": {
+      "bytes": 10290295,
+      "sha256": "c04c188bf727721d3561c5a2f666551ff8a91f061d70c228cf43ab31b905f5db"
+    },
+    "public/media/wildlife-v2/v2-c01-b.jpg": {
+      "bytes": 401636,
+      "sha256": "837c0c8c649686367523f55fc995d5d5904a4255035bc36cc6bf9af6063dc9c9"
+    },
+    "public/media/wildlife-v2/v2-c01-b.mp4": {
+      "bytes": 10285292,
+      "sha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431"
+    },
+    "public/media/wildlife-v2/v2-c02-a.jpg": {
+      "bytes": 401270,
+      "sha256": "68c2b879620fb618a2574d6eb632c957dbfade72309dc1cb255e63fc55c9c250"
+    },
+    "public/media/wildlife-v2/v2-c02-a.mp4": {
+      "bytes": 10274399,
+      "sha256": "3c060aafdf3ebd2468f7948904e978bc33609ab05e16c66ece0109cafe39c7c3"
+    },
+    "public/media/wildlife-v2/v2-c03-a.jpg": {
+      "bytes": 401364,
+      "sha256": "39f8ba0b94f7bf71c97715e28caa60f2a5a8f86da8444d3935e7e20a37fa887e"
+    },
+    "public/media/wildlife-v2/v2-c03-a.mp4": {
+      "bytes": 10274256,
+      "sha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf"
+    },
+    "public/media/wildlife-v2/v2-c03-b.jpg": {
+      "bytes": 401203,
+      "sha256": "d3b085215ced3fb9636d8205695a605dddc054a535e2ef2d7dcd6b8ffc72867e"
+    },
+    "public/media/wildlife-v2/v2-c03-b.mp4": {
+      "bytes": 10273207,
+      "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436"
+    },
+    "public/media/wildlife-v2/v2-c03-c.jpg": {
+      "bytes": 401300,
+      "sha256": "e9d2eb429d12f860c5218f1d8a0d7f431d62c208e6dfb0f8b745decc026e0ed7"
+    },
+    "public/media/wildlife-v2/v2-c03-c.mp4": {
+      "bytes": 10276693,
+      "sha256": "eadb79d1bf14a0737b5fa082651fbf3e1460322b5123eda00a1fbc22fdaa8ae4"
+    },
     "public/preview.html": {
       "bytes": 4051,
       "sha256": "351283a6997451331b188fdbffd1e75ea1d2bf74563406e2f9df772cada94a24"
@@ -1270,17 +2162,29 @@
       "bytes": 5010,
       "sha256": "643751e7da62a9e99da93d5fdb8aac4edf79d43b7d4ab6caab5988219c023beb"
     },
+    "public/wildlife-brief-and-rubric-v2.html": {
+      "bytes": 385510,
+      "sha256": "6d6570dac2eed788c5231886209e5c88f3d2a90ccd9b229234e0b9a3b270f8d8"
+    },
     "public/wildlife-brief-and-rubric.html": {
       "bytes": 47024,
       "sha256": "f53b74a57309a276aad18f4cdc16c3b712745a5f414979895d1ffa319be736b5"
     },
     "public/wildlife-reflections-and-plan.html": {
-      "bytes": 426664,
-      "sha256": "b5375cb0d06a15ed476c15045591d1c31aadd5d9f3b21db0a054d8288b114ea1"
+      "bytes": 426940,
+      "sha256": "4cab6b44cd9fc8f8b30b9cf7aab35e65da54f55eb79914fbad10cfed2893e3a5"
+    },
+    "public/wildlife-v2-review.html": {
+      "bytes": 380373,
+      "sha256": "5f14693615b1dbe8d411cbfbbdb483869e347fcb2a47de5ccfdf90eae13424ca"
     },
     "scripts/analyze-season-frames.mjs": {
       "bytes": 1323,
       "sha256": "cb4c236103a76ca2b5d312c9e42f214b6c15c73e4a57c94cf00fe35fc320bbab"
+    },
+    "scripts/audit-native-motion.mjs": {
+      "bytes": 2895,
+      "sha256": "9b7fe8ffd4354d62b94a9bc0c8ef59e53909fa72c4c088c3cd29425f5af8a572"
     },
     "scripts/audit-wildlife-media.mjs": {
       "bytes": 2558,
@@ -1290,17 +2194,33 @@
       "bytes": 3831,
       "sha256": "ad62eb760997868517ed7907ca50dca000f5e44b58ece8d3b31f3e54ecb3e59e"
     },
+    "scripts/build-v2-contacts.mjs": {
+      "bytes": 1566,
+      "sha256": "f168155097e9b20398b90c7fc93fea2174a00fdbc4b8281462dcf8d4316d567a"
+    },
     "scripts/build-wildlife-journey.mjs": {
       "bytes": 12363,
       "sha256": "59f838c263ba65c047a6d9cd921449e53930cc3c3810383b8c56bd698e3cb2f8"
     },
     "scripts/build-wildlife-reflections.mjs": {
-      "bytes": 9475,
-      "sha256": "540b6d73ba78dad218580ccd43f6531ba4bbf7fe97ea0d581763b82e8f261507"
+      "bytes": 9751,
+      "sha256": "9aa1b2890f8b770bdf1172bd651a71dc324ea6c27134663a0d4b4e775094c83b"
+    },
+    "scripts/build-wildlife-v2-journey.mjs": {
+      "bytes": 5512,
+      "sha256": "c48bc20f02730f9459dbaab83c9d626fd3aebcdfbed88472c9ea81c38371b872"
+    },
+    "scripts/build-wildlife-v2-review.mjs": {
+      "bytes": 8618,
+      "sha256": "649951d7e6b376e927fa98e2d35f2a06594b0edd9ec312943db0f3bb889b4e4c"
+    },
+    "scripts/build-wildlife-v2.mjs": {
+      "bytes": 8822,
+      "sha256": "d51fda33c25277aaebc8163d85d547cbdf6f93b87a90b503d024eeffbdcda666"
     },
     "scripts/capture-middleware.mjs": {
-      "bytes": 2920,
-      "sha256": "020f3fd28d9db0a54e633953435c196ac003e18aa28c1cd061d586bdd5cfa3bf"
+      "bytes": 5775,
+      "sha256": "9c2ee3b16ef36bdbab180788186c722a3902988f29094fd29360108b0c5372b3"
     },
     "scripts/check-assets.mjs": {
       "bytes": 697,
@@ -1322,6 +2242,18 @@
       "bytes": 1589,
       "sha256": "f171ab9fb767191b4c500fba3a49bd5b15b48567c7be4ded59b1532de399c954"
     },
+    "scripts/check-wildlife-v2-acceptance.mjs": {
+      "bytes": 6110,
+      "sha256": "440b4ffbb974892fceecbd5c4edc0c828058c8774f966298e85d1b1a2c0bcfc9"
+    },
+    "scripts/check-wildlife-v2-store.mjs": {
+      "bytes": 7974,
+      "sha256": "e6dbc277bfeba34ced91af2e7fb9047a6a71f3d5f2c19ade3e1fe5112c273b2f"
+    },
+    "scripts/check-wildlife-v2.mjs": {
+      "bytes": 6715,
+      "sha256": "2111cc675efd2eb426100a931915ec6927c6eca08023e9aaf2fdbfd9eb4f81d1"
+    },
     "scripts/check-wildlife.mjs": {
       "bytes": 3353,
       "sha256": "66d7e88c7b99dc0c8f7733dffb0c37e818b4f888cf0b7c0c0a57edeae84757e6"
@@ -1329,6 +2261,10 @@
     "scripts/encode-seasons.ps1": {
       "bytes": 1358,
       "sha256": "ac0fc11cc77c89921713925bb5a9f8202c5071dc587d0ea37a3c977e1c5c2360"
+    },
+    "scripts/encode-wildlife-v2.mjs": {
+      "bytes": 3925,
+      "sha256": "ce7684a3c12898d6a445418b7dd1b6f6163b4a6ceb7012c10fcd5d4a5475ce91"
     },
     "scripts/encode-wildlife.ps1": {
       "bytes": 1814,
@@ -1338,21 +2274,45 @@
       "bytes": 3577,
       "sha256": "14d4c082127786718aa5a16a493eeddd2a9f04acad23c9a2607c7051519cee44"
     },
+    "scripts/lib/audit-wildlife-v2-trace.mjs": {
+      "bytes": 4444,
+      "sha256": "96529e88352a29afae3627c8181cce816ec31d982de7ef1d79977be4726cb22f"
+    },
+    "scripts/lib/wildlife-v2-policy.mjs": {
+      "bytes": 16009,
+      "sha256": "4ddcbc70bde58154e31bd2c2d0f43606b0fc54a27c4f9abba86c836f665bfdf6"
+    },
+    "scripts/lib/wildlife-v2-store.mjs": {
+      "bytes": 6692,
+      "sha256": "37a45500b2116bac8a6981937ae5ac5403dcc2258b9d5ebb9ba53838c3e3c6ce"
+    },
     "scripts/prepare-assets.mjs": {
       "bytes": 1548,
       "sha256": "5b7a66a67a2b502163df3bd6be16bae612f3196cc5898dabf71e4e4c6045d426"
+    },
+    "scripts/probe-v2-motion.mjs": {
+      "bytes": 3857,
+      "sha256": "5e8e360525150c3fa6b9efe537c6efcf53c28169483f61c38e9f2101e9580a31"
     },
     "scripts/probe-wildlife-stance.js": {
       "bytes": 2180,
       "sha256": "7e87f2f646e45b26fb34b46212d0b7f33d4af428ab06b3b0168f35174c4e5b3e"
     },
     "scripts/provenance.mjs": {
-      "bytes": 1657,
-      "sha256": "09a5bbe9bf9985853b26d7f243fea917fa40f0c0c966ce9cb2f0feccd7f3ccab"
+      "bytes": 1745,
+      "sha256": "53a8cea524c4e12ad99912d75863c61caf21f231372dae639235fd848c2394da"
     },
     "scripts/seasons-titles.ass": {
       "bytes": 1082,
       "sha256": "34e1ad26d73307de0ec7ce03a3bfccc0d7a9e05d21f9992c6cc337bdc2eda935"
+    },
+    "scripts/survey-v2-staging.js": {
+      "bytes": 5249,
+      "sha256": "f1f2871cce4e8d04c9d28f3a7f6dea645855fc779da45e3b151a7e1cf4b4504e"
+    },
+    "scripts/wildlife-v2-cli.mjs": {
+      "bytes": 1985,
+      "sha256": "e4f100a0d614783b2aa6a5a012107a27853992fbea901368937c6a3a214afb2e"
     },
     "src/atmosphere.js": {
       "bytes": 2247,
@@ -1363,16 +2323,16 @@
       "sha256": "70dab78ad70b65390beb3103d3148e9e8b1563b63b2820c2c2c43e24a70080da"
     },
     "src/capture-session.js": {
-      "bytes": 3775,
-      "sha256": "b725b2eecd42e7fb3bfda8d819b6411d6331a1f62ad3212eeec086bb7bde1659"
+      "bytes": 5849,
+      "sha256": "0caf4db4304682302b91566aefe6f282c0e9408f0e6656c587538d09ffbb6e82"
     },
     "src/foliage-geometry.js": {
       "bytes": 975,
       "sha256": "dd4a054a681e73323b9f3adae5ed4100b29b5cb7d3dd3e0e40f1fce1b26af17f"
     },
     "src/main.js": {
-      "bytes": 13190,
-      "sha256": "f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a"
+      "bytes": 13361,
+      "sha256": "83c75695c11e91227791865d0036e9a7fc3a034266fb5bd8121f75863b60455e"
     },
     "src/math.js": {
       "bytes": 2546,
@@ -1403,8 +2363,8 @@
       "sha256": "1c615e559742b30be3d81699f74e23bb5043b35b9bf1beb378665990461c6c3b"
     },
     "src/wildlife-actors.js": {
-      "bytes": 5870,
-      "sha256": "cbc7fc317cfdd82a5270b8ac9b1331ed4c529bdbd2530044215e4b7c70db5a9b"
+      "bytes": 6876,
+      "sha256": "369d8d62e310e38724da1585fe259e567b49167f523473fa8a175f49bbc31fef"
     },
     "src/wildlife-audio.js": {
       "bytes": 2645,
@@ -1417,6 +2377,14 @@
     "src/wildlife-state.js": {
       "bytes": 656,
       "sha256": "b056c5cfd5b4939764872a38a9233448703cfface242f6c5ef02e99240e048fc"
+    },
+    "src/wildlife-v2-contacts.js": {
+      "bytes": 1687,
+      "sha256": "77f2b7ef7d35d44d4093ad2044e400814208e285b0c7c5ef7831af0efd3baa12"
+    },
+    "src/wildlife-v2-motion.js": {
+      "bytes": 10399,
+      "sha256": "917973cc49cd57b7c4859d3744034e096a0193e0fd32b1f965997501e12e0f6a"
     },
     "src/wildlife.js": {
       "bytes": 55,

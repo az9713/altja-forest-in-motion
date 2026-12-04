@@ -1,0 +1,49 @@
+{
+  "method": "192 native-rig samples per variant, no rendering or perceptual certificate",
+  "reports": [
+    {
+      "bodyTilt": 1,
+      "report": {
+        "cameraMaximumError": 0,
+        "actors": {
+          "roe-doe": {
+            "rootTravelMeters": 3.059411708155672,
+            "maxStanceSlipMeters": 0.04734110430226196,
+            "maxSolePenetrationMeters": 0.0035489978042022585,
+            "maxTargetError": 0.0003165295899593337,
+            "phases": [
+              "notice",
+              "approach",
+              "inspect"
+            ],
+            "hasWalkClip": true,
+            "maximumSlipAt": {
+              "time": 2.1666666666666665,
+              "foot": "hind_hoof_R",
+              "phase": "approach"
+            },
+            "completeAction": true
+          },
+          "red-fox": {
+            "rootTravelMeters": 0,
+            "maxStanceSlipMeters": 0.0011385485487862901,
+            "maxSolePenetrationMeters": 0,
+            "maxTargetError": 0.000009993018554473056,
+            "phases": [
+              "rest"
+            ],
+            "hasWalkClip": false,
+            "maximumSlipAt": {
+              "time": 6.875,
+              "foot": "hind_hoof_R",
+              "phase": "rest"
+            },
+            "completeAction": false
+          }
+        },
+        "limits": "Sampled joints/sole bands and distance-driven clip traces, not force, anatomy, full-collision, perceptual or ecological certification."
+      },
+      "repeatedStable": true
+    }
+  ]
+}

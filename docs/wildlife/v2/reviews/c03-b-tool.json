@@ -1,0 +1,93 @@
+{
+  "candidateId": "v2-c03-b",
+  "conceptId": "C03",
+  "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+  "at": "2026-12-04T04:56:45.738Z",
+  "reviewer": {
+    "id": "root-recorded-trace-audit",
+    "type": "tool"
+  },
+  "scope": "192 captured frames, actual registered bytes, camera/root identity and sampled intended-stance sole metrics; no anatomy/balance/interest certificate.",
+  "viewingConditions": "1280x720,24fps,8seconds,silent; numerical analysis only",
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "unassessed"
+        },
+        "continuity": {
+          "state": "unassessed"
+        },
+        "engagement": {
+          "state": "unassessed"
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed"
+        },
+        "locomotion": {
+          "state": "pass",
+          "measurements": {
+            "rootTravelMeters": 1.264911064067352,
+            "hasWalkClip": true,
+            "completeAction": true,
+            "maxStanceSlipMeters": 0.011491097320219119,
+            "maxSolePenetrationMeters": 0.000998669483701864,
+            "maxIntendedStanceClearanceMeters": 0.014307424945662728
+          },
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c03-b/motion-audit.json",
+            "artifacts/wildlife-v2/v2-c03-b/capture.json"
+          ]
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "pass",
+          "measurements": {
+            "landmarksUnchanged": true,
+            "identityContinuous": true,
+            "deterministicSeeking": true
+          },
+          "evidence": [
+            "docs/wildlife/v2/reviews/c03-b-model.json",
+            "Original world and camera baseline hashes plus encoded trace; deterministic pose replay separately checked."
+          ]
+        },
+        "coupling": {
+          "state": "pass",
+          "measurements": {
+            "rootTravelMeters": 1.264911064067352,
+            "hasWalkClip": true,
+            "completeAction": true,
+            "maxStanceSlipMeters": 0.011491097320219119,
+            "maxSolePenetrationMeters": 0.000998669483701864,
+            "maxIntendedStanceClearanceMeters": 0.014307424945662728
+          },
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c03-b/motion-audit.json",
+            "artifacts/wildlife-v2/v2-c03-b/capture.json"
+          ]
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "findings": [],
+  "methodId": "level-bank-settle-ik"
+}

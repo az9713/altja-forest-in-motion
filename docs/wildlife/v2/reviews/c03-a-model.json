@@ -1,0 +1,210 @@
+{
+  "version": 2,
+  "candidateId": "v2-c03-a",
+  "conceptId": "C03",
+  "methodId": "phase-locked-terrain-ik",
+  "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+  "at": "2026-12-04T03:59:33.059Z",
+  "reviewDate": "2026-12-03",
+  "reviewer": {
+    "type": "model",
+    "id": "/root/review_v2_c03_a"
+  },
+  "scope": "Frozen C03-a eight-second preview only. Independent full decode, native timestamp frames/crops, all-frame raw-trace recomputation, and frozen untextured-rig repeat/seek checks. No human pilot, listening, full seasonal film or off-path live assessment.",
+  "viewingConditions": "1280×720 native decoded frames at0,.5,1,1.75,1.792,1.833,2,2.5,3,3.5,4,4.708,4.75,4.792,5,5.5,6,6.5,7,7.5s. Wide contact sheets and enlarged native crops inspected. No shared browser used and no uninterrupted normal-speed perceptual playback is claimed.",
+  "humanAssessment": null,
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "scored",
+          "value": 2,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c03-a/capture.json: deer2.418677324m and fox1.931320792m translating approaches reach inspection phases; native walk clips are used.",
+            "Decoded native frames: deer has a strongly slope-aligned posture and several legs are concealed by the foreground leaning log; fox travel/inspection is visible mainly as a small head/torso glimpse around5.5–7.5s.",
+            "artifacts/wildlife-v2/v2-c03-a/motion-audit.json independently recomputed: deer/fox grounded-band joint displacement0.043291786/0.044702264m; penetration0.006578327/0.001136733m; fox target error reaches0.068553431m. These narrow metrics do not certify whole-body support or anatomy."
+          ]
+        },
+        "continuity": {
+          "state": "unassessed",
+          "facets": {
+            "visual": {
+              "state": "scored",
+              "value": 3,
+              "evidence": [
+                "Sampled decoded sequence retains scenery, animal identities and a coherent staggered movement order; raw camera mismatch maximum7.1e-15.",
+                "Independent frozen-rig100-repeat t3 and nonmonotonic1→7→3 checks give identical Float32 world bone matrices(maxdelta0).",
+                "Maximum0.172055834m deer hoof displacement at1.75→1.791667s occurs during raised swing(min sole heights0.0720/0.0736m), with0.052707430m root movement; next swing sample continues coherently. Its magnitude alone is not evidence of a pose teleport."
+              ]
+            },
+            "auditory": {
+              "state": "unassessed",
+              "reason": "Silent motion study, no perceptual audio assessment."
+            }
+          }
+        },
+        "engagement": {
+          "state": "unassessed",
+          "reason": "No declared unfamiliar-human pilot; provisional model observations remain separate."
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed",
+          "reason": "Requires three declared unfamiliar viewers and unprompted action descriptions."
+        },
+        "locomotion": {
+          "state": "pass",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c03-a/capture.json: both actors have notice→approach→inspect phases and actual path displacement; deer action precedes fox action.",
+            "Decoded native timeline shows changing actor positions rather than fixed-root idle loops. This pass concerns the translating action; support and audience discoverability have separate evidence limits."
+          ]
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "pass",
+          "evidence": [
+            "Checked preview scenery/identity/root paths remain coherent; independently decoded raised-swing neighborhoods at1.75/1.792/1.833 and4.708/4.750/4.792 show no proved teleport.",
+            "Frozen native-rig100 repeated t3 evaluations and1→7→3 seeking give max Float32 bone-matrix differences0.",
+            "Pass scope is the inspected eight-second visual preview; no full seasonal/live transition or audiovisual certificate."
+          ]
+        },
+        "coupling": {
+          "state": "unassessed",
+          "reason": "Numerical guards are satisfied but clear physical-support evidence is incomplete in the fixed wide camera.",
+          "evidence": [
+            "At1.75–2.5s the leaning foreground log hides substantial deer body/leg regions, including the largest raised-foot displacement neighborhood.",
+            "Fox at4.708–4.792s is substantially concealed by bank timber/vegetation; later5.5–7.5s views still do not expose a sustained four-foot support silhouette.",
+            "Frozen-source phase/swing targets and low sampled penetration are useful; no off-path frozen diagnostic images were supplied for the hidden supports."
+          ]
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "provisionalModelObservations": {
+    "engagement": {
+      "value": 2,
+      "notAHumanGrade": true,
+      "evidence": [
+        "Staggered movement gives more activity than the fixed-root baseline, but much of the action happens in small peripheral glimpses and the deer retreats behind the leaning log as the fox becomes noticeable.",
+        "The intended sequential-attention hypothesis remains unproven without the declared unlabelled human pilot."
+      ]
+    },
+    "visualFidelity": {
+      "value": 2,
+      "reason": "Simplified native anatomy/coating and card-like foliage remain; preview sensory dimension is N/A under this contract."
+    },
+    "visualContinuity": {
+      "value": 3,
+      "notACombinedGrade": true,
+      "reason": "Checked source/trace and sampled frames are coherent; no uninterrupted perceptual playback or audio assessment."
+    }
+  },
+  "findings": [
+    {
+      "severity": "medium",
+      "blockerId": "readability",
+      "methodId": "phase-locked-terrain-ik",
+      "failure": "The sequential encounter is repeatedly concealed: the deer moves into/behind the leaning foreground log while the later fox action is a small, partly hidden right-bank glimpse.",
+      "hypothesis": "Staggered timing alone does not direct attention when neither action has a sustained unobstructed head/torso/support silhouette.",
+      "change": "Keep the deer's inspection in an already visible foreground bank opening while the fox is revealed; adjust the fox route through an existing gap so the action remains legible without changing camera or forest landmarks.",
+      "prediction": "Native wide frames and an unlabelled viewing show a readable action progression rather than disconnected orange/brown glimpses.",
+      "test": "Compare a revised timed route at the same camera and resolution; ask the declared unfamiliar viewers where they first noticed an actor and what changed before opening diagnostic notes.",
+      "result": "Model inspection finds actual motion, but deer body/support is substantially hidden around1.75–3.5s and fox body/support around3.5–5s. This is a discoverability risk, not a fabricated human failure verdict.",
+      "nextAction": "Revise staging or obtain the declared pilot before treating the sequential-attention hypothesis as demonstrated.",
+      "resolved": false
+    },
+    {
+      "severity": "medium",
+      "blockerId": "coupling",
+      "methodId": "phase-locked-terrain-ik",
+      "failure": "The encoded wide preview does not supply enough clear support views to visually verify the hidden limbs and fox's larger target-error neighborhood.",
+      "hypothesis": "A numerical contact guard can pass while the intended viewing conceals an awkward or unsupported pose.",
+      "change": "Add source-bound off-path diagnostic views of complete animals/feet at the raised-step and stopping/inspection neighborhoods, keeping the actual candidate camera unchanged.",
+      "prediction": "The diagnostics expose all relevant supports and either confirm coherent placement or reveal a specific pose/clearance defect to repair.",
+      "test": "Inspect frozen-version off-path views near deer1.75–1.833s and3.5s, fox4.708–4.792s and6.5s; retain the native wide-view readability requirement separately.",
+      "result": "Sampled contact guards pass, but timber/vegetation conceal the supports in the inspected encoded neighborhoods. No clear visual failure or full visual pass is asserted for those hidden supports.",
+      "nextAction": "Keep model coupling unassessed until the missing source-bound views are inspected; do not promote numerical guard passes into a visual certificate.",
+      "resolved": false
+    }
+  ],
+  "independentChecks": {
+    "mediaSha256": "ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf",
+    "frozenSourceFilesVerified": 28,
+    "fullDecode": true,
+    "durationSeconds": 8,
+    "frames": 192,
+    "audioStreams": 0,
+    "video": "H264/yuv420p1280x72024fps",
+    "rawTraceRecomputed": {
+      "roe-doe": {
+        "travel": 2.418677324489564,
+        "slip": 0.04329178590642342,
+        "penetration": 0.0065783266395910145,
+        "targetError": 0.001749968528363504
+      },
+      "red-fox": {
+        "travel": 1.931320791582796,
+        "slip": 0.044702263819812633,
+        "penetration": 0.0011367331655914303,
+        "targetError": 0.0685534310869935
+      },
+      "maximumAdjacentFoot": {
+        "meters": 0.17205583411648398,
+        "actor": "roe-doe",
+        "foot": "hind_hoof_R",
+        "times": [
+          1.75,
+          1.7916666666666667
+        ],
+        "delta": [
+          0.021158180124670523,
+          -0.031917644629958386,
+          -0.16774029160761206
+        ],
+        "rootDelta": 0.052707430116278334,
+        "soleMinimums": [
+          0.07200725714982303,
+          0.07361075024423225
+        ],
+        "interpretation": "Raised swing, not established planted-foot teleport."
+      }
+    },
+    "frozenRig": {
+      "repetitions": 100,
+      "time": 3,
+      "maxFloat32WorldBoneMatrixDifference": 0,
+      "nonmonotonicSeek": [
+        1,
+        7,
+        3
+      ],
+      "maxSeekDifference": 0,
+      "texturesOmitted": true
+    }
+  },
+  "limitations": [
+    "This is a same-model separate execution, not independent human or ecology/biomechanics expert validation.",
+    "No shared browser was used; no uninterrupted normal-speed perceptual playback or listening assessment claimed.",
+    "Raw-trace recomputation repeats the sampled joint/sole-band metric, not an independently calibrated physical measurement model.",
+    "Occluded contacts, whole-body collisions/balance and off-path geometry were not visually established.",
+    "Short summer-like preview cannot pass seasonal or full-delivery gates."
+  ],
+  "finalDisposition": "Do not select C03-a yet. Translating staggered actions and inspected visual continuity are supported, but the coupling visual evidence and human readability/engagement remain incomplete. Investigate the staged visibility and source-bound off-path supports before expansion."
+}

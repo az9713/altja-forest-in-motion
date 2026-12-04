@@ -111,6 +111,10 @@ async function init() {
   seasons?.update(seasonTime, 0);
   $("#load-status").textContent = "Watching for wildlife…";
   const wildlife = await createWildlife(scene, renderer);
+  if (wildlife.restartEncounter && !captureMode) {
+    $("#replay-encounter").hidden = false;
+    $("#replay-encounter").onclick = () => wildlife.restartEncounter(t);
+  }
   const seasonVisible = (visible, restoreFocus = false) => {
     $("#season-panel").hidden = !visible;
     $("#season-toggle").ariaExpanded = String(visible);

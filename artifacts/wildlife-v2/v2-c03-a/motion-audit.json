@@ -1,0 +1,52 @@
+{
+  "cameraMaximumError": 7.105427357601002e-15,
+  "actors": {
+    "roe-doe": {
+      "rootTravelMeters": 2.418677324489564,
+      "maxStanceSlipMeters": 0.04329178590642342,
+      "maxSolePenetrationMeters": 0.0065783266395910145,
+      "maxTargetError": 0.001749968528363504,
+      "phases": [
+        "notice",
+        "approach",
+        "inspect"
+      ],
+      "hasWalkClip": true,
+      "maxFootFrameJumpMeters": 0.17205583411648398,
+      "maxFootFrameJumpAt": {
+        "time": 1.7916666666666667,
+        "foot": "hind_hoof_R"
+      },
+      "maximumSlipAt": {
+        "time": 1.625,
+        "foot": "hind_hoof_R",
+        "phase": "approach"
+      },
+      "completeAction": true
+    },
+    "red-fox": {
+      "rootTravelMeters": 1.931320791582796,
+      "maxStanceSlipMeters": 0.044702263819812633,
+      "maxSolePenetrationMeters": 0.0011367331655914303,
+      "maxTargetError": 0.0685534310869935,
+      "phases": [
+        "notice",
+        "approach",
+        "inspect"
+      ],
+      "hasWalkClip": true,
+      "maxFootFrameJumpMeters": 0.1461963941408445,
+      "maxFootFrameJumpAt": {
+        "time": 4.75,
+        "foot": "hind_hoof_R"
+      },
+      "maximumSlipAt": {
+        "time": 4.583333333333333,
+        "foot": "hind_hoof_R",
+        "phase": "approach"
+      },
+      "completeAction": true
+    }
+  },
+  "limits": "Sampled joints/sole bands and distance-driven clip traces, not force, anatomy, full-collision, perceptual or ecological certification."
+}

@@ -1,0 +1,39 @@
+{
+  "reviewer": "/root/review_v2_release_policy",
+  "reviewDate": "2026-12-03",
+  "verdict": "changes_required",
+  "scope": "Focused follow-up integration review; no creative grading",
+  "files": {
+    "scripts/lib/wildlife-v2-store.mjs": "a83c7ed860b2d2ae6480b69f26ee5e00416d8d39cccad3933a7d2fdaeaf710e4",
+    "scripts/capture-middleware.mjs": "9c2ee3b16ef36bdbab180788186c722a3902988f29094fd29360108b0c5372b3",
+    "scripts/encode-wildlife-v2.mjs": "984cb8df66cb63fc462fab51a1e02d9005a51d65aeea7cd2fe5953853fc68139",
+    "scripts/wildlife-v2-cli.mjs": "43368bc175dc988f8e9953d86c96f92563468facabfdfc7f9d5a4144feaa14f1",
+    "scripts/check-wildlife-v2.mjs": "5d597dd642350a1336301fe14fec0387813d6d869928a63786e01599bf5589d4",
+    "scripts/check-wildlife-v2-store.mjs": "e4e03b13d64ade21ac7f51000ed856f8c2e32ec6a023e81b367ce56ae100db09"
+  },
+  "passed": [
+    "concurrent begin:one200one400oneledgerrecord",
+    "legacy begin:400unchangedmanifest",
+    "ordinary policy regressions",
+    "positive acceptance regressions",
+    "expanded store regressions including media/archive mutation"
+  ],
+  "remaining": [
+    {
+      "id": "RP04",
+      "severity": "high",
+      "file": "scripts/encode-wildlife-v2.mjs",
+      "line": 164,
+      "related": "scripts/wildlife-v2-cli.mjs select/settle",
+      "title": "Unlocked stale writers bypass ledger transaction lock",
+      "reproduction": {
+        "kind": "Isolated state-sequence simulation, not real encoding",
+        "reviewCountBefore": 1,
+        "reviewCountAfter": 0,
+        "script": "artifacts/qa/stale-writer-probe.mjs"
+      },
+      "fix": "Protect every modifying read/modify/write through the same transaction; encoder finalization must reload and merge under lock or hold lock throughout. Add regression."
+    }
+  ],
+  "realLedgerModified": false
+}

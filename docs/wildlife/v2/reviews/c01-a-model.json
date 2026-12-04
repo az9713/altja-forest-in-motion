@@ -1,0 +1,203 @@
+{
+  "version": 2,
+  "candidateId": "v2-c01-a",
+  "conceptId": "C01",
+  "methodId": "native-distance-ik",
+  "sourceHash": "7b1b8cfd3d3c25d54bdbdc63e8f617d3b2d9a521b2e40f718736f36b4f2db920",
+  "at": "2026-12-04T03:32:35.146Z",
+  "reviewer": {
+    "type": "model",
+    "id": "/root/review_v2_c01_a"
+  },
+  "scope": "Frozen C01-a preview only. Independent full decode, twelve timestamp samples, adjacent-frame/crop inspection, frozen rig repeat/seek reconstruction and raw-trace recomputation. No full seasonal film, off-path live world or human pilot.",
+  "viewingConditions": "Native1280x720 decoded JPEGs and native crops; some2x crops used to inspect limb changes without claiming extra source detail. Browser normal-speed playback could not be opened because the shared Chrome profile was already in use. No uninterrupted perceptual playback or listening assessment is claimed.",
+  "humanAssessment": null,
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "c04c188bf727721d3561c5a2f666551ff8a91f061d70c228cf43ab31b905f5db",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "scored",
+          "value": 1,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: hind_hoof_L grounded-band displacement0.401403092m from0.000 to1.666667s; much of this interval is visually occluded",
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L target error0.214695995m at5.166667s; decoded crops at5.000/5.167/5.333s show pronounced foreleg splay while head lowers",
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected"
+          ]
+        },
+        "continuity": {
+          "state": "unassessed",
+          "facets": {
+            "visual": {
+              "state": "scored",
+              "value": 2,
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected",
+                "27 frozen source/asset hashes and media SHA independently verified; source root/camera formulas match the registered source; no identity/scenery swap in inspected timeline",
+                "Independent frozen untextured-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 give identical Float32 bone matrices(maxdelta0)"
+              ]
+            },
+            "auditory": {
+              "state": "unassessed",
+              "reason": "Silent motion study; no perceptual auditory assessment."
+            }
+          }
+        },
+        "engagement": {
+          "state": "unassessed",
+          "reason": "Unfamiliar human pilot absent. Provisional model observations are separate."
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed",
+          "reason": "Requires declared unfamiliar-viewer pilot; a model cannot certify it."
+        },
+        "locomotion": {
+          "state": "pass",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: root trace notice→approach→inspect; deer travel 3.059411708m",
+            "Native decoded frames at0,.5,1,1.5,2,2.5,3,3.5,4,4.5,5.5,7.5s: deer initially concealed by trunk/understory; readable emergence around2s; wide-shot animal remains small and peripheral"
+          ],
+          "scope": "A translating approach and lowered-head inspection are present; physical support fails separately under coupling."
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "fail",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected"
+          ],
+          "scope": "Identity/root/camera coherence holds in the checked preview, but visible articulated pose continuity fails at the front-foot transition."
+        },
+        "coupling": {
+          "state": "fail",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: hind_hoof_L grounded-band displacement0.401403092m from0.000 to1.666667s; much of this interval is visually occluded",
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L target error0.214695995m at5.166667s; decoded crops at5.000/5.167/5.333s show pronounced foreleg splay while head lowers",
+            "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected"
+          ]
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "provisionalModelObservations": {
+    "engagement": {
+      "value": 2,
+      "evidence": [
+        "Native decoded frames at0,.5,1,1.5,2,2.5,3,3.5,4,4.5,5.5,7.5s: deer initially concealed by trunk/understory; readable emergence around2s; wide-shot animal remains small and peripheral",
+        "artifacts/wildlife-v2/v2-c01-a/capture.json: root trace notice→approach→inspect; deer travel 3.059411708m"
+      ],
+      "notAHumanGrade": true
+    },
+    "visualFidelity": {
+      "value": 2,
+      "reason": "Smooth simplified anatomy/coating and forest cards remain; preview sensory dimension is N/A by contract."
+    },
+    "visualContinuity": {
+      "value": 2,
+      "evidence": [
+        "artifacts/wildlife-v2/v2-c01-a/capture.json: front_hoof_L joint moves0.236682375m between5.291667 and5.333333s while root is stationary; independently decoded adjacent crops inspected"
+      ],
+      "notACombinedGrade": true
+    }
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "blockerId": "coupling",
+      "methodId": "native-distance-ik",
+      "failure": "Grounded-foot support does not remain planted through travel and the browse transition; the pose reaches a21.5cm target mismatch.",
+      "hypothesis": "Recomputing horizontal targets from the already moving/blended native pose does not preserve touchdown anchors, while the stationary stance solver cannot consistently absorb the pose/root transition.",
+      "change": "Introduce explicit stance/swing ownership and world-space touchdown anchors evaluated from the distance-driven gait; blend to the stopping/browse stance without changing planted targets abruptly.",
+      "prediction": "The same approach has sampled stance slip at most0.05m and no pronounced foreleg splay at5.0–5.5s; target error is reported rather than hidden.",
+      "test": "Repeat the complete frozen192-frame trace audit, inspect the actual encoded approach and browse transition, and compare contact-band displacement and adjacent foot motion.",
+      "result": "C01-a fails:0.401403092m sampled stance displacement;0.214695995m target error at5.166667s. The worst early slip interval is occluded, so its magnitude is numerical evidence, not a claimed clear visual observation.",
+      "nextAction": "Revise the gait/support method before expanding this concept or polishing its surface.",
+      "resolved": false
+    },
+    {
+      "severity": "high",
+      "blockerId": "continuity",
+      "methodId": "native-distance-ik",
+      "failure": "A front hoof changes position by23.7cm in one24fps step during the stationary-root inspection transition.",
+      "hypothesis": "The blend/contact-target selection admits a discontinuous target or correction branch near the browse pose.",
+      "change": "Make contact-state transitions and planted target interpolation continuous; retain the repeated-time restoration already verified.",
+      "prediction": "The5.292→5.333s transition no longer produces the current abrupt foot displacement or corresponding splay change.",
+      "test": "Inspect every adjacent frame over4.8–5.6s, compute joint displacement with a stationary root, and repeat frozen seeking checks.",
+      "result": "Independent raw-trace recomputation found0.236682375m front_hoof_L displacement from5.291667 to5.333333s; adjacent decoded crops confirm a changed foot placement. Repeated-time and nonmonotonic seeking themselves remain deterministic.",
+      "nextAction": "Treat the articulated transition as a blocking defect even though scenery/camera and repeatability pass their narrower checks.",
+      "resolved": false
+    },
+    {
+      "severity": "medium",
+      "blockerId": "readability",
+      "methodId": "native-distance-ik",
+      "failure": "The moving animal is initially concealed and remains peripheral in the unchanged wide camera.",
+      "hypothesis": "A viewer concentrating on the stream may miss the approach and only see its final head-down pose.",
+      "change": "Use a route/reveal timing that exposes head, torso and meaningful support silhouette in an existing bank gap, then collect unlabelled unfamiliar-viewer observations.",
+      "prediction": "The viewer can locate and describe the approach without a cue about the left bank; no extra tree/rock/camera change is needed.",
+      "test": "Declared human pilot plus matched normal-speed footage; review native-size wide frames rather than only enlarged crops.",
+      "result": "Model inspection locates the deer reliably around2s; the0–1.5s approach is substantially occluded. This is a discoverability risk, not a certified human failure or pass.",
+      "nextAction": "Keep human readability U and assess after the contact correction; do not infer engagement from3.06m root travel.",
+      "resolved": false
+    }
+  ],
+  "independentChecks": {
+    "mediaSha256": "c04c188bf727721d3561c5a2f666551ff8a91f061d70c228cf43ab31b905f5db",
+    "frozenSourceFilesVerified": 27,
+    "fullDecode": true,
+    "durationSeconds": 8,
+    "frames": 192,
+    "audioStreams": 0,
+    "rawTraceRecomputed": {
+      "maxStanceSlipMeters": 0.40140309153304016,
+      "worstSlipInterval": [
+        0,
+        1.6666666666666667
+      ],
+      "maxTargetErrorMeters": 0.21469599502515327,
+      "worstTargetTime": 5.166666666666667,
+      "maxAdjacentFootDisplacementMeters": 0.23668237549305593,
+      "worstAdjacentTimes": [
+        5.291666666666667,
+        5.333333333333333
+      ]
+    },
+    "frozenRigRepeat": {
+      "repetitions": 100,
+      "time": 3,
+      "maxMatrixDelta": 0,
+      "nonMonotonicSeek": [
+        1,
+        7,
+        3
+      ],
+      "seekMaxMatrixDelta": 0
+    },
+    "temporaryInspectionEvidence": "artifacts/qa/c01-a-independent-review (ignored diagnostic extracts, reproducible from retained MP4; not a publication dependency)"
+  },
+  "limitations": [
+    "Separate model execution is not independent human or ecological-expert validation.",
+    "No uninterrupted normal-speed browser playback: shared Chrome profile was already in use; no attempt was made to stop the parent browser.",
+    "No human engagement/readability pilot and no perceptual audio assessment.",
+    "Twelve timeline samples plus targeted adjacent frames do not establish every visual transition or complete collision freedom.",
+    "Stance-band joint displacement is a sampled heuristic; its worst early interval is occluded in the picture.",
+    "The8-second preview cannot certify seasonal development,18-second live loop,off-path behavior or final summer/seasonal artifacts."
+  ],
+  "recommendation": "Do not select C01-a for full production. Correct support and the articulated transition, retain the approach as a meaningful change from v1, and keep human readability/engagement unassessed."
+}

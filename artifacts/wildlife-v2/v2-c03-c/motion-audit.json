@@ -1,0 +1,68 @@
+{
+  "cameraMaximumError": 7.105427357601002e-15,
+  "actors": {
+    "roe-doe": {
+      "rootTravelMeters": 1.8439088914585766,
+      "maxStanceSlipMeters": 0.000043328803961612143,
+      "maxSolePenetrationMeters": 0.0009813569764229868,
+      "maxTargetError": 0.00016935186628200117,
+      "maxIntendedStanceClearanceMeters": 0.0008678210771622119,
+      "phases": [
+        "notice",
+        "approach",
+        "inspect"
+      ],
+      "hasWalkClip": true,
+      "maxFootFrameJumpMeters": 0.11802039231433686,
+      "maximumStanceClearanceAt": {
+        "time": 3.875,
+        "foot": "front_hoof_R",
+        "error": 0.000007395366690684323,
+        "desiredLift": 6.748919021978359e-34,
+        "phase": "inspect"
+      },
+      "maxFootFrameJumpAt": {
+        "time": 1.5833333333333333,
+        "foot": "hind_hoof_L"
+      },
+      "maximumSlipAt": {
+        "time": 2.0833333333333335,
+        "foot": "front_hoof_R",
+        "phase": "approach"
+      },
+      "completeAction": true
+    },
+    "red-fox": {
+      "rootTravelMeters": 0.9000000000000004,
+      "maxStanceSlipMeters": 0.015849565305865863,
+      "maxSolePenetrationMeters": 0.0014294139965429498,
+      "maxTargetError": 0.04012406116351755,
+      "maxIntendedStanceClearanceMeters": 0.008248530850033076,
+      "phases": [
+        "notice",
+        "approach",
+        "inspect"
+      ],
+      "hasWalkClip": true,
+      "maxFootFrameJumpMeters": 0.06667974823206516,
+      "maximumStanceClearanceAt": {
+        "time": 5.916666666666667,
+        "foot": "front_hoof_R",
+        "error": 0.03122638726815383,
+        "desiredLift": 0,
+        "phase": "approach"
+      },
+      "maxFootFrameJumpAt": {
+        "time": 4.791666666666667,
+        "foot": "front_hoof_R"
+      },
+      "maximumSlipAt": {
+        "time": 4.291666666666667,
+        "foot": "front_hoof_R",
+        "phase": "approach"
+      },
+      "completeAction": true
+    }
+  },
+  "limits": "Sampled joints/sole bands and distance-driven clip traces, not force, anatomy, full-collision, perceptual or ecological certification."
+}

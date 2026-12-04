@@ -1,0 +1,261 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Altja wildlife v2 review",
+  "type": "object",
+  "required": [
+    "candidateId",
+    "sourceHash",
+    "at",
+    "reviewer",
+    "scope",
+    "viewingConditions",
+    "artifacts",
+    "findings"
+  ],
+  "properties": {
+    "candidateId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sourceHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewer": {
+      "type": "object",
+      "required": [
+        "id",
+        "type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "model",
+            "human",
+            "tool"
+          ]
+        }
+      }
+    },
+    "scope": {
+      "type": "string"
+    },
+    "viewingConditions": {
+      "type": "string"
+    },
+    "artifacts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "sha256",
+          "grades",
+          "gates"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "preview",
+              "summer",
+              "seasons",
+              "live",
+              "docs"
+            ]
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "grades": {
+            "type": "object",
+            "required": [
+              "sensory",
+              "credibility",
+              "continuity",
+              "engagement",
+              "operation",
+              "explanation"
+            ],
+            "properties": {
+              "sensory": {
+                "$ref": "#/$defs/grade"
+              },
+              "credibility": {
+                "$ref": "#/$defs/grade"
+              },
+              "continuity": {
+                "$ref": "#/$defs/grade"
+              },
+              "engagement": {
+                "$ref": "#/$defs/grade"
+              },
+              "operation": {
+                "$ref": "#/$defs/grade"
+              },
+              "explanation": {
+                "$ref": "#/$defs/grade"
+              }
+            }
+          },
+          "gates": {
+            "type": "object",
+            "required": [
+              "readability",
+              "locomotion",
+              "seasonal",
+              "continuity",
+              "coupling",
+              "delivery"
+            ],
+            "properties": {
+              "readability": {
+                "$ref": "#/$defs/gate"
+              },
+              "locomotion": {
+                "$ref": "#/$defs/gate"
+              },
+              "seasonal": {
+                "$ref": "#/$defs/gate"
+              },
+              "continuity": {
+                "$ref": "#/$defs/gate"
+              },
+              "coupling": {
+                "$ref": "#/$defs/gate"
+              },
+              "delivery": {
+                "$ref": "#/$defs/gate"
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "blockerId",
+          "methodId",
+          "failure",
+          "hypothesis",
+          "change",
+          "prediction",
+          "test",
+          "result",
+          "nextAction",
+          "resolved"
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "grade": {
+      "type": "object",
+      "required": [
+        "state"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "scored",
+            "unassessed",
+            "not_applicable"
+          ]
+        },
+        "value": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "scored"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "value",
+              "evidence"
+            ],
+            "properties": {
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "gate": {
+      "type": "object",
+      "required": [
+        "state"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "pass",
+            "fail",
+            "unassessed",
+            "not_applicable"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "measurements": {
+          "type": "object"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "enum": [
+                  "pass",
+                  "fail"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "evidence"
+            ],
+            "properties": {
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

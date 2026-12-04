@@ -1,0 +1,51 @@
+{
+  "cameraMaximumError": 7.105427357601002e-15,
+  "actors": {
+    "roe-doe": {
+      "rootTravelMeters": 0,
+      "maxStanceSlipMeters": 0.0023103418629712544,
+      "maxSolePenetrationMeters": 0.0009995089987895334,
+      "maxTargetError": 0.000009998771817527966,
+      "phases": [
+        "rest"
+      ],
+      "hasWalkClip": false,
+      "maxFootFrameJumpMeters": 0.0010284847245487475,
+      "maxFootFrameJumpAt": {
+        "time": 7.541666666666667,
+        "foot": "front_hoof_L"
+      },
+      "maximumSlipAt": {
+        "time": 2.25,
+        "foot": "hind_hoof_R",
+        "phase": "rest"
+      },
+      "completeAction": false
+    },
+    "red-fox": {
+      "rootTravelMeters": 3.5351084028076096,
+      "maxStanceSlipMeters": 0.049596906563347955,
+      "maxSolePenetrationMeters": 0.007920272078307256,
+      "maxTargetError": 0.07165873757070151,
+      "phases": [
+        "notice",
+        "approach",
+        "inspect",
+        "depart"
+      ],
+      "hasWalkClip": true,
+      "maxFootFrameJumpMeters": 0.14862118098846336,
+      "maxFootFrameJumpAt": {
+        "time": 1.625,
+        "foot": "hind_hoof_R"
+      },
+      "maximumSlipAt": {
+        "time": 1.75,
+        "foot": "hind_hoof_L",
+        "phase": "approach"
+      },
+      "completeAction": true
+    }
+  },
+  "limits": "Sampled joints/sole bands and distance-driven clip traces, not force, anatomy, full-collision, perceptual or ecological certification."
+}

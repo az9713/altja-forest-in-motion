@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "id": "altja-wildlife-v2",
+  "status": "active",
+  "authorized": "Run the implementation sequence",
+  "preserve": {
+    "baseline": "artifacts/wildlife-v2/baseline.json",
+    "camera": "src/preview-camera.js",
+    "landmarks": "src/world.js",
+    "v1Entry": "index.html (default behavior)",
+    "v2Entry": "index.html?wildlife=v2&concept=C01",
+    "historical": [
+      "public/wildlife-brief-and-rubric.html",
+      "artifacts/wildlife-quality-ledger.json",
+      "public/media/forest-preview.mp4",
+      "public/media/forest-four-seasons.mp4"
+    ]
+  },
+  "budget": {
+    "startedAt": "2026-12-04T02:55:57.000Z",
+    "wallMinutes": 180,
+    "paidSpendUSD": 0,
+    "maxConcepts": 3,
+    "maxRevisionsPerConcept": 2,
+    "maxPreviews": 9,
+    "maxFullRevisions": 5,
+    "maxFullPairs": 6,
+    "failuresBeforeMethodChange": 2,
+    "captureConcurrency": 1
+  },
+  "concepts": [
+    {
+      "id": "C01",
+      "name": "Deer approach and browse",
+      "hypothesis": "A clearly staged approach, pause and lowered head gives the viewer a complete quiet encounter.",
+      "difference": "Left-bank deer locomotion and attention; fox stays secondary."
+    },
+    {
+      "id": "C02",
+      "name": "Fox investigation and withdrawal",
+      "hypothesis": "A foreground-bank fox approach, sniff and redirected departure is easier to read than the peripheral idle loop.",
+      "difference": "Right-bank fox action arc with a return route."
+    },
+    {
+      "id": "C03",
+      "name": "Sequential attention across the stream",
+      "hypothesis": "Staggering the deer and fox actions creates a discoverable sequence while keeping the forest dominant.",
+      "difference": "Two timed encounters, with different paths and no predator/prey claim."
+    }
+  ],
+  "prompt": [
+    "Verify the preserved scene/camera baseline, inspect native clips and reference-backed actions, and declare the resource budget and encounter requirements.",
+    "Produce three genuinely different 5–8-second encounter previews within the original camera path before surface polish; allow no more than two revisions per concept.",
+    "Use a fresh reviewer at each milestone. Evaluate unlabelled normal-speed footage with scoped gates, timestamps, counterexamples and separate model, tool and human evidence. Missing human or listening evidence remains unassessed.",
+    "Advance only a concept whose required preview gates pass; preserve absolute-time seeking and ground/occlusion coupling through actual travel. Do not replace locomotion with an idle blend.",
+    "Build the seasonal action timeline and shared live-world behavior, then assess both complete films and off-path live views. Target the current blocker; two unsuccessful attempts under one method require a substantive method change without replenishing budgets.",
+    "Accept only the current candidate with every required gate passed and every applicable grade at 4. Stop unresolved or await evidence at the applicable limit, publish the actual verdict and preserved alternatives, and never infer quality from delivery."
+  ],
+  "dimensions": [
+    {
+      "id": "sensory",
+      "name": "Sensory fidelity",
+      "artifacts": [
+        "summer",
+        "seasons",
+        "live"
+      ],
+      "facets": [
+        "visual",
+        "auditory"
+      ],
+      "anchors": [
+        "Missing or unusable sensory output",
+        "Readily apparent artificial form, material, motion detail or sound",
+        "Functional with noticeable synthetic compromises",
+        "Convincing under declared viewing/listening conditions, with minor defects",
+        "Reference-supported exceptional fidelity with negligible distracting defects"
+      ]
+    },
+    {
+      "id": "credibility",
+      "name": "Behavioral, physical and ecological credibility",
+      "artifacts": [
+        "preview",
+        "summer",
+        "seasons",
+        "live"
+      ],
+      "facets": [],
+      "anchors": [
+        "Required behavior absent or fundamentally implausible",
+        "Decorative motion or major sliding, collision or ecological defects",
+        "Readable behavior with noticeable physical or ecological compromises",
+        "Plausible purposeful action, support and interactions",
+        "Convincing referenced action across paths, transitions and off-path views"
+      ]
+    },
+    {
+      "id": "continuity",
+      "name": "Continuity and identity",
+      "artifacts": [
+        "preview",
+        "summer",
+        "seasons",
+        "live"
+      ],
+      "facets": [
+        "visual",
+        "auditory"
+      ],
+      "anchors": [
+        "Broken identity, scenery or unusable transition",
+        "Visible jumps, popping or major seams",
+        "Continuity works but noticeable defects remain",
+        "Coherent identities, paths and transitions with minor defects",
+        "Negligible discontinuities across full footage, seeking and interrupted live transitions"
+      ]
+    },
+    {
+      "id": "engagement",
+      "name": "Encounter readability and engagement",
+      "artifacts": [
+        "preview",
+        "summer",
+        "seasons",
+        "live"
+      ],
+      "facets": [],
+      "anchors": [
+        "Required encounter absent",
+        "Hard to notice or mainly a decorative loop",
+        "Readable but repetitive, weakly motivated or poorly staged",
+        "A convincing encounter develops and viewers describe meaningful changes unprompted",
+        "Convincing and engaging on repeated inspection with negligible distracting defects"
+      ]
+    },
+    {
+      "id": "operation",
+      "name": "Operational fitness",
+      "artifacts": [
+        "summer",
+        "seasons",
+        "live",
+        "docs"
+      ],
+      "facets": [],
+      "anchors": [
+        "Missing or unusable delivery",
+        "Major playback, navigation or performance defects",
+        "Functional with noticeable limitations",
+        "Convincing operation on declared supported configurations",
+        "Thoroughly evidenced operation with negligible defects across agreed conditions"
+      ]
+    },
+    {
+      "id": "explanation",
+      "name": "Explanatory integrity",
+      "artifacts": [
+        "docs"
+      ],
+      "facets": [],
+      "anchors": [
+        "Missing or materially false explanation",
+        "Major provenance, reasoning or reproducibility omissions",
+        "Useful but incomplete account",
+        "Accurate source-linked methods, limitations and reproduction",
+        "Independently reproduced, well-evidenced explanation under agreed conditions"
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "readability",
+      "name": "Unprompted readable action",
+      "artifacts": [
+        "preview",
+        "summer",
+        "seasons",
+        "live"
+      ],
+      "reviewer": "human",
+      "evidence": "An unfamiliar viewer locates the animal and describes its changing action without labels."
+    },
+    {
+      "id": "locomotion",
+      "name": "Purposeful travel",
+      "artifacts": [
+        "preview",
+        "summer",
+        "live"
+      ],
+      "reviewer": "tool_and_model",
+      "evidence": "A complete translating action with matched motion, start/stop/turn, visible support and actual displacement."
+    },
+    {
+      "id": "seasonal",
+      "name": "Seasonal development",
+      "artifacts": [
+        "seasons",
+        "live"
+      ],
+      "reviewer": "model_and_reference",
+      "evidence": "Reference-supported timeline and distinct rendered seasonal situations; a short summer preview cannot pass this."
+    },
+    {
+      "id": "continuity",
+      "name": "Preserved place and continuous identities",
+      "artifacts": [
+        "preview",
+        "summer",
+        "seasons",
+        "live"
+      ],
+      "reviewer": "tool_and_model",
+      "evidence": "Stable landmarks, no unexplained identity/path jumps, deterministic seeking and interrupted live season checks."
+    },
+    {
+      "id": "coupling",
+      "name": "Motion-relative physical coupling",
+      "artifacts": [
+        "preview",
+        "summer",
+        "seasons",
+        "live"
+      ],
+      "reviewer": "tool_and_model",
+      "evidence": "Foot support through travel, occlusion/shadows and relevant interactions, including a counterexample search."
+    },
+    {
+      "id": "delivery",
+      "name": "Required artifacts and access",
+      "artifacts": [
+        "summer",
+        "seasons",
+        "live",
+        "docs"
+      ],
+      "reviewer": "tool",
+      "evidence": "Correct current hashes, working public players/world and required modes; not a perceptual grade."
+    }
+  ],
+  "evidenceRules": {
+    "states": [
+      "scored",
+      "unassessed",
+      "not_applicable"
+    ],
+    "gateStates": [
+      "pass",
+      "fail",
+      "unassessed",
+      "not_applicable"
+    ],
+    "humanEngagementRequired": true,
+    "listeningRequired": true,
+    "pilot": {
+      "minimumUnfamiliarViewers": 3,
+      "questions": [
+        "Where did you first notice an animal?",
+        "Describe what it did and what changed.",
+        "What, if anything, made you want to keep watching?"
+      ],
+      "readabilityPass": "All three viewers locate the actor and correctly describe the declared action without labels; a project pilot, not population evidence."
+    },
+    "acceptance": "All applicable current artifact grades equal 4, all required gates pass, all required visual/auditory evidence assessed; no averaging or historical coordinate mixing.",
+    "physicalGuards": {
+      "minimumTravelMeters": 0.8,
+      "maxStanceSlipMeters": 0.05,
+      "maxSolePenetrationMeters": 0.03,
+      "maxIntendedStanceClearanceMeters": 0.015,
+      "scope": "Sampled kinematic screening, explicit intended stance versus swing; not a force, anatomy, balance or perceptual certificate."
+    }
+  },
+  "references": [
+    {
+      "url": "https://tevy.dev/models/roe-deer",
+      "use": "Pinned author motion recipe: in-place walk 1.2m/s, trot 3m/s. Artistic speed matching is not ecological calibration."
+    },
+    {
+      "url": "https://tevy.dev/models/red-fox",
+      "use": "Pinned author motion recipe: in-place walk 1m/s, trot 2.5m/s."
+    },
+    {
+      "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/mammals/roe-deer/",
+      "use": "Woodland browsing and seasonal appearance; not a detailed joint/gait reference."
+    },
+    {
+      "url": "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/mammals/fox/",
+      "use": "Bank investigation by a woodland omnivore is an authored plausible situation, not an observed visit."
+    }
+  ],
+  "outcomes": [
+    "active",
+    "accepted",
+    "stopped_unresolved",
+    "awaiting_evidence"
+  ]
+}

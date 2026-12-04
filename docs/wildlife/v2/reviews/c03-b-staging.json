@@ -1,0 +1,163 @@
+{
+  "version": 2,
+  "candidateId": "v2-c03-b",
+  "conceptId": "C03",
+  "methodId": "level-bank-settle-ik",
+  "sourceHash": "9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c",
+  "at": "2026-12-04T04:49:34.484Z",
+  "reviewDate": "2026-12-03",
+  "reviewer": {
+    "type": "model",
+    "id": "root-staging-counterexample"
+  },
+  "scope": "Authoring-stage visual staging counterexample in the actual B movie; no human readability grade.",
+  "viewingConditions": "Native1280x720 movie frames at2,5,6.8s and source-bound support stills; no normal-speed audience assessment.",
+  "humanAssessment": null,
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "unassessed"
+        },
+        "continuity": {
+          "state": "unassessed"
+        },
+        "engagement": {
+          "state": "unassessed"
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed"
+        },
+        "locomotion": {
+          "state": "unassessed"
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "unassessed"
+        },
+        "coupling": {
+          "state": "unassessed"
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "provisionalModelObservations": {
+    "engagement": {
+      "value": 2,
+      "notAHumanGrade": true,
+      "evidence": [
+        "Two staggered travels replace idle-only motion, but there is no conspicuous new consequence or interaction; rear/front-facing tiny silhouettes and trunk occlusion weaken the intended attention handoff.",
+        "The later fox remains near the same right-trunk edge, so the wide film can still read as nearly static except for water. Human interest remains unassessed."
+      ]
+    },
+    "visualFidelity": {
+      "value": 2,
+      "reason": "Native animal coating/anatomy and alpha-card foliage remain visibly synthetic under enlarged inspection. Preview sensory dimension is N/A."
+    },
+    "visualContinuity": {
+      "value": 3,
+      "notACombinedGrade": true,
+      "reason": "Frozen-source seeking and sampled native frames are coherent; no uninterrupted playback or listening claim."
+    }
+  },
+  "findings": [
+    {
+      "blockerId": "staging",
+      "methodId": "level-bank-settle-ik",
+      "failure": "At2–5s the deer head/forebody lies behind the large left trunk; around6.8s the fox presents a small nearly frontal silhouette against right-bank timber.",
+      "hypothesis": "Standing masks at a zero-length path used yaw zero and did not predict the animated route orientation.",
+      "change": "Reverse deer approach toward the viewer and turn fox travel to a lateral silhouette, on the same shallow bank.",
+      "prediction": "More head and torso pixels remain visible during approach and inspection without moving camera or landmarks.",
+      "test": "Compare native RGB time samples, then capture final C03 preview and fresh review.",
+      "result": "B is still visually occluded despite numerical support guards passing.",
+      "nextAction": "Use final C03 revision for orientation-aware staging.",
+      "resolved": false
+    }
+  ],
+  "independentChecks": {
+    "mediaSha256": "2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436",
+    "frozenSourceFilesVerified": 28,
+    "fullDecode": true,
+    "durationSeconds": 8,
+    "frames": 192,
+    "audioStreams": 0,
+    "video": "H264/yuv420p1280x72024fps",
+    "rawTraceRecomputed": {
+      "frozenFilesVerified": 28,
+      "actors": {
+        "roe-doe": {
+          "travel": 2.433105012119287,
+          "phaseStanceSlip": 0.0000535340919862441,
+          "penetration": 0.000998669483701864,
+          "stanceClearance": 0.00004442594171161218,
+          "targetError": 0.00019893260949011322
+        },
+        "red-fox": {
+          "travel": 1.264911064067352,
+          "phaseStanceSlip": 0.011491097320219119,
+          "penetration": 0.0009849361149696367,
+          "stanceClearance": 0.014307424945662728,
+          "targetError": 0.0660915321681145
+        }
+      },
+      "maximumAdjacentFoot": {
+        "meters": 0.1708152743752327,
+        "time": 1.7916666666666667,
+        "actor": "roe-doe",
+        "foot": "hind_hoof_R",
+        "soleMinimums": [
+          0.07332591692384627,
+          0.07225544830665398
+        ],
+        "intendedStance": [
+          false,
+          false
+        ],
+        "desiredLift": [
+          0.07331961924194833,
+          0.07224277011316901
+        ],
+        "rootDelta": 0.05229518688404813
+      }
+    },
+    "frozenRig": {
+      "repetitions": 20,
+      "time": 2,
+      "identicalFloat32BoneQuaternions": true,
+      "nonmonotonicSeek": [
+        2,
+        7,
+        1,
+        2
+      ],
+      "seekStable": true,
+      "texturesOmitted": true
+    }
+  },
+  "limitations": [
+    "Same-model separate execution, not independent human/ecology/biomechanics expert validation.",
+    "No shared browser; no uninterrupted normal-speed perceptual playback or listening claimed.",
+    "The new slip metric excludes intended swing samples. It must not be compared as a like-for-like reduction against the earlier geometric-only slip metric. Positive rest clearance is a separately added guard.",
+    "Sampled trace and untextured frozen-rig checks do not test complete wood collisions, contact forces, full anatomy or audience discoverability.",
+    "No complete seasonal film, auditory facet or off-path live acceptance."
+  ],
+  "finalDisposition": "Do not select C03-b yet. Travelling actions and sampled continuity are supported; new support guards are improved, but actual wide-view staging remains weak and clear visual support evidence and unfamiliar-human readability/interest are missing. No grade4 or full acceptance claim."
+}

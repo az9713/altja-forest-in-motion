@@ -2,9 +2,23 @@
 
 A navigable Three.js woodland stream inspired by a still photograph: mossy rocks, rough trunks, ferns, fallen timber, reflective flowing water, light shafts and drifting particles. A native 3D roe-deer adaptation and red fox inhabit opposite banks, with continuous pose animation, seasonal coat shading and optional synthesized river/rustle sound.
 
-## Wildlife artifacts: view and play
+## V2 wildlife encounters: current experiments
 
-These are the current wildlife versions of the world and both films. Each contains the same two animals: a roe-deer adaptation and a red fox. They animate in place; they do not walk through the forest. This is a published prototype that has **not passed the quality rubric**.
+**[Watch the latest motion studies](https://az9713.github.io/altja-forest-in-motion/wildlife-v2-review.html#v2-c03-c)** · **[Explore the v2 3D prototype](https://az9713.github.io/altja-forest-in-motion/?wildlife=v2&concept=C03)**
+
+[![Play the latest eight-second encounter](public/media/wildlife-v2/v2-c03-c.jpg)](https://az9713.github.io/altja-forest-in-motion/wildlife-v2-review.html#v2-c03-c)
+
+Click the image to open an HTML video player. [Download the MP4](https://az9713.github.io/altja-forest-in-motion/media/wildlife-v2/v2-c03-c.mp4). These are silent motion studies, not accepted replacement films. The v2 world has walking, inspection and departure in one authored encounter; **Replay encounter** restarts the animals while preserving your camera and selected season. Four seasonal appearances remain available; distinct seasonal behavior and new complete soundtracks/films have not advanced through the preview gate.
+
+The implementation produced three concepts and six captured previews in total. Your feedback prioritized the two-animal concept. Its three allowed previews are preserved, including failed approaches. Ground-relative stance/swing targets, bounded inverse kinematics, shallow routes and finite settling steps replace fixed-root idling. Optional near-view fur shells are disabled in v2 after matched views exposed stretched white triangles; native textured skin remains.
+
+**Quality verdict: stopped unresolved; not accepted.** The review page and ledger distinguish failed gates, provisional model grades and missing human evidence. The declared pilot requires three unfamiliar viewers; the supplied familiar-author feedback guides development but does not satisfy it. Full seasonal production cannot bypass that gate. The earlier films below remain preserved.
+
+[Executable v2 prompt, rubric and limits](https://az9713.github.io/altja-forest-in-motion/wildlife-brief-and-rubric-v2.html) · [Development Journey 4: mathematics, experiments and stopping evidence](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-4.html) · [Versioned reviews](docs/wildlife/v2/reviews/) · [Source-bound ledger and capture evidence](artifacts/wildlife-v2/) · [Active plan](docs/wildlife/v2/PLAN.md).
+
+## Preserved v1 wildlife artifacts: view and play
+
+These are the preserved v1 wildlife versions of the world and both films. Each contains the same two animals: a roe-deer adaptation and a red fox. They animate in place; they do not walk through the forest. This is a published prototype that has **not passed the quality rubric**.
 
 **[Explore the four-season 3D world with wildlife](https://az9713.github.io/altja-forest-in-motion/?v=wildlife-8)** — move around the live scene yourself. Open **Seasons** in the header, then choose Spring / Summer / Autumn / Winter or use the continuous year slider. Changing seasons preserves your camera position. The menu starts closed and dismisses after selection so it does not cover the forest.
 
@@ -26,7 +40,7 @@ Click either thumbnail or its **Play** title to open the video player, then pres
 
 **[Why the wildlife film is uninteresting despite the ambitious prompt and rubric](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html#why-uninteresting):** fixed anchors and repeated poses replaced purposeful encounters; staging hid much of the action; technical refinements left the weak behavior design intact. The postmortem explains the failures of execution, evaluation and the plateau rule, with links to the source and historical reviews.
 
-**[Verbatim reflections and the implementation plan](https://az9713.github.io/altja-forest-in-motion/wildlife-reflections-and-plan.html)** — two tabs preserve the exact response about improving the prompt, rubric and iteration policy, and set out the files, gates, review evidence and bounded workflow planned for v2. The proposal is documented; it has not been activated as a new production run.
+**[Verbatim reflections and the implementation plan](https://az9713.github.io/altja-forest-in-motion/wildlife-reflections-and-plan.html)** — two tabs preserve the exact response about improving the prompt, rubric and iteration policy, and set out the files, gates, review evidence and bounded workflow planned for v2. The original proposal is preserved; its executed v2 continuation and current evidence are linked above.
 
 ## Wildlife: how it works
 

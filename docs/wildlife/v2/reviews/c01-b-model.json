@@ -1,0 +1,279 @@
+{
+  "version": 2,
+  "candidateId": "v2-c01-b",
+  "conceptId": "C01",
+  "methodId": "phase-locked-terrain-ik",
+  "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+  "at": "2026-12-04T03:51:18.869Z",
+  "reviewDate": "2026-12-03",
+  "timezone": "America/Los_Angeles",
+  "reviewer": {
+    "type": "model",
+    "id": "/root/review_v2_c01_b"
+  },
+  "scope": "Frozen C01-b preview only, compared with C01-a retained evidence. Independent full decode, eight wide timeline samples, targeted adjacent crops, raw-trace recomputation, frozen-source/asset hash verification and frozen-rig repeat/seek reconstruction. No full seasonal film or off-path live assessment.",
+  "viewingConditions": "Native1280x720 decoded JPEGs and native-size crops. Offline inspection only as requested while root captured other concepts. No uninterrupted normal-speed perceptual viewing and no listening claim.",
+  "humanAssessment": null,
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "scored",
+          "value": 2,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection.",
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: independently recomputed grounded-band displacement0.047341104m, minimum-sole penetration0.003548998m and maximum joint-target error0.000316530m. These are sampled kinematic results, not a visual or anatomical certificate.",
+            "Rendered3–7.5s pose follows the steep bank normal strongly; anatomy/posture remains visibly constructed and has not been reference-calibrated. The support improvement does not certify balance, forces or anatomical ranges."
+          ]
+        },
+        "continuity": {
+          "state": "unassessed",
+          "facets": {
+            "visual": {
+              "state": "scored",
+              "value": 3,
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+                "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay.",
+                "28 frozen source/asset hashes and registered MP4 hash independently verified; all192 frames decode, camera/landmark identities remain coherent in inspected timeline.",
+                "Independent frozen-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 yield exactly equal Float32 bone matrices. Four captured-time joint comparisons have maximum difference3.14e−11m."
+              ]
+            },
+            "auditory": {
+              "state": "unassessed",
+              "reason": "Silent motion study; no auditory assessment."
+            }
+          }
+        },
+        "engagement": {
+          "state": "unassessed",
+          "reason": "Unfamiliar human pilot absent; provisional model opinion retained separately."
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed",
+          "reason": "Requires declared unfamiliar-human pilot."
+        },
+        "locomotion": {
+          "state": "pass",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection."
+          ],
+          "scope": "A complete translating approach and inspection are present; support and engagement have separate verdicts."
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "pass",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay.",
+            "28 frozen source/asset hashes and registered MP4 hash independently verified; all192 frames decode, camera/landmark identities remain coherent in inspected timeline.",
+            "Independent frozen-rig reconstruction:100 evaluations at t3 and nonmonotonic seek1→7→3 yield exactly equal Float32 bone matrices. Four captured-time joint comparisons have maximum difference3.14e−11m."
+          ],
+          "scope": "Sampled visual/articulated continuity and deterministic source behavior only. No audiovisual or18-second/live/seasonal certification."
+        },
+        "coupling": {
+          "state": "unassessed",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c01-b/capture.json: independently recomputed grounded-band displacement0.047341104m, minimum-sole penetration0.003548998m and maximum joint-target error0.000316530m. These are sampled kinematic results, not a visual or anatomical certificate.",
+            "Decoded native wide frames at0,1,2,3,4,5,6,7.5s: early deer movement is substantially concealed by trunk/understory; later head/torso are readable when sought, while meaningful support remains partly masked by the diagonal timber/vegetation."
+          ],
+          "reason": "The numerical guard passes, but default wide footage conceals too much of the feet to independently establish the complete visual support claim through travel. No clear new planted-foot failure was identified in inspected visible segments. A matched off-path contact diagnostic would resolve this evidence gap."
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "provisionalModelObservations": {
+    "engagement": {
+      "value": 2,
+      "notAHumanGrade": true,
+      "evidence": [
+        "artifacts/wildlife-v2/v2-c01-b/capture.json: notice→approach→inspect; root travels3.059411708m; decoded wide frames show emergence and subsequent lowered-head inspection.",
+        "Decoded native wide frames at0,1,2,3,4,5,6,7.5s: early deer movement is substantially concealed by trunk/understory; later head/torso are readable when sought, while meaningful support remains partly masked by the diagonal timber/vegetation."
+      ],
+      "reason": "A real encounter develops, but it remains small/peripheral and partly hidden. No audience interest is certified."
+    },
+    "visualFidelity": {
+      "value": 2,
+      "notAnApplicableCombinedGrade": true,
+      "reason": "Simplified anatomy/coating and forest cards remain visible; sensory isN/A for preview under this contract."
+    },
+    "visualContinuity": {
+      "value": 3,
+      "notACombinedGrade": true,
+      "evidence": [
+        "artifacts/wildlife-v2/v2-c01-b/capture.json: hind_hoof_R displacement0.148225108m at2.375s is predominantly forward(Δz0.145095m) while its lowest sole sample is0.072453m above terrain. Neighboring steps at2.333/2.417s are0.143664/0.143248m. This is a smooth airborne-swing peak, not an isolated planted-foot teleport.",
+        "artifacts/wildlife-v2/v2-c01-b/capture.json: largest adjacent hoof displacement after root stopping(time>=4.625s) is0.015991852m at5.167s; prior C01-a had0.236682375m at5.333s. Native decoded crops over5.0–5.5s no longer show the former pronounced foreleg relocation/splay."
+      ]
+    }
+  },
+  "findings": [
+    {
+      "severity": "medium",
+      "blockerId": "coupling-evidence",
+      "methodId": "phase-locked-terrain-ik",
+      "failure": "Complete visible contact cannot be assessed from the occluded wide-shot supports, despite materially improved sampled support metrics.",
+      "hypothesis": "The apparent support uncertainty is now primarily a visibility/evidence gap rather than the former permanent-target defect.",
+      "change": "Render matched off-path foot-level diagnostics from the frozen candidate at stance, swing and browse times; retain the final movie camera and show both views as distinct evidence.",
+      "prediction": "Visible contact/swing and limb shape can be compared against the measured intervals without inferring a pass from the numeric threshold.",
+      "test": "Inspect all four feet in matched diagnostic views at1.5–2.5s and4.8–5.6s, then keep the final wide-view unlabelled human test separate.",
+      "result": "Numerical slip guard passes at0.04734m and target error is0.000317m; the wide film partially masks the supports, so the model coupling verdict remainsU.",
+      "nextAction": "Resolve the support-evidence gap before selection; do not spend a revision solely to suppress the benign airborne-swing maximum.",
+      "resolved": false
+    },
+    {
+      "severity": "medium",
+      "blockerId": "readability",
+      "methodId": "phase-locked-terrain-ik",
+      "failure": "The early approach remains concealed and the encounter remains peripheral in the unchanged wide composition.",
+      "hypothesis": "An unfamiliar viewer following the stream may notice the animal only after most of its travel has occurred.",
+      "change": "Collect the declared unlabelled pilot and, if it fails, retime the route/reveal through an existing gap rather than add surface detail.",
+      "prediction": "Viewer descriptions distinguish the arrival from the final browsing pose without location cues.",
+      "test": "Three unfamiliar-viewer observations under the declared protocol; inspect native wide footage rather than only enlarged crops.",
+      "result": "Model can locate the later encounter, but early travel is substantially occluded and no human evidence exists.",
+      "nextAction": "Keep readability and engagementU; test the encounter rather than treating3.06m travel as interest.",
+      "resolved": false
+    }
+  ],
+  "independentChecks": {
+    "frozenSourceFilesVerified": 28,
+    "mediaSha256": "f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431",
+    "fullDecode": true,
+    "durationSeconds": 8,
+    "frames": 192,
+    "audioStreams": 0,
+    "rawTraceRecomputed": {
+      "roe-doe": {
+        "travel": 3.059411708155672,
+        "slip": 0.047341104317654044,
+        "penetration": 0.00354899775076456,
+        "error": 0.0003165295881576368,
+        "worstSlip": {
+          "start": 1.5,
+          "end": 2.1666666666666665,
+          "foot": "hind_hoof_R"
+        }
+      },
+      "red-fox": {
+        "travel": 0,
+        "slip": 0.0011385485487862901,
+        "penetration": 0,
+        "error": 0.000009993018554473056,
+        "worstSlip": {
+          "start": 0,
+          "end": 6.875,
+          "foot": "hind_hoof_R"
+        }
+      }
+    },
+    "frozenRigRepeat": {
+      "repetitions": 100,
+      "time": 3,
+      "maxMatrixDelta": 0,
+      "nonMonotonicSeek": [
+        1,
+        7,
+        3
+      ],
+      "seekMaxMatrixDelta": 0,
+      "maxCapturedJointDelta": 3.131339632034269e-11,
+      "largestAfterStop": [
+        {
+          "time": 5.166666666666667,
+          "foot": "front_hoof_L",
+          "distance": 0.015991851846763196
+        },
+        {
+          "time": 5.5,
+          "foot": "front_hoof_L",
+          "distance": 0.012120227466168396
+        },
+        {
+          "time": 5.541666666666667,
+          "foot": "front_hoof_L",
+          "distance": 0.0048347762916172024
+        },
+        {
+          "time": 5.333333333333333,
+          "foot": "front_hoof_R",
+          "distance": 0.004429872249545947
+        },
+        {
+          "time": 5.291666666666667,
+          "foot": "front_hoof_R",
+          "distance": 0.003972004501602511
+        }
+      ]
+    },
+    "maximumAdjacentFootDisplacement": {
+      "time": 2.375,
+      "previousTime": 2.3333333333333335,
+      "name": "roe-doe",
+      "foot": "hind_hoof_R",
+      "delta": [
+        0.029305855708377848,
+        -0.007709379151637941,
+        0.14509450361222864
+      ],
+      "distance": 0.14822510814360368,
+      "rootDelta": [
+        0.008885220203602273,
+        -0.002718101471905876,
+        0.04442610101800826
+      ],
+      "min": 0.07245341082342227,
+      "max": 0.10279134428900372,
+      "error": 0.00000843050120388614
+    },
+    "temporaryInspectionEvidence": "artifacts/qa/c01-b-independent-review (ignored, reproducible extracts)"
+  },
+  "comparisonWithC01a": {
+    "sampledStanceSlipMeters": [
+      0.40140309153304016,
+      0.047341104317654044
+    ],
+    "maxTargetErrorMeters": [
+      0.21469599502515327,
+      0.0003165295881576368
+    ],
+    "largestPostStopAdjacentFootDisplacementMeters": [
+      0.23668237549305593,
+      0.015991851846763196
+    ],
+    "credibilityGrades": [
+      1,
+      2
+    ],
+    "provisionalVisualContinuityGrades": [
+      2,
+      3
+    ],
+    "staging": "The same root path and wide camera retain the original early occlusion/readability risk."
+  },
+  "limitations": [
+    "Separate model execution is not independent human or ecological-expert validation.",
+    "Offline sampling and numerical reconstruction are not uninterrupted normal-speed audiovisual assessment.",
+    "The0.148m maximum is an airborne swing peak with smooth neighboring magnitudes; maximum displacement alone is not a discontinuity detector.",
+    "Sampled joint/sole-band metrics do not establish sole friction, force balance, anatomical limits or complete collision freedom.",
+    "Partly concealed feet prevent a strong visual support verdict; an off-path diagnostic is still needed.",
+    "The8-second preview does not certify18-second live behavior, interrupted seasons, or complete summer/seasonal deliverables."
+  ],
+  "recommendation": "C01-b is a substantial mechanical improvement over C01-a. Do not reject it merely for the0.148m airborne-swing peak, and do not select it solely because numerical guards pass. Resolve contact-visibility evidence and the declared human readability pilot before full production."
+}

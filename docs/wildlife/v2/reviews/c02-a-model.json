@@ -1,0 +1,195 @@
+{
+  "version": 2,
+  "candidateId": "v2-c02-a",
+  "conceptId": "C02",
+  "sourceHash": "4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743",
+  "at": "2026-12-04T03:55:31.071Z",
+  "reviewDate": "2026-12-03",
+  "reviewer": {
+    "id": "/root/review_v2_c02_a",
+    "type": "model"
+  },
+  "scope": "Actual frozen8-second C02-a preview only: independently verified source/asset/media identities, complete decode,16 timeline samples and12 targeted exact-frame crops, raw trace recomputation and headless frozen-rig repeat/seek checks. No shared browser use or uninterrupted normal-speed viewing.",
+  "viewingConditions": "1280x720 H.26424fps,192frames,8seconds,silent. Native-resolution frames and enlarged right-bank crops inspected; crops aid diagnosis but do not establish unprompted wide-film readability.",
+  "notAHumanReview": true,
+  "humanAssessment": null,
+  "artifacts": [
+    {
+      "kind": "preview",
+      "sha256": "3c060aafdf3ebd2468f7948904e978bc33609ab05e16c66ece0109cafe39c7c3",
+      "grades": {
+        "sensory": {
+          "state": "not_applicable"
+        },
+        "credibility": {
+          "state": "scored",
+          "value": 2,
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c02-a/capture.json",
+            "artifacts/wildlife-v2/v2-c02-a/motion-audit.json",
+            "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-v2-motion.js",
+            "public/media/wildlife-v2/v2-c02-a.mp4"
+          ]
+        },
+        "continuity": {
+          "state": "unassessed",
+          "facets": {
+            "visual": {
+              "state": "scored",
+              "value": 3,
+              "evidence": [
+                "artifacts/wildlife-v2/v2-c02-a/capture.json",
+                "public/media/wildlife-v2/v2-c02-a.mp4"
+              ]
+            },
+            "auditory": {
+              "state": "unassessed"
+            }
+          }
+        },
+        "engagement": {
+          "state": "unassessed"
+        },
+        "operation": {
+          "state": "not_applicable"
+        },
+        "explanation": {
+          "state": "not_applicable"
+        }
+      },
+      "gates": {
+        "readability": {
+          "state": "unassessed",
+          "reason": "Declared three-unfamiliar-viewer evidence is absent; model inspection cannot certify it."
+        },
+        "locomotion": {
+          "state": "pass",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c02-a/capture.json",
+            "public/media/wildlife-v2/v2-c02-a.mp4"
+          ],
+          "reason": "Model sees an approach, lowered-head inspection, turn and ongoing departure; independent trace has3.535m travel and a completed approach-to-stop episode. The withdrawal itself continues past the8-second crop."
+        },
+        "seasonal": {
+          "state": "not_applicable"
+        },
+        "continuity": {
+          "state": "pass",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c02-a/capture.json",
+            "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-v2-motion.js",
+            "public/media/wildlife-v2/v2-c02-a.mp4"
+          ],
+          "reason": "Scoped model visual pass: coherent fox/scenery identity and root/camera trajectory across inspected8seconds, plus exact frozen-rig repeat/nonmonotonic seek. No audible or full-live/seasonal certification. The largest14.86cm hoof step is raised swing motion with a moving root, and is not by itself proof of a discontinuity."
+        },
+        "coupling": {
+          "state": "fail",
+          "evidence": [
+            "artifacts/wildlife-v2/v2-c02-a/capture.json",
+            "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/src/wildlife-v2-motion.js",
+            "public/media/wildlife-v2/v2-c02-a.mp4"
+          ],
+          "reason": "During stationary inspection and zero walk weight, the intended grounded right hind foot remains3.96–4.03cm above terrain over29samples from3.2083 to4.375s, with up to7.17cm target error. Guard passes for slip/penetration do not establish a reachable planted stop pose."
+        },
+        "delivery": {
+          "state": "not_applicable"
+        }
+      }
+    }
+  ],
+  "provisionalModelOpinion": {
+    "engagement": 2,
+    "visualFidelity": 2,
+    "visualContinuity": 3,
+    "notFormalHumanGrades": true,
+    "reason": "There is an observable approach/inspection/turn arc, but the fox stays a small peripheral orange silhouette; early supports are hidden by bank timber and the turn is strongly foreshortened. More action than a fixed-root loop is not a demonstrated audience preference."
+  },
+  "observations": {
+    "motion": "Fox root travels from roughly(8.1,-1) toward(7.5,1), pauses and lowers its head, turns, then begins returning. Native timeline samples show a changing situation rather than only an idle loop. At8seconds it has not completed the planned9.1second withdrawal.",
+    "physical": "The minimum-clearance/target-error mismatch during inspect is a support defect in the frozen solved rig. The affected rear foot is partly concealed in the wide picture, so the4cm value is numerical geometric evidence, not a claimed clearly visible ruler measurement. Smooth native anatomy/coating and compressed/foreshortened legs remain noticeable in enlarged crops.",
+    "continuity": "Camera, landmarks and actor identity stay coherent in sampled footage. Frozen-rig repeated time and nonmonotonic seeks are exact. Largest adjacent hoof displacement occurs during swing: its1.5833–1.625s sole minima are4.45cm and3.95cm, with0.0445m root travel, so treating that scalar alone as an unexplained jump would overstate the evidence.",
+    "readability": "Fox moves into a clearer bank gap by about2–3seconds, but its native-scale wide-frame size remains small and bank logs conceal support. Unprompted human discovery and engagement remainU."
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "blockerId": "coupling",
+      "methodId": "phase-locked-terrain-ik",
+      "failure": "The right hind foot remains above its intended grounded target throughout the stationary inspection interval.",
+      "hypothesis": "Distance-driven gait stops mid-step, then zero walk weight removes the swing lift without completing a reachable settling step. The short-legged fox cannot reach the resulting frozen anchor under current pose constraints.",
+      "change": "Finish and settle the pending footstep into a reachable resting support pose before holding the inspection state; explicitly distinguish intended stance from swing and evaluate positive clearance as well as penetration. Retain source-pose bounds and deterministic seeking.",
+      "prediction": "After a smooth settling interval, intended planted-foot clearance is at most0.01m and target error at most0.01m during the inspection hold, without introducing a visible snap or increasing sliding. These are proposed blocker-specific test targets, not retroactive global score thresholds.",
+      "test": "Re-render C02 within the existing camera, recompute every stationary inspect sample, inspect the actual encoded support/turn transition and repeat frozen seek checks. Report desired contact state so an intentional raised paw is not misclassified.",
+      "result": "Independent recomputation found29/29 stationary-inspection samples with hind_hoof_R minimum clearance0.039566–0.040338m from3.208333 to4.375s; maximum rest target error0.071659m. The supplied slip/penetration guards pass but do not detect this sustained positive clearance.",
+      "nextAction": "Correct the stopping/support method before selecting C02 for full production; keep human readability and engagement unassessed.",
+      "resolved": false
+    }
+  ],
+  "independentChecks": {
+    "mediaSha256": "3c060aafdf3ebd2468f7948904e978bc33609ab05e16c66ece0109cafe39c7c3",
+    "mediaBytes": 10274399,
+    "frozenSourceFilesVerified": 28,
+    "sourceFingerprintVerified": true,
+    "completeDecode": true,
+    "durationSeconds": 8,
+    "frames": 192,
+    "audioStreams": 0,
+    "rawTraceRecomputed": {
+      "rootTravelMeters": 3.5351084028076096,
+      "maxStanceSlipMeters": 0.049596906563347955,
+      "maxSolePenetrationMeters": 0.007920272078307256,
+      "maxTargetError": 0.07165873757070151,
+      "phases": [
+        "notice",
+        "approach",
+        "inspect",
+        "depart"
+      ],
+      "hasWalkClip": true,
+      "maxFootFrameJumpMeters": 0.14862118098846336,
+      "maxFootFrameJumpAt": {
+        "time": 1.625,
+        "foot": "hind_hoof_R"
+      },
+      "maximumSlipAt": {
+        "time": 1.75,
+        "foot": "hind_hoof_L",
+        "phase": "approach"
+      },
+      "completeAction": true
+    },
+    "cameraMaximumMatrixDifference": 7.105427357601002e-15,
+    "frozenRigRepeat": {
+      "time": 4.25,
+      "repetitions": 100,
+      "maxMatrixDelta": 0,
+      "nonMonotonicSeek": [
+        1,
+        7,
+        4.25
+      ],
+      "seekMaxMatrixDelta": 0
+    },
+    "stationaryInspection": {
+      "samples": 29,
+      "hoverSamples": 29,
+      "interval": [
+        3.2083333333333335,
+        4.375
+      ],
+      "minimumHoverMeters": 0.03956612443387053,
+      "maximumHoverMeters": 0.04033784950705788,
+      "maximumTargetErrorMeters": 0.07165873757070151
+    },
+    "temporaryInspectionEvidence": "artifacts/qa/c02-a-independent-review; ignored diagnostic extracts, reproducible from retained MP4, not a public dependency"
+  },
+  "limitations": [
+    "Same-model separate execution is not blinded human or field-expert validation.",
+    "No shared browser use, uninterrupted normal-speed perceptual viewing, physical-device test or human interest pilot.",
+    "The silent clip provides no auditory-fidelity/continuity assessment.",
+    "Sixteen timeline samples and twelve targeted exact frames plus the full numeric trace do not establish every pixel transition, full collision freedom or natural balance.",
+    "Stance-band clearance/slip is a geometric heuristic; coupling failure here is supported by the authored zero-lift inspection intent and unresolved target, not a force model.",
+    "This preview cannot pass seasonal development, complete withdrawal beyond8seconds, final summer/seasons delivery or off-path live behavior."
+  ],
+  "recommendation": "Do not select C02-a yet. Correct the inspection stop/support, preserve its useful action arc, collect the declared human observations separately, and do not reject ordinary swing movement solely because its adjacent displacement is large."
+}
