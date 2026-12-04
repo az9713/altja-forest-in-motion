@@ -13,8 +13,9 @@ import {
   verifyRunBytes,
   registerEncoded,
 } from "./lib/wildlife-v2-store.mjs";
-const root = fileURLToPath(new URL("../", import.meta.url)),
-  dir = await fs.mkdtemp(path.join(root, "artifacts/qa/v2-store-test-"));
+const root = fileURLToPath(new URL("../", import.meta.url));
+await fs.mkdir(path.join(root, "artifacts/qa"), { recursive: true });
+const dir = await fs.mkdtemp(path.join(root, "artifacts/qa/v2-store-test-"));
 const snapshot = await sourceSnapshot(root);
 for (const file of Object.keys(snapshot.files)) {
   const out = path.join(dir, file);

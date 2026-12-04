@@ -2247,8 +2247,8 @@
       "sha256": "440b4ffbb974892fceecbd5c4edc0c828058c8774f966298e85d1b1a2c0bcfc9"
     },
     "scripts/check-wildlife-v2-store.mjs": {
-      "bytes": 7974,
-      "sha256": "e6dbc277bfeba34ced91af2e7fb9047a6a71f3d5f2c19ade3e1fe5112c273b2f"
+      "bytes": 8048,
+      "sha256": "10ec4ba120870f73cc411525eef915c34c95993dc10fcf070326339d96f0b4d3"
     },
     "scripts/check-wildlife-v2.mjs": {
       "bytes": 6715,
