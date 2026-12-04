@@ -1232,7 +1232,7 @@ export function createPreviewExport({
     },
   };
 }
-</code></pre></details><details class="source"><summary>src/main.js <span>392 lines</span></summary><p class="hash">SHA-256 f65404831fa6b336f0299d631c16ed7cfee9291666c4adf4196caff5e0a7653a</p><pre><code>import * as THREE from &quot;three&quot;;
+</code></pre></details><details class="source"><summary>src/main.js <span>396 lines</span></summary><p class="hash">SHA-256 83c75695c11e91227791865d0036e9a7fc3a034266fb5bd8121f75863b60455e</p><pre><code>import * as THREE from &quot;three&quot;;
 import { OrbitControls } from &quot;three/addons/controls/OrbitControls.js&quot;;
 import { EffectComposer } from &quot;three/addons/postprocessing/EffectComposer.js&quot;;
 import { RenderPass } from &quot;three/addons/postprocessing/RenderPass.js&quot;;
@@ -1345,6 +1345,10 @@ async function init() {
   seasons?.update(seasonTime, 0);
   $(&quot;#load-status&quot;).textContent = &quot;Watching for wildlife…&quot;;
   const wildlife = await createWildlife(scene, renderer);
+  if (wildlife.restartEncounter &amp;&amp; !captureMode) {
+    $(&quot;#replay-encounter&quot;).hidden = false;
+    $(&quot;#replay-encounter&quot;).onclick = () =&gt; wildlife.restartEncounter(t);
+  }
   const seasonVisible = (visible, restoreFocus = false) =&gt; {
     $(&quot;#season-panel&quot;).hidden = !visible;
     $(&quot;#season-toggle&quot;).ariaExpanded = String(visible);
@@ -1979,7 +1983,7 @@ select {
     animation: none;
   }
 }
-</code></pre></details><details class="source"><summary>index.html <span>122 lines</span></summary><p class="hash">SHA-256 06020c6a0d80afa081a34f1d7ff988694fac815677b7fffea69f056392af6eee</p><pre><code>&lt;!doctype html&gt;
+</code></pre></details><details class="source"><summary>index.html <span>123 lines</span></summary><p class="hash">SHA-256 be647cce3cc43538e543e1f826cc6edc0d8bdf3467d81f4826f1be9d92aea652</p><pre><code>&lt;!doctype html&gt;
 &lt;html lang=&quot;en&quot;&gt;
   &lt;head&gt;
     &lt;meta charset=&quot;UTF-8&quot; /&gt;
@@ -2009,6 +2013,7 @@ select {
         &gt;
           Seasons
         &lt;/button&gt;
+        &lt;button id=&quot;replay-encounter&quot; hidden&gt;Replay encounter&lt;/button&gt;
         &lt;button id=&quot;sound&quot; aria-pressed=&quot;false&quot;&gt;Sound off&lt;/button
         &gt;&lt;button id=&quot;pause&quot; aria-pressed=&quot;false&quot;&gt;Pause&lt;/button
         &gt;&lt;button

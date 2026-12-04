@@ -6,3 +6,6 @@
 *.woff2 binary
 *.ttf binary
 *.mp4 binary
+
+# Preserve byte-exact source evidence without checkout newline conversion.
+artifacts/wildlife-v2/sources/** -text

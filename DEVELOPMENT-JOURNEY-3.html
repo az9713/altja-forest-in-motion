@@ -267,7 +267,7 @@ export function browsingWeight(seconds, winter, actor) {
     (actor.species === "deer" ? 0.82 : 0.72) * wave ** 2 * (1 - 0.35 * winter)
   );
 }
-</code></pre></details><details><summary>src/wildlife-actors.js</summary><p class="hash">SHA-256 cbc7fc317cfdd82a5270b8ac9b1331ed4c529bdbd2530044215e4b7c70db5a9b</p><pre><code>import * as THREE from "three";
+</code></pre></details><details><summary>src/wildlife-actors.js</summary><p class="hash">SHA-256 369d8d62e310e38724da1585fe259e567b49167f523473fa8a175f49bbc31fef</p><pre><code>import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { KTX2Loader } from "three/addons/loaders/KTX2Loader.js";
 import { MeshoptDecoder } from "three/addons/libs/meshopt_decoder.module.js";
@@ -386,8 +386,26 @@ export async function createWildlife(scene, renderer) {
   });
   const headRotation = new THREE.Quaternion(),
     axis = new THREE.Vector3(0, 1, 0);
+  const query = new URLSearchParams(location.search);
+  const encounter =
+    query.get("wildlife") === "v2"
+      ? (await import("./wildlife-v2-motion.js")).createEncounterMotion(
+          actors,
+          models,
+          query.get("concept") || "C03",
+        )
+      : null;
+  let encounterOrigin = 0;
   function update(seconds, season = 12) {
     winter.value = seasonWeights(season)[3];
+    if (encounter) {
+      encounter.update(
+        Math.max(0, seconds - encounterOrigin),
+        season,
+        winter.value,
+      );
+      return;
+    }
     for (const actor of actors) {
       actor.browseWeight = browsingWeight(seconds, winter.value, actor);
       actor.idle.setEffectiveWeight(1 - actor.browseWeight);
@@ -412,6 +430,9 @@ export async function createWildlife(scene, renderer) {
   function diagnostics() {
     return {
       thinnedInstances,
+      protocol: encounter ? "v2-prototype" : "v1",
+      concept: encounter?.concept || null,
+      method: encounter?.method || null,
       seasonWinter: winter.value,
       actors: actors.map((a) =&gt; ({
         name: a.name,
@@ -420,6 +441,7 @@ export async function createWildlife(scene, renderer) {
         yaw: a.object.rotation.y,
         anatomy: a.anatomy,
         browseWeight: a.browseWeight,
+        motion: a.motion || null,
         feet: a.stance.diagnostics(),
         triangles: a.mesh.geometry.index.count / 3,
       })),
@@ -427,7 +449,11 @@ export async function createWildlife(scene, renderer) {
   }
   function setCamera(camera) {
     for (const a of actors) {
-      const near = camera.position.distanceTo(a.object.position) &lt; 9;
+      // Moving v2 poses exposed stretched shell triangles in matched A/B views.
+      // Keep the textured native skin and strand shader; disable the unstable
+      // optional shell geometry until its deformation is corrected.
+      const near =
+        !encounter &amp;&amp; camera.position.distanceTo(a.object.position) &lt; 9;
       for (const shell of a.fuzz) shell.visible = near;
     }
   }
@@ -441,6 +467,11 @@ export async function createWildlife(scene, renderer) {
     update,
     setCamera,
     diagnostics,
+    restartEncounter: encounter
+      ? (seconds) =&gt; {
+          encounterOrigin = seconds;
+        }
+      : null,
   };
 }
 </code></pre></details><details><summary>src/wildlife-rig.js</summary><p class="hash">SHA-256 f98dbc6a04899510b85390dde8bedbef8e5a23bcf8f73b8a7eab27bc43468eb9</p><pre><code>import * as THREE from "three";
@@ -2271,7 +2302,7 @@ export function positionPreviewListener(camera, seconds, duration) {
   camera.updateMatrixWorld();
   return camera;
 }
-</code></pre></details><details><summary>src/capture-session.js</summary><p class="hash">SHA-256 b725b2eecd42e7fb3bfda8d819b6411d6331a1f62ad3212eeec086bb7bde1659</p><pre><code>// Explicit frame time is independent of requestAnimationFrame wall time.
+</code></pre></details><details><summary>src/capture-session.js</summary><p class="hash">SHA-256 0caf4db4304682302b91566aefe6f282c0e9408f0e6656c587538d09ffbb6e82</p><pre><code>// Explicit frame time is independent of requestAnimationFrame wall time.
 // The write endpoint exists only in Vite capture mode, bound to localhost.
 export function installCapture(api) {
   let running = false;
@@ -2283,6 +2314,7 @@ export function installCapture(api) {
       body: JSON.stringify(data),
     });
     if (!response.ok) throw Error(await response.text());
+    return response.json();
   };
   const capture = {
     status,
@@ -2293,6 +2325,11 @@ export function installCapture(api) {
       fps = 24,
       width = 1920,
       height = 1080,
+      methodId = "level-bank-settle-ik",
+      blockerId,
+      methodChange,
+      stage = "preview",
+      pairId,
     } = {}) {
       if (running) throw Error("A capture is already running");
       if (
@@ -2309,8 +2346,24 @@ export function installCapture(api) {
       Object.assign(status, { state: "rendering", run, saved: 0, error: null });
       const count = Math.round(duration * fps),
         started = performance.now();
+      const query = new URLSearchParams(location.search);
+      const protocol =
+        query.get("wildlife") === "v2"
+          ? {
+              version: 2,
+              conceptId: query.get("concept") || "C01",
+              methodId,
+              blockerId,
+              methodChange,
+              stage,
+              pairId,
+              duration,
+              film,
+            }
+          : null;
+      const trace = [];
       try {
-        await save({ run, kind: "begin", film });
+        const begin = await save({ run, kind: "begin", film, protocol });
         // Seasons-first export must not leave the summer world in winter.
         if (film === "summer" &amp;&amp; api.seasons)
           api.seasons.frame(12, width, height);
@@ -2319,7 +2372,32 @@ export function installCapture(api) {
           const jpeg =
             film === "seasons"
               ? api.seasons.frame(time, width, height)
-              : api.preview.frame(time, duration, { width, height });
+              : api.preview.frame(
+                  time,
+                  protocol?.stage === "preview" ? 12 : duration,
+                  { width, height },
+                );
+          if (protocol)
+            trace.push({
+              time,
+              camera: api.camera.matrixWorld.elements.slice(),
+              actors: api.wildlife.actors.map((a) =&gt; ({
+                name: a.name,
+                species: a.species,
+                root: a.object.position.toArray(),
+                motion: a.motion,
+                walkWeight: a.walk?.getEffectiveWeight() || 0,
+                feet: a.stance.diagnostics().map((f, k) =&gt; ({
+                  name: f.name,
+                  joint: f.joint,
+                  min: f.minSoleHeight,
+                  max: f.maxSoleHeight,
+                  error: f.targetError,
+                  intendedStance: a.stance.feet[k].intendedStance,
+                  desiredLift: a.stance.feet[k].desiredSoleLift,
+                })),
+              })),
+            });
           await save({
             run,
             kind: "frame",
@@ -2329,12 +2407,21 @@ export function installCapture(api) {
           status.saved = i + 1;
         }
         const bytes =
-          film === "seasons"
-            ? await api.seasons.audio(duration)
-            : await api.preview.audio(duration);
-        await save({ run, kind: "audio", bytes });
+          protocol?.stage === "preview"
+            ? null
+            : film === "seasons"
+              ? await api.seasons.audio(duration)
+              : await api.preview.audio(duration);
+        if (bytes) await save({ run, kind: "audio", bytes });
         const manifest = {
           state: "complete",
+          protocol: protocol
+            ? { ...protocol, sourceHash: begin.sourceHash }
+            : null,
+          audio: bytes
+            ? "synthesized"
+            : "silent motion study; auditory assessment U",
+          trace: protocol ? trace : undefined,
           run,
           film,
           duration,
@@ -2353,6 +2440,13 @@ export function installCapture(api) {
       } catch (error) {
         status.state = "failed";
         status.error = error.message;
+        if (protocol)
+          await save({
+            run,
+            kind: "failed",
+            protocol,
+            error: error.message,
+          }).catch(() =&gt; {});
         throw error;
       } finally {
         running = false;
@@ -2377,8 +2471,14 @@ export function installCapture(api) {
   }, 500);
   return capture;
 }
-</code></pre></details><details><summary>scripts/capture-middleware.mjs</summary><p class="hash">SHA-256 020f3fd28d9db0a54e633953435c196ac003e18aa28c1cd061d586bdd5cfa3bf</p><pre><code>import fs from "node:fs/promises";
+</code></pre></details><details><summary>scripts/capture-middleware.mjs</summary><p class="hash">SHA-256 9c2ee3b16ef36bdbab180788186c722a3902988f29094fd29360108b0c5372b3</p><pre><code>import fs from "node:fs/promises";
 import path from "node:path";
+import {
+  reserveCapture,
+  markCapture,
+  loadRun,
+  sourceSnapshot,
+} from "./lib/wildlife-v2-store.mjs";
 
 // Development only. Same-origin JSON plus a custom header rejects cross-site
 // requests. The browser cannot select arbitrary filesystem paths.
@@ -2402,12 +2502,70 @@ export function captureMiddleware(root) {
         raw += chunk.toString();
       }
       const data = JSON.parse(raw);
+      let reply = { saved: true };
       if (!/^[a-z0-9-]{1,48}$/.test(data.run))
         throw Error("Invalid capture run");
       const dir = path.resolve(base, data.run);
       if (!dir.startsWith(base + path.sep)) throw Error("Invalid capture path");
       await fs.mkdir(dir, { recursive: true });
+      if (data.kind !== "begin") {
+        const page = new URL(req.headers.referer || "http://localhost");
+        const { ledger } = await loadRun(root);
+        const reserved = ledger.captures.find((c) =&gt; c.id === data.run);
+        if (page.searchParams.get("wildlife") === "v2" || reserved) {
+          if (!reserved || reserved.state !== "rendering")
+            throw Error("Active V2 reservation required for every write");
+          if (
+            data.kind !== "failed" &amp;&amp;
+            (await sourceSnapshot(root)).sourceHash !== reserved.sourceHash
+          )
+            throw Error("Source changed during capture");
+          if (data.kind === "frame" &amp;&amp; data.index &gt;= reserved.duration * 24)
+            throw Error("Frame exceeds reservation");
+          if (data.kind === "manifest") {
+            const m = data.manifest;
+            if (
+              m?.run !== reserved.id ||
+              m.state !== "complete" ||
+              m.frames !== reserved.duration * 24 ||
+              m.fps !== 24 ||
+              m.duration !== reserved.duration ||
+              m.protocol?.sourceHash !== reserved.sourceHash ||
+              m.protocol?.conceptId !== reserved.conceptId ||
+              m.protocol?.methodId !== reserved.methodId
+            )
+              throw Error("Manifest differs from reservation");
+          }
+        } else {
+          const m = JSON.parse(
+            await fs.readFile(path.join(dir, "manifest.json"), "utf8"),
+          );
+          if (m.state !== "capturing") throw Error("Active capture required");
+        }
+      }
       if (data.kind === "begin") {
+        const { ledger } = await loadRun(root);
+        if (ledger.captures.some((c) =&gt; c.id === data.run))
+          throw Error("Capture run already exists");
+        try {
+          await fs.access(path.join(dir, "manifest.json"));
+          throw Error("Capture manifest already exists");
+        } catch (e) {
+          if (e.code !== "ENOENT") throw e;
+        }
+        const page = new URL(req.headers.referer || "http://localhost");
+        if (
+          page.searchParams.get("wildlife") === "v2" &amp;&amp;
+          data.protocol?.version !== 2
+        )
+          throw Error("V2 page requires a protocol reservation");
+        if (data.protocol?.version === 2) {
+          const reserved = await reserveCapture(root, {
+            ...data.protocol,
+            id: data.run,
+          });
+          reply.sourceHash = reserved.sourceHash;
+        }
         await fs.writeFile(
           path.join(dir, "manifest.json"),
           JSON.stringify({
@@ -2416,6 +2574,7 @@ export function captureMiddleware(root) {
             film: data.film,
             started: new Date().toISOString(),
           }),
+          { flag: "wx" },
         );
       } else if (data.kind === "frame") {
         if (
@@ -2444,13 +2603,17 @@ export function captureMiddleware(root) {
           Buffer.from(data.bytes, "base64"),
         );
       } else if (data.kind === "manifest") {
+        if (data.manifest.protocol?.version === 2)
+          await markCapture(root, data.run, "captured");
         await fs.writeFile(
           path.join(dir, "manifest.json"),
           JSON.stringify(data.manifest, null, 2),
         );
+      } else if (data.kind === "failed" &amp;&amp; data.protocol?.version === 2) {
+        await markCapture(root, data.run, "failed", data.error);
       } else throw Error("Invalid capture kind");
       res.writeHead(200, { "Content-Type": "application/json" });
-      res.end('{"saved":true}');
+      res.end(JSON.stringify(reply));
     } catch (error) {
       res.writeHead(400, { "Content-Type": "application/json" });
       res.end(JSON.stringify({ error: error.message }));
