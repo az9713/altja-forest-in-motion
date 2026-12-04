@@ -98,14 +98,37 @@ for (const file of [
     esc(bytes.toString("utf8")) +
     "</code></pre></details>";
 }
+const gallery =
+  '<section><h2>A controlled rendering experiment</h2><p>The same C03-c pose at7seconds, camera and scene. Shell-on is a diagnostic override; shell-off is the delivered v2 configuration. Click either image for its original resolution. This demonstrates the white-strip defect, not a photorealism or support certificate.</p><div class="evidence-pair">' +
+  [
+    ["on", "Optional shells enabled: thin white strips across the fox"],
+    ["off", "Optional shells disabled: native textured skin retained"],
+  ]
+    .map(
+      ([key, caption]) =>
+        '<figure><a href="./media/wildlife-v2/diagnostics/c03-c-shells-' +
+        key +
+        '.jpg"><img loading="lazy" src="./media/wildlife-v2/diagnostics/c03-c-shells-' +
+        key +
+        '.jpg" alt="' +
+        caption +
+        '"></a><figcaption>' +
+        caption +
+        "</figcaption></figure>",
+    )
+    .join("") +
+  "</div></section>";
 const html =
   '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Altja wildlife v2 — Development Journey 4</title><style>' +
   css +
+  ".evidence-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:18px}.evidence-pair figure{margin:0}.evidence-pair img{display:block;width:100%;height:auto}.evidence-pair figcaption{font-size:14px;color:#bdc9ba}" +
   '</style></head><body><header><p class="eyebrow">ALTJA · DEVELOPMENT JOURNEY 4 · 3 DECEMBER 2026</p><h1>From pose loops to evaluated encounters.</h1><p class="notice"><strong>Recorded run verdict: ' +
   esc(ledger.status) +
   '.</strong> The current evidence table below states what was actually assessed. No v2 full-film acceptance is implied.</p><nav><a href="./wildlife-v2-review.html">Play the concept studies</a><a href="./wildlife-brief-and-rubric-v2.html">V2 prompt and rubric</a><a href="./wildlife-reflections-and-plan.html">Verbatim reflections</a><a href="./DEVELOPMENT-JOURNEY-3.html#loop-outcome">Historical M11 result</a></nav></header><main><section><h2>Current candidate evidence</h2><div class="table-scroll"><table><thead><tr><th>Candidate</th><th>Method</th><th>Credibility / visual continuity / human engagement</th><th>Travel (m)</th><th>Max sampled stance slip (m)</th><th>Scoped gates</th></tr></thead><tbody>' +
   rows +
-  '</tbody></table></div><p>Grades concern only the named candidate; U means unassessed. Visual continuity3 is not a combined audiovisual grade. Support metrics changed from geometric-only to intended-stance-qualified in C03-b; historical slip values are not directly comparable. Numerical measurements cannot replace visual or human judgment. Older failures are retained. Code, snapshots and reviews are in <a href="https://github.com/az9713/altja-forest-in-motion/tree/main/artifacts/wildlife-v2">artifact evidence</a> and <a href="https://github.com/az9713/altja-forest-in-motion/tree/main/docs/wildlife/v2/reviews">review records</a>.</p></section><article>' +
+  '</tbody></table></div><p>Grades concern only the named candidate; U means unassessed. Visual continuity3 is not a combined audiovisual grade. Support metrics changed from geometric-only to intended-stance-qualified in C03-b; historical slip values are not directly comparable. Numerical measurements cannot replace visual or human judgment. Older failures are retained. Code, snapshots and reviews are in <a href="https://github.com/az9713/altja-forest-in-motion/tree/main/artifacts/wildlife-v2">artifact evidence</a> and <a href="https://github.com/az9713/altja-forest-in-motion/tree/main/docs/wildlife/v2/reviews">review records</a>.</p></section>' +
+  gallery +
+  "<article>" +
   article +
   "</article><section><h2>Auditable current source</h2><p>Generated from the current checkout. Each candidate also retains its own frozen source fingerprint and archive; this appendix does not replace historical snapshots.</p>" +
   appendix +
