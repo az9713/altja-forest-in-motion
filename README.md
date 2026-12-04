@@ -10,6 +10,8 @@ A navigable Three.js woodland stream inspired by a still photograph: mossy rocks
 
 Click the image to open an HTML video player. [Download the MP4](https://az9713.github.io/altja-forest-in-motion/media/wildlife-v2/v2-c03-c.mp4). These are silent motion studies, not accepted replacement films. The v2 world has walking, inspection and departure in one authored encounter; **Replay encounter** restarts the animals while preserving your camera and selected season. Four seasonal appearances remain available; distinct seasonal behavior and new complete soundtracks/films have not advanced through the preview gate.
 
+[Replay the original three clips and read how your feedback changed development](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-4.html#three-clip-feedback-study).
+
 The implementation produced three concepts and six captured previews in total. Your feedback prioritized the two-animal concept. Its three allowed previews are preserved, including failed approaches. Ground-relative stance/swing targets, bounded inverse kinematics, shallow routes and finite settling steps replace fixed-root idling. Optional near-view fur shells are disabled in v2 after matched views exposed stretched white triangles; native textured skin remains.
 
 **Quality verdict: stopped unresolved; not accepted.** The review page and ledger distinguish failed gates, provisional model grades and missing human evidence. The declared pilot requires three unfamiliar viewers; the supplied familiar-author feedback guides development but does not satisfy it. Full seasonal production cannot bypass that gate. The earlier films below remain preserved.

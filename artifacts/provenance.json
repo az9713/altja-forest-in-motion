@@ -31,8 +31,8 @@
       "sha256": "bc510608253712a61cff80f3a27e4066e7cd7201706d6b54a56724482f79d798"
     },
     "README.md": {
-      "bytes": 19854,
-      "sha256": "4af01f9b8a087a0ceede276b891f0cd166c6d560642648b709c8162c805ac3eb"
+      "bytes": 20039,
+      "sha256": "4d200c353b65f94ea5df7739f8a811fe0d5e59829340f410cc8e7c7ab84f6159"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 1695,
@@ -1527,8 +1527,8 @@
       "sha256": "efd76d662c77dbaf1410e8bed454786563c71f40c86e8ed506822eaf0f13610a"
     },
     "docs/wildlife/v2/journey.md": {
-      "bytes": 18344,
-      "sha256": "8b86105cab9382aaa6b159334f166b7d1ae2c7e35f214f48ff9022c269e3556c"
+      "bytes": 26522,
+      "sha256": "7579e0593b288817bc60164f527c882443e596f4eec3e98865b40635a1f87e20"
     },
     "docs/wildlife/v2/review.schema.json": {
       "bytes": 5361,
@@ -1683,8 +1683,8 @@
       "sha256": "57528250092fcf46910e2450cc36f0d88b085300b1f596fd7fc8e1e9861e2238"
     },
     "public/DEVELOPMENT-JOURNEY-4.html": {
-      "bytes": 504217,
-      "sha256": "1f3987ed043ec6e2b5d2bb68b9e437387e3a449e97e7eedb54ee36dabef092af"
+      "bytes": 513759,
+      "sha256": "29eff19ae18b3812832c8674c9d573ebd8f3105bfa813f94ce4e0e8c3efc10a5"
     },
     "public/assets/bark.webp": {
       "bytes": 1585682,
@@ -2211,8 +2211,8 @@
       "sha256": "9aa1b2890f8b770bdf1172bd651a71dc324ea6c27134663a0d4b4e775094c83b"
     },
     "scripts/build-wildlife-v2-journey.mjs": {
-      "bytes": 6924,
-      "sha256": "a9237389423b92831b2c9a01ec5c5855c4cdc81af00b36c4e8871054f33e60c0"
+      "bytes": 7291,
+      "sha256": "71b85d57c2e1b165ee9ee725ab001535ab4254fdea5c370eee6b133ac0b7fdd9"
     },
     "scripts/build-wildlife-v2-review.mjs": {
       "bytes": 8618,

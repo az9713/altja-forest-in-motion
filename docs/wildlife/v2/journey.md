@@ -126,13 +126,125 @@ The rest footprint is a native idle joint transformed into the world frame. Each
 
 The trace now records intended stance. Slip is measured within continuous intended stance that also meets the geometric contact band. Swing endpoints are not automatically planted because they pass close to the ground. **The metric changed:** new slip values cannot be advertised as like-for-like reductions against the earlier geometric-only metric. Positive clearance, reach and visible posture remain separate checks.
 
-## 10. Staging and author feedback
+<h2 id="three-clip-feedback-study">10. The three-clip wildlife study and your feedback</h2>
 
-Static alpha-tested masks surveyed shallow bank positions and conservative body/wood capsules. They failed to predict animated visibility: equal route endpoints make yaw zero, while moving animals had different orientations. Head/forebody silhouettes disappeared behind trunks. These were screening scores, not interest evidence.
+This was the human review session in which Codex asked you to watch **three silent, eight-second clips** and describe what you noticed. It was a decision point in development, not simply a request to approve a finished render. The earlier version of this journey compressed it into one paragraph; this section records the actual study.
 
-Downloaded feedback had three entries, but only two distinct clips from one familiar participant. The later Yes corrected the earlier No for the two-animal clip. The author described its approach and lowered head; in the deer-only study, the description instead identified the stationary right-bank fox. This guided C03 preference without inventing a three-viewer unfamiliar pilot. Raw feedback remains local; a public digest retains hashes and interpretation.
+This retrospective is reconstructed from the invitation preserved in this conversation, your downloaded feedback JSON, the public feedback digest and the registered candidate/media records. The original local review page now tracks newer revisions. **The players below preserve the original study clips and their original A/B/C labels**, rather than substituting the latest C03-c video.
 
-Final C03 reverses the deer approach toward the viewer and gives the fox a lateral route. Camera and forest remain fixed. Measured travel is 1.844 m for deer and 0.900 m for fox. Lowering the fox root 20 mm provides more reach.
+### 10.1. What Codex asked you to do
+
+The invitation said:
+
+> Before opening its intended-action notes, what action do you notice in each clip, and which would you most want to keep watching? Your feedback can guide the next experiment while the technical reviews continue.
+
+The review interface was served locally at <code>http://127.0.0.1:5174/wildlife-v2-review.html</code> during the session. It used neutral Clip A, Clip B and Clip C labels, with intended actions behind expandable notes. Its feedback form asked:
+
+1. **Where did you first notice an animal?**
+2. **What did it do, and what changed?**
+3. **Would you keep watching?** — Yes, Unsure or No.
+
+It also recorded declared unfamiliarity, whether diagnostic notes had been opened, and whether playback reached the end. Responses stayed in the browser until downloaded; the form did not transmit them or assign rubric scores.
+
+The purpose was to separate **action discoverability** from **interest**. A technically moving animal can be missed; a correctly recognized action can still be boring. Neither source code nor a model describing its intended action answers those questions.
+
+### 10.2. Replay the original three clips
+
+These are the exact original MP4s: 1280 × 720, 24 fps, eight seconds each, without sound. This is an archival replay, not a new blind test.
+
+<div class="study-clips">
+<figure id="feedback-study-clip-a">
+<figcaption><strong>Original Clip A</strong> · <code>v2-c03-a</code></figcaption>
+<video controls playsinline preload="metadata" poster="./media/wildlife-v2/v2-c03-a.jpg" aria-label="Original feedback study Clip A">
+<source src="./media/wildlife-v2/v2-c03-a.mp4" type="video/mp4">
+<a href="./media/wildlife-v2/v2-c03-a.mp4">Open original Clip A MP4</a>
+</video>
+<p><a href="./media/wildlife-v2/v2-c03-a.mp4">Open or download original Clip A</a></p>
+</figure>
+<figure id="feedback-study-clip-b">
+<figcaption><strong>Original Clip B</strong> · <code>v2-c01-b</code></figcaption>
+<video controls playsinline preload="metadata" poster="./media/wildlife-v2/v2-c01-b.jpg" aria-label="Original feedback study Clip B">
+<source src="./media/wildlife-v2/v2-c01-b.mp4" type="video/mp4">
+<a href="./media/wildlife-v2/v2-c01-b.mp4">Open original Clip B MP4</a>
+</video>
+<p><a href="./media/wildlife-v2/v2-c01-b.mp4">Open or download original Clip B</a></p>
+</figure>
+<figure id="feedback-study-clip-c">
+<figcaption><strong>Original Clip C</strong> · <code>v2-c02-a</code></figcaption>
+<video controls playsinline preload="metadata" poster="./media/wildlife-v2/v2-c02-a.jpg" aria-label="Original feedback study Clip C">
+<source src="./media/wildlife-v2/v2-c02-a.mp4" type="video/mp4">
+<a href="./media/wildlife-v2/v2-c02-a.mp4">Open original Clip C MP4</a>
+</video>
+<p><a href="./media/wildlife-v2/v2-c02-a.mp4">Open or download original Clip C</a></p>
+</figure>
+</div>
+
+<details>
+<summary>Original clip mapping, intentions and immutable video identities</summary>
+
+| Original label | Candidate | Intended encounter |
+|---|---|---|
+| A | <code>v2-c03-a</code> | Staggered deer and fox approaches on opposite banks |
+| B | <code>v2-c01-b</code> | A left-bank deer approach and browse, with a secondary stationary fox |
+| C | <code>v2-c02-a</code> | A fox investigation and withdrawal |
+
+Intended actions are not evidence that a viewer perceived them. An eight-second preview can only establish what it actually shows.
+
+Video SHA-256 identities, in A/B/C order:
+
+- A: <code>ed0f3a866f6eff46cc8a05b37bd4b071adc2bec663952d556260f55595c2c8bf</code>
+- B: <code>f926c77348b57d54bc138dcb99d67a53daefa078c8046d810daf32cd52b3e431</code>
+- C: <code>3c060aafdf3ebd2468f7948904e978bc33609ab05e16c66ece0109cafe39c7c3</code>
+
+All three belong to frozen source fingerprint <code>4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743</code>. The [candidate records and frozen source](https://github.com/az9713/altja-forest-in-motion/tree/main/artifacts/wildlife-v2) distinguish this study from later revisions.
+
+</details>
+
+### 10.3. What you reported
+
+You downloaded the observations and told Codex that you had answered. Codex initially could not find the export, asked where it was saved, and then located it in the project folder you identified. The recovered file, <code>altja-wildlife-v2-observations.json</code>, contained three entries covering **two distinct clips from one participant**. The response order in the export was B, A, A.
+
+**Clip B — location, quoted verbatim:**
+
+> on the right standing in an opening between trees and fallen wood
+
+**Clip B — action, quoted verbatim:**
+
+> it stood there all 8 seconds. nothing changed except the flowing river
+
+Your answer to “Would you keep watching?” was **No**. Codex interpreted the response as noticing the stationary right-bank fox rather than the intended travelling left-bank deer. The motion trace showed that the deer did move. Your report exposed a discoverability problem: motion in the implementation had not become the action you noticed. The feedback alone does not isolate whether size, occlusion, framing or another perceptual factor caused that miss.
+
+**Clip A — location, quoted verbatim:**
+
+> on the left bank
+
+**Clip A — action, quoted verbatim:**
+
+> near the left bank walking away from the viewer towards the river, then lowering its head as if eating grass
+
+The export contains this same description twice: first with **No**, then with **Yes** for continued interest. We treated the later entry as superseding the earlier one, rather than counting two independent votes. This supported the interpretation that you recognized the deer's approach and lowered-head action and preferred continuing with that concept. It did **not** establish that the fox's action had been noticed.
+
+**Clip C:** no response for this clip appears in the downloaded file. That is missing feedback, not a negative vote and not evidence that you did not watch it.
+
+### 10.4. What changed because of this session
+
+The later Yes for A made the two-animal C03 concept the **editorial development priority**. The result was recorded in the ledger as <code>editorialPreference</code>, not as a gate-passing <code>selection</code>.
+
+The next C03 experiment combined your feedback with technical reviews: it moved routes onto shallower banks, limited torso tilt and added settling steps. The final C03 revision then changed approach orientations to expose more head/body silhouette while preserving the camera and forest. Those changes produced C03-b and C03-c; they do not replace the original clips above.
+
+C01 and C02 were rejected for this run using the combined editorial and technical evidence. C02 did not receive a negative author vote: its rejection relied on its technical support finding and the decision to prioritize C03.
+
+Static staging masks also proved insufficient. Their equal route endpoints produced yaw zero, unlike the actual travelling animals. The rendered sequence still hid important body regions behind trunks. Later revisions therefore used actual RGB motion samples and source-bound off-path views, not mask scores alone.
+
+> Feedback changed which experiment came next; it did not change the passing rule.
+
+### 10.5. What this study did not establish
+
+“Watch three clips” and “obtain three unfamiliar viewers” are different requirements. This session supplied one project-author response set. The export records <code>unfamiliar: false</code> and <code>notesOpened: true</code>; the latter records that notes had been opened by submission, not proof of when they were read relative to first playback. The export therefore does not establish the declared blind/unfamiliar viewing condition.
+
+No human engagement grade of 4 was inferred, and recognition or preference for C03-a was not transferred to C03-b or C03-c. There was no listening assessment because the studies were silent. The final result retained unassessed human evidence and stopped unresolved when C03 exhausted its three-preview allowance.
+
+The [public feedback digest](https://github.com/az9713/altja-forest-in-motion/blob/main/artifacts/wildlife-v2/editorial-feedback.json) records counts, candidate/source hashes and interpretation. Its source-export SHA-256 is <code>40071e37e461440d77599c75d7e9295f1162e3452cd47a62b21e7676a62b79f2</code>. Only relevant response wording is quoted here; the full raw export, participant code and precise submission timestamps remain local.
 
 ## 11. Isolating a rendering defect
 
