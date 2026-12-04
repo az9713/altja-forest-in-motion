@@ -28,7 +28,13 @@ source = source.replace(/\\\[([\s\S]*?)\\\]/g, (_, tex) => {
     output: "htmlAndMathml",
   });
 });
-const article = marked.parse(source, { gfm: true, async: false });
+const article = marked
+  .parse(source, { gfm: true, async: false })
+  .replaceAll("<th>", '<th scope="col">')
+  .replace(
+    /<table>([\s\S]*?)<\/table>/g,
+    '<div class="table-scroll" tabindex="0" role="region" aria-label="Development evidence table"><table>$1</table></div>',
+  );
 let rows = "";
 for (const r of ledger.candidates || []) {
   const a = r.artifacts.find((a) => a.kind === "preview");

@@ -1679,8 +1679,8 @@
       "sha256": "57528250092fcf46910e2450cc36f0d88b085300b1f596fd7fc8e1e9861e2238"
     },
     "public/DEVELOPMENT-JOURNEY-4.html": {
-      "bytes": 504094,
-      "sha256": "e4a0aab6ea9612491242723211ad59850ce2fa9e7ee0c80bc746cfa905a5411c"
+      "bytes": 504217,
+      "sha256": "1f3987ed043ec6e2b5d2bb68b9e437387e3a449e97e7eedb54ee36dabef092af"
     },
     "public/assets/bark.webp": {
       "bytes": 1585682,
@@ -2207,8 +2207,8 @@
       "sha256": "9aa1b2890f8b770bdf1172bd651a71dc324ea6c27134663a0d4b4e775094c83b"
     },
     "scripts/build-wildlife-v2-journey.mjs": {
-      "bytes": 6704,
-      "sha256": "5d76f1c8005597b37276b030943dffdeb0be9d58d8f94c619cdd53a42088570c"
+      "bytes": 6924,
+      "sha256": "a9237389423b92831b2c9a01ec5c5855c4cdc81af00b36c4e8871054f33e60c0"
     },
     "scripts/build-wildlife-v2-review.mjs": {
       "bytes": 8618,
