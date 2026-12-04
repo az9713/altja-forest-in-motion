@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "description": "Exact preceding assistant final response, captured through the chat read API; no rewriting or newline normalization.",
+  "source": "docs/wildlife/reflections-verbatim.md",
+  "encoding": "UTF-8",
+  "bytes": 7661,
+  "sha256": "c51234941509eaa8285ea9973355e86302170c80018840a61c1ac19aed21df67"
+}

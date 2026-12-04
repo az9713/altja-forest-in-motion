@@ -26,6 +26,8 @@ Click either thumbnail or its **Play** title to open the video player, then pres
 
 **[Why the wildlife film is uninteresting despite the ambitious prompt and rubric](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html#why-uninteresting):** fixed anchors and repeated poses replaced purposeful encounters; staging hid much of the action; technical refinements left the weak behavior design intact. The postmortem explains the failures of execution, evaluation and the plateau rule, with links to the source and historical reviews.
 
+**[Verbatim reflections and the implementation plan](https://az9713.github.io/altja-forest-in-motion/wildlife-reflections-and-plan.html)** — two tabs preserve the exact response about improving the prompt, rubric and iteration policy, and set out the files, gates, review evidence and bounded workflow planned for v2. The proposal is documented; it has not been activated as a new production run.
+
 ## Wildlife: how it works
 
 Both films and the explorable world share two skinned GLB animals at native metre scale: an antler-free roe-deer adaptation on the left bank and a red fox on the right. They blend idle and lowered-head clips on independent clocks, keep fixed foot supports through inverse kinematics, and change fur appearance continuously with the season. Nearby cameras reveal additional short skinned fur shells. The animals remain stationary; there is no locomotion, hunting, swimming or ecological simulation. Permanent understory openings improve visibility without moving trees, stones or timber between seasons.

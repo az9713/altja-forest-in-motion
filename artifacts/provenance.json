@@ -31,8 +31,8 @@
       "sha256": "bc510608253712a61cff80f3a27e4066e7cd7201706d6b54a56724482f79d798"
     },
     "README.md": {
-      "bytes": 17133,
-      "sha256": "ac1daeb4db43f862db2ed582333de2c35ea004c81a8f93391096261274c4240e"
+      "bytes": 17533,
+      "sha256": "31fd3671b6c026f42d1317696a8d63aa9963705fa9769770f979a002ff0f8606"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 1695,
@@ -794,6 +794,10 @@
       "bytes": 13745,
       "sha256": "efa86097ece61054f855d8a78c74f44947b0a78e5f84634e3980f91d9ea67c99"
     },
+    "docs/wildlife/IMPLEMENTATION-PLAN-V2.md": {
+      "bytes": 14126,
+      "sha256": "8623fae07edf0c84ddb0851394cda505a14d3890e101379beab69498217f954d"
+    },
     "docs/wildlife/PLAN.md": {
       "bytes": 3442,
       "sha256": "bee28532337424d53d9c7ee1fda168a0580d18e820bdea17fac34acbeb242cb4"
@@ -807,8 +811,16 @@
       "sha256": "54a103fe774c1d2239f628f9dbde64482170b61a4fdf313a8cf161aafbc638bf"
     },
     "docs/wildlife/journey.html": {
-      "bytes": 60428,
-      "sha256": "12ed64df3f4fe7f482149d258ca351b94a46859e72cc3fad14c91f2dc50e7924"
+      "bytes": 60743,
+      "sha256": "318b5f4da7aea080de6bb508a6d8a58c5b59b9c7af30a985608a6ad6b6c6b37b"
+    },
+    "docs/wildlife/reflections-record.json": {
+      "bytes": 328,
+      "sha256": "0f3eb4f62b7fa354ac581edb96f646ccd6186a6e42c7366f87ccf65e83bb513e"
+    },
+    "docs/wildlife/reflections-verbatim.md": {
+      "bytes": 7661,
+      "sha256": "c51234941509eaa8285ea9973355e86302170c80018840a61c1ac19aed21df67"
     },
     "docs/wildlife/reviews/m00-baseline.json": {
       "bytes": 8999,
@@ -919,12 +931,12 @@
       "sha256": "06020c6a0d80afa081a34f1d7ff988694fac815677b7fffea69f056392af6eee"
     },
     "package-lock.json": {
-      "bytes": 44442,
-      "sha256": "ffc9aa6421abf6b8eac31bdb982d13669d7001ad96bb797a70a93a13932410cf"
+      "bytes": 44854,
+      "sha256": "beb5bac77278294dab722a991aa65bfcb3b148c650039648e82bb1881e96d00c"
     },
     "package.json": {
-      "bytes": 1274,
-      "sha256": "d405dd06b42a5957bf186a9c815ca571c965d9e1d0c0915fc7452c95b2cfcfab"
+      "bytes": 1345,
+      "sha256": "9d241be952220c764670b68ea47308fecaa2e097cb0160e5b7616b53674d0c37"
     },
     "public/.nojekyll": {
       "bytes": 0,
@@ -935,8 +947,8 @@
       "sha256": "2d57aff4f324bb591bf4b7915b0cae2f30d786308cc5eba37742eb441fbfea7d"
     },
     "public/DEVELOPMENT-JOURNEY-3.html": {
-      "bytes": 3709928,
-      "sha256": "db458d917971cef67b4ea3b08a876229fbcecbe78208ac570314bc1ffc3abbc6"
+      "bytes": 3710243,
+      "sha256": "3866b8fc81a4f6d2639e6b252dfa51852e6a6f0279fc437fdd8061d1ec577d0e"
     },
     "public/assets/bark.webp": {
       "bytes": 1585682,
@@ -1262,6 +1274,10 @@
       "bytes": 47024,
       "sha256": "f53b74a57309a276aad18f4cdc16c3b712745a5f414979895d1ffa319be736b5"
     },
+    "public/wildlife-reflections-and-plan.html": {
+      "bytes": 426664,
+      "sha256": "b5375cb0d06a15ed476c15045591d1c31aadd5d9f3b21db0a054d8288b114ea1"
+    },
     "scripts/analyze-season-frames.mjs": {
       "bytes": 1323,
       "sha256": "cb4c236103a76ca2b5d312c9e42f214b6c15c73e4a57c94cf00fe35fc320bbab"
@@ -1277,6 +1293,10 @@
     "scripts/build-wildlife-journey.mjs": {
       "bytes": 12363,
       "sha256": "59f838c263ba65c047a6d9cd921449e53930cc3c3810383b8c56bd698e3cb2f8"
+    },
+    "scripts/build-wildlife-reflections.mjs": {
+      "bytes": 9475,
+      "sha256": "540b6d73ba78dad218580ccd43f6531ba4bbf7fe97ea0d581763b82e8f261507"
     },
     "scripts/capture-middleware.mjs": {
       "bytes": 2920,

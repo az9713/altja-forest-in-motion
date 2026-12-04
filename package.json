@@ -9,7 +9,7 @@
     "build": "npm run docs && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "check": "node scripts/check-assets.mjs",
-    "docs": "node scripts/build-journey.mjs && node scripts/build-wildlife-journey.mjs",
+    "docs": "node scripts/build-journey.mjs && node scripts/build-wildlife-journey.mjs && node scripts/build-wildlife-reflections.mjs",
     "provenance": "node scripts/provenance.mjs",
     "verify": "npm run docs && npm run check && node scripts/check-docs.mjs && node scripts/check-seasons.mjs && node scripts/check-wildlife.mjs && node scripts/check-preview-camera.mjs",
     "format": "prettier --write src scripts docs/journey.js docs/journey.css index.html vite.config.js package.json"
@@ -23,6 +23,7 @@
   },
   "devDependencies": {
     "katex": "^0.19.1",
+    "marked": "18.4.0",
     "prettier": "^3.10.1",
     "sharp": "^0.35.6"
   },
