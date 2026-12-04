@@ -2,21 +2,27 @@
 
 A navigable Three.js woodland stream inspired by a still photograph: mossy rocks, rough trunks, ferns, fallen timber, reflective flowing water, light shafts and drifting particles. A native 3D roe-deer adaptation and red fox inhabit opposite banks, with continuous pose animation, seasonal coat shading and optional synthesized river/rustle sound.
 
-**[Explore the 3D world in all four seasons](https://az9713.github.io/altja-forest-in-motion/?v=seasons)** — open **Seasons** in the header, then choose Spring / Summer / Autumn / Winter or use the continuous year slider. Walk and look around freely while the same forest changes smoothly around you; changing seasons preserves your camera position. The menu starts closed and dismisses after selection so it does not cover the forest.
+## Wildlife artifacts: view and play
 
-[![Play the summer forest film with wildlife](public/media/forest-preview-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/preview.html)
+These are the current wildlife versions of the world and both films. Each contains the same two animals: a roe-deer adaptation and a red fox. They animate in place; they do not walk through the forest. This is a published prototype that has **not passed the quality rubric**.
 
-**[Play the 12-second 1080p video with sound](https://az9713.github.io/altja-forest-in-motion/preview.html)** · **[Explore the live 3D scene](https://az9713.github.io/altja-forest-in-motion/)**
+**[Explore the four-season 3D world with wildlife](https://az9713.github.io/altja-forest-in-motion/?v=wildlife-8)** — move around the live scene yourself. Open **Seasons** in the header, then choose Spring / Summer / Autumn / Winter or use the continuous year slider. Changing seasons preserves your camera position. The menu starts closed and dismisses after selection so it does not cover the forest.
 
-**[Watch Altja through four seasons — 40 seconds, 1080p](https://az9713.github.io/altja-forest-in-motion/seasons.html)** — one continuous camera move through the same forest, with gradual foliage, lighting, reflection, leaf-fall, and snow transitions. River, wind, and synthesized bird-like sounds blend continuously. There are no cuts or music splices. [Seasonal development journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-2.html) · [Models and reproduction](docs/FOUR-SEASONS.md).
+**[Play the summer wildlife video — 12 seconds, 1080p, with sound](https://az9713.github.io/altja-forest-in-motion/preview.html?v=wildlife-8)**
 
-[![Play the four-season film with sound](public/media/forest-four-seasons-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/seasons.html)
+[![Play the summer wildlife video: roe deer and red fox](public/media/forest-preview-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/preview.html?v=wildlife-8)
 
-Click this seasonal thumbnail to open the **playable four-season video**, then choose **Play four seasons with sound**. The same player provides a 1080p MP4 download.
+[Download the summer wildlife MP4](https://az9713.github.io/altja-forest-in-motion/media/forest-preview.mp4?v=wildlife-8).
 
-The thumbnail is a still image linked to the video player. Opening the JPG file itself shows only that screenshot.
+**[Play the four-season wildlife video — 40 seconds, 1080p, with sound](https://az9713.github.io/altja-forest-in-motion/seasons.html?v=wildlife-8)** — one continuous camera move through the same forest, with gradual foliage, lighting, reflection, leaf-fall, and snow transitions. Both animals remain at the same bank positions throughout the seasons. River, wind, and synthesized bird-like sounds blend continuously. There are no cuts or music splices.
 
-**Quality-loop result:** The loop stopped at M11 under the five-iteration plateau rule. M07, M08, M09, M10, M11 were complete, substantive refinements with fresh reviews and no new best assessed axis or per-artifact/facet grade. Current scores are U, 2, U, 2, 3, 3; U means unassessed. This does not establish exceptional quality. [Final review](docs/wildlife/reviews/m11-refined.json) · [Results and remaining limits](docs/wildlife/RESULTS.md).
+[![Play the four-season wildlife video: the same forest and two animals](public/media/forest-four-seasons-poster.jpg)](https://az9713.github.io/altja-forest-in-motion/seasons.html?v=wildlife-8)
+
+[Download the four-season wildlife MP4](https://az9713.github.io/altja-forest-in-motion/media/forest-four-seasons.mp4?v=wildlife-8). [Seasonal development journey](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-2.html) · [Models and reproduction](docs/FOUR-SEASONS.md).
+
+Click either thumbnail or its **Play** title to open the video player, then press its play button for sound. GitHub README thumbnails are still images linked to the players; opening a JPG itself shows only that screenshot. The world link opens the interactive 3D scene.
+
+**Quality-loop result:** The loop stopped at M11 because five successive substantive refinements (M07–M11) produced no new best assessed axis or per-artifact/facet grade. The final grades were **U, 2, U, 2, 3, 3**, in rubric order; U means unassessed. The plateau met the stopping rule, **not the quality acceptance rule**. The wildlife still lacks purposeful travel and varied seasonal encounters. [Why it stopped, final grade table and lessons learned](https://az9713.github.io/altja-forest-in-motion/DEVELOPMENT-JOURNEY-3.html#loop-outcome) · [Final review](docs/wildlife/reviews/m11-refined.json) · [Results and remaining limits](docs/wildlife/RESULTS.md).
 
 ## Wildlife: how it works
 
