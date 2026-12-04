@@ -1523,8 +1523,8 @@
       "sha256": "efd76d662c77dbaf1410e8bed454786563c71f40c86e8ed506822eaf0f13610a"
     },
     "docs/wildlife/v2/journey.md": {
-      "bytes": 18345,
-      "sha256": "bd0fbd1b7c2a720d518e6d92f17c74f6687db7744fbea9debac6fa43877660f9"
+      "bytes": 18344,
+      "sha256": "8b86105cab9382aaa6b159334f166b7d1ae2c7e35f214f48ff9022c269e3556c"
     },
     "docs/wildlife/v2/review.schema.json": {
       "bytes": 5361,
@@ -1583,8 +1583,8 @@
       "sha256": "c5b2d9e4f4d9da4b3927a186c33e8a1b82f3a75e3a40c927676dcceee656b8c3"
     },
     "docs/wildlife/v2/reviews/c03-b-model.md": {
-      "bytes": 4823,
-      "sha256": "3e00321b330bbaa005938342b23ad2bb7613894cfbc68fbff158811946124807"
+      "bytes": 4817,
+      "sha256": "104e91cf68fa9154ee02ac89d2e555ef239facc09eda0259ff7676de5476c0b2"
     },
     "docs/wildlife/v2/reviews/c03-b-staging.json": {
       "bytes": 6137,
@@ -1607,8 +1607,8 @@
       "sha256": "29507b687567758f9e6a26c73804909edcde98ea1449892c61649a40db25dcd6"
     },
     "docs/wildlife/v2/reviews/c03-c-model.md": {
-      "bytes": 5171,
-      "sha256": "ddf47fac92510b331a2655aa9a3d9106465af5d062783d46701db7d6b28e11c0"
+      "bytes": 5170,
+      "sha256": "6621ed2cf229a5c6c25003505627793ef66a66d3fdab1ea0b465a2ec457cd703"
     },
     "docs/wildlife/v2/reviews/c03-c-tool.json": {
       "bytes": 2945,

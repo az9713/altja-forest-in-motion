@@ -4,9 +4,9 @@ Date: 3 December 2026 (Pacific). Reviewer: `/root/review_v2_c03_b`.
 
 **Disposition: do not select yet.** The animals now travel and settle on shallower routes, but the actual wide film still stages much of the meaningful action behind trunks and timber. Numerical support guards are improved; clear visual support, unfamiliar-human readability/interest and listening evidence are incomplete. There is no grade-4 or final acceptance claim.
 
-Candidate: `v2-c03-b`  
-Method: `level-bank-settle-ik`  
-Source: `9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c`  
+Candidate: `v2-c03-b`
+Method: `level-bank-settle-ik`
+Source: `9fa52c527fd26be4aef27501529b472a1460f34f7c5cfc9d712914850014810c`
 Video: `2d76230b32dff887b93cb46ab9c220be2ffdba7bbf609e7cedb29a5d5ec90436`
 
 ## What was checked
