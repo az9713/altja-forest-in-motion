@@ -190,6 +190,10 @@
       "bytes": 4311,
       "sha256": "b993ff39e6a33a397bf2e303f5d485005008469f2428cb2928b021cae047684d"
     },
+    "artifacts/wildlife-v2/public-verification.json": {
+      "bytes": 4294,
+      "sha256": "7e03300f54336ebb7b0b4babad2f54f77fc883bbd19a01da282b0dc611c9ac26"
+    },
     "artifacts/wildlife-v2/sources/4b1e9b9f1e9458fa44d4fc971f29f0f81f3b66f8838fe2c0abd9869a59b42743/docs/wildlife/v2/contract.json": {
       "bytes": 9781,
       "sha256": "18ed794ef4a2a061435741fa9e4dedaf4ae97f073d2db32c25ec64b2e2e17a7a"

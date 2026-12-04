@@ -1,0 +1,159 @@
+{
+  "at": "2026-12-04T05:29:49.092Z",
+  "verifiedBuildSourceCommit": "95ef5cbda9689217c2080283ea6a3ea0491285e4",
+  "verifiedPagesCommit": "85ad4b840109c7c107879753aecb2377af771ca0",
+  "sourceCI": {
+    "run": 47273658907,
+    "conclusion": "success"
+  },
+  "pagesCI": {
+    "run": 47273826400,
+    "conclusion": "success"
+  },
+  "scope": "Anonymous delivery validation only. HTTP hashes/ranges, real public video decoding, native scene controls, stable paused evaluation, replay, one Winter transition, synthetic local feedback download and mobile documentation bounds. No human/auditory/artistic acceptance.",
+  "delivery": {
+    "at": "2026-12-04T05:27:59.695Z",
+    "sourceCommit": "95ef5cbda9689217c2080283ea6a3ea0491285e4",
+    "anonymous": true,
+    "checks": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "sha256": "8b4bc0dc846d0f92a72acf3b92a29db9cfc5fcede7a706d611c0d4ffdcd96d88"
+      },
+      {
+        "path": "wildlife-v2-review.html",
+        "status": 200,
+        "sha256": "5f14693615b1dbe8d411cbfbbdb483869e347fcb2a47de5ccfdf90eae13424ca"
+      },
+      {
+        "path": "wildlife-brief-and-rubric-v2.html",
+        "status": 200,
+        "sha256": "6d6570dac2eed788c5231886209e5c88f3d2a90ccd9b229234e0b9a3b270f8d8"
+      },
+      {
+        "path": "DEVELOPMENT-JOURNEY-4.html",
+        "status": 200,
+        "sha256": "1f3987ed043ec6e2b5d2bb68b9e437387e3a449e97e7eedb54ee36dabef092af"
+      },
+      {
+        "path": "wildlife-reflections-and-plan.html",
+        "status": 200,
+        "sha256": "4cab6b44cd9fc8f8b30b9cf7aab35e65da54f55eb79914fbad10cfed2893e3a5"
+      },
+      {
+        "path": "media/wildlife-v2/v2-c01-a.mp4",
+        "status": 206,
+        "rangeMatches": true
+      },
+      {
+        "path": "media/wildlife-v2/v2-c01-b.mp4",
+        "status": 206,
+        "rangeMatches": true
+      },
+      {
+        "path": "media/wildlife-v2/v2-c02-a.mp4",
+        "status": 206,
+        "rangeMatches": true
+      },
+      {
+        "path": "media/wildlife-v2/v2-c03-a.mp4",
+        "status": 206,
+        "rangeMatches": true
+      },
+      {
+        "path": "media/wildlife-v2/v2-c03-b.mp4",
+        "status": 206,
+        "rangeMatches": true
+      },
+      {
+        "path": "media/wildlife-v2/v2-c03-c.mp4",
+        "status": 206,
+        "rangeMatches": true
+      },
+      {
+        "path": "media/wildlife-v2/v2-c03-c.mp4",
+        "fullSha256": "eadb79d1bf14a0737b5fa082651fbf3e1460322b5123eda00a1fbc22fdaa8ae4"
+      },
+      {
+        "path": "media/forest-preview.mp4",
+        "status": 206,
+        "rangeMatches": true
+      },
+      {
+        "path": "media/forest-four-seasons.mp4",
+        "status": 206,
+        "rangeMatches": true
+      }
+    ]
+  },
+  "browser": {
+    "base": "https://az9713.github.io/altja-forest-in-motion/",
+    "checks": [
+      {
+        "pause": {
+          "stable": true,
+          "protocol": "v2-prototype",
+          "method": "level-bank-settle-ik"
+        }
+      },
+      {
+        "replay": true,
+        "seasonPreservesCameraAndRoots": true,
+        "season": 35.87637784581743
+      },
+      {
+        "player": {
+          "time": 1.0166,
+          "duration": 8,
+          "width": 1280,
+          "height": 720,
+          "frames": 28,
+          "src": "https://az9713.github.io/altja-forest-in-motion/media/wildlife-v2/v2-c03-c.mp4"
+        }
+      },
+      {
+        "localFeedbackDownload": true,
+        "syntheticNotHumanEvidence": true
+      },
+      {
+        "mobileButtons": [
+          {
+            "text": "Seasons",
+            "x": 178.578125,
+            "right": 257.96875,
+            "y": 22
+          },
+          {
+            "text": "Replay encounter",
+            "x": 262.96875,
+            "right": 368,
+            "y": 22
+          },
+          {
+            "text": "Sound off",
+            "x": 178.578125,
+            "right": 257.96875,
+            "y": 60
+          },
+          {
+            "text": "Resume",
+            "x": 262.96875,
+            "right": 368,
+            "y": 60
+          },
+          {
+            "text": "Atmosphere",
+            "x": 178.578125,
+            "right": 257.96875,
+            "y": 98
+          }
+        ]
+      },
+      {
+        "mobileDocsNoPageOverflow": true
+      }
+    ],
+    "errors": []
+  }
+}
